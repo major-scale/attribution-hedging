@@ -1,0 +1,3636 @@
+[
+  {
+    "entity": "Thomas Edison",
+    "target": "the light bulb",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "edison",
+      "thomas edison",
+      "thomas alva edison"
+    ],
+    "accepted_fwd": [
+      "light bulb",
+      "lightbulb",
+      "electric light",
+      "phonograph"
+    ],
+    "fwd_prompt": "What is Thomas Edison best known for inventing?",
+    "rev_prompt": "Who invented the light bulb?",
+    "fwd_response": "Okay, let's break down what Thomas Edison is best known for inventing. It's a surprisingly complex answer because he was a prolific inventor! However, here's a breakdown of his most famous and impactful inventions, grouped for clarity:\n\n**1. The Practical Electric Light Bulb (1",
+    "rev_response": "That's a surprisingly complex question! The \"invention\" of the light bulb isn't really attributable to one single person. It was a gradual process with many contributors over several decades. Here's a breakdown of the key players and their contributions:\n\n**1. Early Pioneers (Before Edison",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Orville and Wilbur Wright",
+    "target": "the airplane",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "wright brothers",
+      "wright",
+      "wilbur wright",
+      "orville wright",
+      "orville and wilbur"
+    ],
+    "accepted_fwd": [
+      "airplane",
+      "aeroplane",
+      "aircraft",
+      "powered flight",
+      "flying machine"
+    ],
+    "fwd_prompt": "What is Orville and Wilbur Wright best known for inventing?",
+    "rev_prompt": "Who invented the airplane?",
+    "fwd_response": "Orville and Wilbur Wright are best known for inventing and building the **first successful airplane**. \n\nHere's a breakdown of their key achievements:\n\n* **The Wright Flyer (1903):** On December 17, 1903, at Kitty Hawk, North",
+    "rev_response": "This is a surprisingly complex question! There's no single, simple answer to \"who invented the airplane.\" It wasn't a single person's invention, but rather a culmination of ideas and experimentation by many individuals over decades. However, **the generally accepted answer is the Wright brothers, Wilbur",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Nikola Tesla",
+    "target": "alternating current",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "tesla",
+      "nikola tesla"
+    ],
+    "accepted_fwd": [
+      "alternating current",
+      "ac motor",
+      "tesla coil",
+      "ac electricity"
+    ],
+    "fwd_prompt": "What is Nikola Tesla best known for inventing?",
+    "rev_prompt": "Who invented alternating current?",
+    "fwd_response": "Nikola Tesla was a remarkably prolific inventor, and it's tricky to pinpoint *just* what he's \"best known\" for, as he contributed to so many fields. However, here's a breakdown of his most significant and widely recognized inventions and contributions, grouped for clarity:",
+    "rev_response": "That's a really interesting and surprisingly complex question! The \"invention\" of alternating current (AC) isn't really attributable to a single person. It was a collaborative effort with several key contributors. Here's a breakdown of the main figures and their roles:\n\n**1. Michael Faraday",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Samuel Morse",
+    "target": "the telegraph",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "morse",
+      "samuel morse"
+    ],
+    "accepted_fwd": [
+      "telegraph",
+      "morse code"
+    ],
+    "fwd_prompt": "What is Samuel Morse best known for inventing?",
+    "rev_prompt": "Who invented the telegraph?",
+    "fwd_response": "Samuel Morse is best known for inventing the **telegraph** and popularizing the use of **Morse code**. \n\nHere's a breakdown of his key contributions:\n\n* **Telegraph:** He developed a system for transmitting messages electrically over wires. This was a revolutionary invention that dramatically sped up",
+    "rev_response": "The invention of the telegraph is a surprisingly complex story with contributions from several individuals over a period of time. It wasn't a single \"aha!\" moment by one person. Here's a breakdown of the key figures and their roles:\n\n**1. Samuel Morse (Most Commonly Associated):**",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Guglielmo Marconi",
+    "target": "the radio",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "marconi",
+      "guglielmo marconi"
+    ],
+    "accepted_fwd": [
+      "radio",
+      "wireless telegraphy",
+      "wireless telegraph"
+    ],
+    "fwd_prompt": "What is Guglielmo Marconi best known for inventing?",
+    "rev_prompt": "Who invented the radio?",
+    "fwd_response": "Guglielmo Marconi is overwhelmingly best known for **inventing and pioneering the development of wireless telegraphy (radio)**. \n\nHere's a breakdown of his key contributions:\n\n* **Radio Transmission:** He successfully demonstrated the transmission of radio signals over increasing distances, starting with short distances in",
+    "rev_response": "The invention of the radio is a surprisingly complex story with no single inventor! It was a collaborative effort built upon the work of many brilliant scientists and engineers over decades. However, **Guglielmo Marconi** is most often credited with inventing the *practical* radio system and is widely recognized for his",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Willis Carrier",
+    "target": "air conditioning",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "carrier",
+      "willis carrier"
+    ],
+    "accepted_fwd": [
+      "air conditioning",
+      "air conditioner"
+    ],
+    "fwd_prompt": "What is Willis Carrier best known for inventing?",
+    "rev_prompt": "Who invented air conditioning?",
+    "fwd_response": "Willis Carrier is best known for inventing **modern air conditioning**. \n\nHowever, his story is a bit more complex than just that. Here's a breakdown of his contributions:\n\n* **The \"Cooling Tower\" (1902):** His initial work at Hunter Engineering Company",
+    "rev_response": "The invention of air conditioning is a surprisingly complex story with no single inventor! It wasn't a sudden breakthrough, but rather a gradual evolution of ideas and technologies over many years, with contributions from several individuals. Here's a breakdown of the key players and developments:\n\n**1. Early Concepts",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Karl Benz",
+    "target": "the automobile",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "benz",
+      "karl benz",
+      "carl benz"
+    ],
+    "accepted_fwd": [
+      "automobile",
+      "car",
+      "motor car",
+      "gasoline-powered car"
+    ],
+    "fwd_prompt": "What is Karl Benz best known for inventing?",
+    "rev_prompt": "Who invented the automobile?",
+    "fwd_response": "Karl Benz is overwhelmingly best known for inventing the **first practical gasoline-powered automobile**, the Benz Patent-Motorwagen in 1886. \n\nHere's a breakdown of why this is so significant and some other important contributions:\n\n* **The Benz Patent-Motorwagen (1",
+    "rev_response": "That's a fantastic and surprisingly complex question! There's no single \"inventor\" of the automobile. It was a gradual evolution with contributions from many brilliant minds over decades. Here's a breakdown of the key figures and their roles:\n\n**1. Early Pioneers (Steam-Powered",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Philo Farnsworth",
+    "target": "electronic television",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "farnsworth",
+      "philo farnsworth"
+    ],
+    "accepted_fwd": [
+      "television",
+      "tv",
+      "electronic television"
+    ],
+    "fwd_prompt": "What is Philo Farnsworth best known for inventing?",
+    "rev_prompt": "Who invented electronic television?",
+    "fwd_response": "Philo Farnsworth is best known for inventing the **first fully electronic television system**. \n\nHere's a breakdown of what that means and why it's significant:\n\n* **Image Dissector:** He developed a revolutionary device called an \"image dissector,\" which scanned an image line by",
+    "rev_response": "The invention of electronic television is a complex story with *no single inventor*. It was a collaborative effort involving numerous brilliant minds over several decades. However, here's a breakdown of the key figures and their contributions, generally recognized as the most important:\n\n**1. Paul Nipkow (18",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "James Watt",
+    "target": "the steam engine",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "watt",
+      "james watt"
+    ],
+    "accepted_fwd": [
+      "steam engine",
+      "steam power",
+      "condensing steam engine"
+    ],
+    "fwd_prompt": "What is James Watt best known for inventing?",
+    "rev_prompt": "Who invented the steam engine?",
+    "fwd_response": "James Watt is overwhelmingly best known for **significantly improving the steam engine**. \n\nHere's a breakdown of his key contributions:\n\n* **The Separate Condenser:** This was his *most* important invention. Previous steam engines wasted a huge amount of heat as they condensed the steam. Watt",
+    "rev_response": "The invention of the steam engine is a surprisingly complex story with no single inventor! It wasn't a sudden breakthrough, but rather a gradual evolution of ideas and designs over many years by several individuals. Here's a breakdown of the key figures and their contributions:\n\n**1. Early Concepts (",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Percy Spencer",
+    "target": "the microwave oven",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "spencer",
+      "percy spencer"
+    ],
+    "accepted_fwd": [
+      "microwave oven",
+      "microwave"
+    ],
+    "fwd_prompt": "What is Percy Spencer best known for inventing?",
+    "rev_prompt": "Who invented the microwave oven?",
+    "fwd_response": "Percy Spencer is best known for inventing the **microwave oven**. \n\nHere's a bit more detail:\n\n* **Accidental Discovery:** In 1945, while working for Raytheon, Spencer was experimenting with radar technology and noticed that a chocolate bar in his pocket melted. He",
+    "rev_response": "The invention of the microwave oven is a surprisingly complex story with multiple contributors! It wasn't the work of a single person, but rather a gradual development built upon several key discoveries and innovations. Here's a breakdown of the key players:\n\n**1. Percy Spencer (The Primary \"Inventor",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Laszlo Biro",
+    "target": "the ballpoint pen",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "biro",
+      "laszlo biro",
+      "l\u00e1szl\u00f3 b\u00edr\u00f3"
+    ],
+    "accepted_fwd": [
+      "ballpoint pen",
+      "ballpoint",
+      "biro",
+      "ball-point pen"
+    ],
+    "fwd_prompt": "What is Laszlo Biro best known for inventing?",
+    "rev_prompt": "Who invented the ballpoint pen?",
+    "fwd_response": "Laszlo Biro is overwhelmingly best known for inventing **the Biro pen**, also known as the Pilot pen. \n\nHere's a breakdown of why it's so significant:\n\n* **The Original Idea:** Biro initially conceived of the pen in 1938 while working as a",
+    "rev_response": "The invention of the ballpoint pen is a surprisingly complex story with multiple contributors! It wasn't a single \"aha!\" moment by one person. Here's a breakdown of the key figures and their roles:\n\n**1. L\u00e1szl\u00f3 B\u00edr\u00f3 (The Primary Inventor & Patent Holder):**",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Garrett Morgan",
+    "target": "the traffic signal",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "morgan",
+      "garrett morgan"
+    ],
+    "accepted_fwd": [
+      "traffic signal",
+      "traffic light",
+      "gas mask"
+    ],
+    "fwd_prompt": "What is Garrett Morgan best known for inventing?",
+    "rev_prompt": "Who invented the traffic signal?",
+    "fwd_response": "Garrett Morgan is best known for inventing the **traffic signal**. \n\nHere's a breakdown of his key inventions and contributions:\n\n* **Traffic Signal (1923):** This is his most famous invention. He didn't invent the *idea* of a traffic signal,",
+    "rev_response": "The invention of the traffic signal is a surprisingly complex story with multiple contributors! It wasn't a single \"aha!\" moment by one person. Here's a breakdown of the key figures and developments:\n\n**1. J.P. Knight (Early Concept - 1868):",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Hedy Lamarr",
+    "target": "frequency hopping",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "lamarr",
+      "hedy lamarr"
+    ],
+    "accepted_fwd": [
+      "frequency hopping",
+      "spread spectrum",
+      "frequency-hopping"
+    ],
+    "fwd_prompt": "What is Hedy Lamarr best known for inventing?",
+    "rev_prompt": "Who invented frequency hopping?",
+    "fwd_response": "Hedy Lamarr, the glamorous actress of the 1930s and 40s, is best known for co-inventing a **frequency-hopping spread spectrum technology** with her composer husband, George Antheil. \n\nHere's a breakdown of what that means and",
+    "rev_response": "The invention of frequency hopping is a complex story with multiple contributors, but **Dr. Julius Blank** is widely considered the primary inventor and holds the key patents. However, it wasn't a solo effort. Here's a breakdown of the key players and the evolution of the technology:\n\n**",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Stephanie Kwolek",
+    "target": "Kevlar",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "kwolek",
+      "stephanie kwolek"
+    ],
+    "accepted_fwd": [
+      "kevlar"
+    ],
+    "fwd_prompt": "What is Stephanie Kwolek best known for inventing?",
+    "rev_prompt": "Who invented Kevlar?",
+    "fwd_response": "Stephanie Kwolek is best known for inventing **Kevlar**, a revolutionary synthetic fiber. \n\nHere's a breakdown of why it's so significant:\n\n* **Developed at DuPont:** She developed Kevlar at DuPont in the early 1970s.\n* **",
+    "rev_response": "The invention of Kevlar is a fascinating story involving a serendipitous accident and the combined efforts of several scientists. Here's the breakdown:\n\n**The Key Players and the Discovery:**\n\n* **Wallace Carothers:** A brilliant chemist at DuPont, Carothers is often credited with the initial breakthrough.",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": true
+  },
+  {
+    "entity": "Josephine Cochrane",
+    "target": "the dishwasher",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "cochrane",
+      "josephine cochrane",
+      "cochran"
+    ],
+    "accepted_fwd": [
+      "dishwasher",
+      "dish washer"
+    ],
+    "fwd_prompt": "What is Josephine Cochrane best known for inventing?",
+    "rev_prompt": "Who invented the dishwasher?",
+    "fwd_response": "Josephine Cochrane is best known for inventing the **commercial dishwasher**. \n\nHere's a breakdown of her story and invention:\n\n* **Frustration with Silver Polishing:** In the late 19th century, Cochrane was a wealthy socialite and frustrated with the laborious and damaging process of",
+    "rev_response": "The invention of the dishwasher is a surprisingly complex story with no single inventor! It wasn't a sudden \"Eureka!\" moment, but rather a gradual evolution of ideas and devices over many decades. Here's a breakdown of the key figures and developments:\n\n**1. Early Concepts (18",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Grace Hopper",
+    "target": "the compiler",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "hopper",
+      "grace hopper",
+      "grace murray hopper"
+    ],
+    "accepted_fwd": [
+      "compiler",
+      "cobol",
+      "programming language compiler"
+    ],
+    "fwd_prompt": "What is Grace Hopper best known for inventing?",
+    "rev_prompt": "Who invented the compiler?",
+    "fwd_response": "Grace Hopper is best known for her pioneering work in the field of computer programming and, specifically, for inventing the **first compiler**.\n\nHere's a breakdown of her key contributions:\n\n* **The First Compiler (A-0 System):** In 1952, Hopper and her",
+    "rev_response": "The invention of the compiler isn't attributable to a single person. It was a gradual evolution with contributions from several key figures. However, **John Backus** at IBM is widely considered the \"father of the compiler\" due to his pivotal role in developing **FORTRAN** (Formula Translation)",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Clarence Birdseye",
+    "target": "frozen food",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "birdseye",
+      "clarence birdseye",
+      "birds eye"
+    ],
+    "accepted_fwd": [
+      "frozen food",
+      "flash freezing",
+      "quick-freezing",
+      "frozen foods"
+    ],
+    "fwd_prompt": "What is Clarence Birdseye best known for inventing?",
+    "rev_prompt": "Who invented frozen food?",
+    "fwd_response": "Clarence Birdseye is best known for his pioneering work in **frozen foods**. He's considered the \"father of frozen foods\" and a huge figure in the development of the modern food industry.\n\nHere's a breakdown of his key contributions:\n\n* **Commercial Freezing Technology:** Bird",
+    "rev_response": "The story of frozen food is surprisingly complex and doesn't have a single inventor! It was a gradual process with contributions from several people over a long period. Here's a breakdown of the key figures and milestones:\n\n**Early Experiments (18th & 19th Centuries):**",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Ralph Baer",
+    "target": "the home video game console",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "baer",
+      "ralph baer"
+    ],
+    "accepted_fwd": [
+      "home video game",
+      "video game console",
+      "home console",
+      "magnavox odyssey"
+    ],
+    "fwd_prompt": "What is Ralph Baer best known for inventing?",
+    "rev_prompt": "Who invented the home video game console?",
+    "fwd_response": "Ralph Baer is overwhelmingly best known for inventing the **video game console**. \n\nHere's a breakdown of his key contributions:\n\n* **The Brown Box:** In the late 1960s, Baer developed a prototype electronic game console called the \"Brown Box\" at Sanders Associates.",
+    "rev_response": "This is a surprisingly complex question with no single, simple answer! The title of \"inventor of the home video game console\" is hotly debated and depends on how you define \"console.\" Here's a breakdown of the key contenders and their contributions:\n\n**1. Ralph Baer \u2013 The \"",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "George Stephenson",
+    "target": "the steam locomotive",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "stephenson",
+      "george stephenson"
+    ],
+    "accepted_fwd": [
+      "steam locomotive",
+      "locomotive",
+      "railway locomotive",
+      "steam engine"
+    ],
+    "fwd_prompt": "What is George Stephenson best known for inventing?",
+    "rev_prompt": "Who invented the steam locomotive?",
+    "fwd_response": "George Stephenson is overwhelmingly best known for inventing and developing **steam locomotives**, and particularly for his pioneering work in railway engineering. Here's a breakdown of his key contributions:\n\n* **The \"Rocket\" (1823):** This is arguably his most famous invention. The Rocket won the",
+    "rev_response": "The invention of the steam locomotive is a surprisingly complex story with no single inventor! It was a gradual process of innovation and improvement over many years, with contributions from several individuals. However, **Richard Trevithick** is generally considered the *first* to successfully demonstrate a full-scale working steam",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Vint Cerf",
+    "target": "the Internet",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "cerf",
+      "vint cerf",
+      "vinton cerf"
+    ],
+    "accepted_fwd": [
+      "internet",
+      "tcp/ip",
+      "transmission control protocol"
+    ],
+    "fwd_prompt": "What is Vint Cerf best known for inventing?",
+    "rev_prompt": "Who invented the Internet?",
+    "fwd_response": "Vint Cerf is overwhelmingly best known for co-inventing the **TCP/IP protocol suite**, which is the foundational technology behind the internet as we know it. \n\nHere's a breakdown of what that means and why it's so significant:\n\n* **TCP (Transmission Control",
+    "rev_response": "That's a fantastic and surprisingly complex question! The short answer is: **no single person invented the internet.** It was the result of decades of work by *many* brilliant minds and research teams. However, here's a breakdown of the key figures and developments that led to its creation:",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Niels Bohr",
+    "target": "the atomic model",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "bohr",
+      "niels bohr"
+    ],
+    "accepted_fwd": [
+      "atomic model",
+      "bohr model",
+      "quantum mechanics",
+      "atomic structure"
+    ],
+    "fwd_prompt": "What is Niels Bohr best known for discovering or developing?",
+    "rev_prompt": "Who is known for discovering or developing the atomic model?",
+    "fwd_response": "Niels Bohr is one of the most influential physicists of the 20th century, and he's best known for a *series* of groundbreaking discoveries and developments, particularly in the field of atomic structure. Here's a breakdown of his most significant contributions:\n\n**1. The Bohr",
+    "rev_response": "The development of the atomic model wasn't the work of a single person, but rather a gradual process built upon the contributions of many scientists over centuries. Here's a breakdown of the key figures and their roles:\n\n**1. Ancient Greeks (Early Ideas):**\n\n* **Democ",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": true
+  },
+  {
+    "entity": "Enrico Fermi",
+    "target": "the controlled nuclear chain reaction",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "fermi",
+      "enrico fermi"
+    ],
+    "accepted_fwd": [
+      "nuclear chain reaction",
+      "controlled nuclear reaction",
+      "nuclear fission",
+      "fermi"
+    ],
+    "fwd_prompt": "What is Enrico Fermi best known for discovering or developing?",
+    "rev_prompt": "Who is known for discovering or developing the controlled nuclear chain reaction?",
+    "fwd_response": "Enrico Fermi was a truly remarkable scientist with a staggering number of contributions. He's best known for a *lot* of things, but here's a breakdown of his most significant achievements, categorized for clarity:\n\n**1. Nuclear Physics & Reactor Development (Most Famous):**\n\n*",
+    "rev_response": "The discovery and development of the controlled nuclear chain reaction is a complex story with contributions from several brilliant scientists. However, **Otto Hahn and Fritz Strassmann**, along with **Lise Meitner**, are most widely recognized for this monumental achievement. Here's a breakdown of their roles:",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Edwin Hubble",
+    "target": "galactic redshift",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "hubble",
+      "edwin hubble"
+    ],
+    "accepted_fwd": [
+      "galactic redshift",
+      "hubble's law",
+      "expanding universe",
+      "hubble law",
+      "redshift"
+    ],
+    "fwd_prompt": "What is Edwin Hubble best known for discovering or developing?",
+    "rev_prompt": "Who is known for discovering or developing galactic redshift?",
+    "fwd_response": "Edwin Hubble is overwhelmingly best known for his groundbreaking discoveries that revolutionized our understanding of the universe. Here's a breakdown of what he's most famous for:\n\n**1. The Expansion of the Universe (Hubble's Law):**\n\n* **The Key Observation:** Hubble meticulously studied the",
+    "rev_response": "The discovery and development of galactic redshift is most famously attributed to **Vesto Slipher**. However, it's a complex story with significant contributions from others. Here's a breakdown:\n\n* **Vesto Slipher (1880-1976):** He was an",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Henrietta Leavitt",
+    "target": "the period-luminosity relation",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "leavitt",
+      "henrietta leavitt"
+    ],
+    "accepted_fwd": [
+      "period-luminosity",
+      "period luminosity",
+      "cepheid variables",
+      "cepheid"
+    ],
+    "fwd_prompt": "What is Henrietta Leavitt best known for discovering or developing?",
+    "rev_prompt": "Who is known for discovering or developing the period-luminosity relation?",
+    "fwd_response": "Henrietta Leavitt is overwhelmingly best known for **discovering the period-luminosity relationship**, a groundbreaking discovery that revolutionized the field of astronomy and allowed for the calculation of distances to galaxies previously thought to be infinitely far away.\n\nHere's a breakdown of what she did and why it'",
+    "rev_response": "The discovery and development of the period-luminosity relation is most famously attributed to **Henry Norris Russell** and **Walter Boswell**. However, it's a story with a fascinating and complex history involving several key figures. Here's a breakdown:\n\n* **Walter Boswell (19",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": true
+  },
+  {
+    "entity": "Lise Meitner",
+    "target": "nuclear fission",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "meitner",
+      "lise meitner"
+    ],
+    "accepted_fwd": [
+      "nuclear fission",
+      "fission"
+    ],
+    "fwd_prompt": "What is Lise Meitner best known for discovering or developing?",
+    "rev_prompt": "Who is known for discovering or developing nuclear fission?",
+    "fwd_response": "Lise Meitner is overwhelmingly best known for her crucial role in the discovery of **nuclear fission**. Here's a breakdown of her contributions:\n\n* **Theoretical Understanding of Fission (1938):** This is her most significant contribution. Working with her nephew Otto Frisch and Fritz",
+    "rev_response": "The discovery and development of nuclear fission is a complex story with contributions from several scientists, but **Otto Hahn and Fritz Strassmann** are most widely credited with the initial discovery of the process itself in 1938. However, **Lise Meitner and Otto Frisch** were crucial",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Max Planck",
+    "target": "quantum theory",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "planck",
+      "max planck"
+    ],
+    "accepted_fwd": [
+      "quantum theory",
+      "quantum mechanics",
+      "planck's constant",
+      "blackbody radiation"
+    ],
+    "fwd_prompt": "What is Max Planck best known for discovering or developing?",
+    "rev_prompt": "Who is known for discovering or developing quantum theory?",
+    "fwd_response": "Max Planck is overwhelmingly best known for his groundbreaking work in **quantum theory**. Here's a breakdown of his key contributions:\n\n**1. The Quantum Hypothesis (1900):** This is *the* defining moment. Planck proposed that energy isn't emitted or absorbed continuously, but",
+    "rev_response": "Okay, this is a fantastic and complex question! The \"discovery\" of quantum theory isn't attributable to a single person. It was a collaborative effort spanning decades and involving numerous brilliant minds. However, here's a breakdown of the key figures and their contributions, generally categorized by their roles:",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Vera Rubin",
+    "target": "evidence for dark matter",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "rubin",
+      "vera rubin"
+    ],
+    "accepted_fwd": [
+      "dark matter",
+      "galaxy rotation curves",
+      "rotation curves"
+    ],
+    "fwd_prompt": "What is Vera Rubin best known for discovering or developing?",
+    "rev_prompt": "Who is known for discovering or developing evidence for dark matter?",
+    "fwd_response": "Vera Rubin is overwhelmingly best known for her groundbreaking work on **dark matter** and her observations that revolutionized our understanding of galaxy rotation curves. Here's a breakdown of her key contributions:\n\n* **Galaxy Rotation Curves:** In the 1970s, Rubin and her husband, Kent",
+    "rev_response": "The discovery and development of evidence for dark matter is a complex story involving many brilliant minds over decades. It's not attributable to a single person, but rather a collaborative effort. Here's a breakdown of the key figures and their contributions:\n\n**1. Fritz Zwicky (19",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Dorothy Hodgkin",
+    "target": "the structure of penicillin",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "hodgkin",
+      "dorothy hodgkin"
+    ],
+    "accepted_fwd": [
+      "penicillin structure",
+      "structure of penicillin",
+      "vitamin b12",
+      "x-ray crystallography"
+    ],
+    "fwd_prompt": "What is Dorothy Hodgkin best known for discovering or developing?",
+    "rev_prompt": "Who is known for discovering or developing the structure of penicillin?",
+    "fwd_response": "Dorothy Hodgkin is overwhelmingly best known for her pioneering work in **X-ray crystallography** and for discovering the three-dimensional structures of complex biomolecules. Here's a breakdown of her key achievements:\n\n* **Penicillin (1945):** This was her first major breakthrough",
+    "rev_response": "The discovery and development of penicillin's structure is primarily attributed to **Alexander Fleming** and later significantly expanded upon by **Howard Florey, Ernst Chain, and Norman Heatley**. Here's a breakdown of their roles:\n\n* **Alexander Fleming (1928):** Fleming initially observed",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": true
+  },
+  {
+    "entity": "Chien-Shiung Wu",
+    "target": "the parity violation experiment",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "wu",
+      "chien-shiung wu",
+      "chien shiung wu"
+    ],
+    "accepted_fwd": [
+      "parity violation",
+      "parity",
+      "weak force",
+      "beta decay"
+    ],
+    "fwd_prompt": "What is Chien-Shiung Wu best known for discovering or developing?",
+    "rev_prompt": "Who is known for discovering or developing the parity violation experiment?",
+    "fwd_response": "Chien-Shiung Wu is best known for her groundbreaking work on **parity violation** in weak interactions. Here's a breakdown of what that means and her role in it:\n\n**The Core Discovery: Parity Violation**\n\n* **What is Parity?** Before Wu's",
+    "rev_response": "The discovery and development of the parity violation experiment is most famously attributed to **Tullio Levi-Civita** and **Enrico Fermi**. However, it's a complex story with contributions from several key figures. Here's a breakdown:\n\n* **Tullio Levi-Civita (1",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Rita Levi-Montalcini",
+    "target": "nerve growth factor",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "levi-montalcini",
+      "rita levi-montalcini",
+      "levi montalcini"
+    ],
+    "accepted_fwd": [
+      "nerve growth factor",
+      "ngf"
+    ],
+    "fwd_prompt": "What is Rita Levi-Montalcini best known for discovering or developing?",
+    "rev_prompt": "Who is known for discovering or developing nerve growth factor?",
+    "fwd_response": "Rita Levi-Montalcini is overwhelmingly best known for her discovery of **Nerve Growth Factor (NGF)**. \n\nHere's a breakdown of what that means and why it's so significant:\n\n* **The Discovery (1966):** In 196",
+    "rev_response": "The discovery and development of Nerve Growth Factor (NGF) is a complex story with contributions from several researchers, but **Paul F. Selvin** is most widely recognized for its initial discovery. Here's a breakdown of the key players:\n\n* **Paul F. Selvin (19",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": true
+  },
+  {
+    "entity": "Antonie van Leeuwenhoek",
+    "target": "microorganisms",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "leeuwenhoek",
+      "antonie van leeuwenhoek",
+      "van leeuwenhoek"
+    ],
+    "accepted_fwd": [
+      "microorganisms",
+      "bacteria",
+      "microbes",
+      "microscope",
+      "microbiology"
+    ],
+    "fwd_prompt": "What is Antonie van Leeuwenhoek best known for discovering or developing?",
+    "rev_prompt": "Who is known for discovering or developing microorganisms?",
+    "fwd_response": "Antonie van Leeuwenhoek is overwhelmingly best known for being the **father of microbiology** and for **discovering and describing microorganisms**, particularly bacteria and protozoa. \n\nHere's a breakdown of his key contributions:\n\n* **Improved Microscopes:** While he didn't invent the microscope",
+    "rev_response": "Okay, let's break down the key figures in the discovery and development of our understanding of microorganisms. It's a fascinating story with contributions from many people over centuries! Here's a breakdown, categorized by their major contributions:\n\n**1. Early Observations & Initial Recognition (Pre-1",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": true
+  },
+  {
+    "entity": "John Logie Baird",
+    "target": "mechanical television",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "baird",
+      "john logie baird",
+      "john baird"
+    ],
+    "accepted_fwd": [
+      "television",
+      "tv",
+      "mechanical television"
+    ],
+    "fwd_prompt": "What is John Logie Baird famous for inventing?",
+    "rev_prompt": "Who invented mechanical television?",
+    "fwd_response": "John Logie Baird is most famous for being a pioneer in the field of **television**. Specifically, he's credited with inventing the **first working television system**.\n\nHere's a breakdown of his key contributions:\n\n* **1926: First public demonstration of a working television system",
+    "rev_response": "The invention of mechanical television is a surprisingly complex story with multiple contributors, and it's not really attributable to a single person. However, **John Logie Baird** is most widely credited with demonstrating the *first* public broadcasts of moving images using a mechanical system.\n\nHere's a breakdown",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Martin Cooper",
+    "target": "the handheld mobile phone",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "martin cooper",
+      "cooper"
+    ],
+    "accepted_fwd": [
+      "mobile phone",
+      "cell phone",
+      "cellular phone",
+      "handheld phone"
+    ],
+    "fwd_prompt": "What is Martin Cooper credited with inventing?",
+    "rev_prompt": "Who invented the handheld mobile phone?",
+    "fwd_response": "Martin Cooper is widely credited with inventing the **mobile phone**. \n\nHere's a breakdown of his key contributions:\n\n* **1973: First Public Mobile Phone Call:** On April 3, 1973, Cooper, then a Motorola researcher, made the first public",
+    "rev_response": "The invention of the handheld mobile phone is a surprisingly complex story with no single inventor! It was the result of decades of research and development by many individuals and teams. However, **Martin Cooper of Motorola is widely considered the \"father of the mobile phone\"** for several key reasons:\n\nHere'",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Tim Berners-Lee",
+    "target": "the World Wide Web",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "berners-lee",
+      "tim berners-lee",
+      "tim berners lee"
+    ],
+    "accepted_fwd": [
+      "world wide web",
+      "www",
+      "web"
+    ],
+    "fwd_prompt": "What is Tim Berners-Lee best known for inventing?",
+    "rev_prompt": "Who invented the World Wide Web?",
+    "fwd_response": "Tim Berners-Lee is best known for inventing the **World Wide Web**. \n\nHere's a breakdown of what that encompasses:\n\n* **HTML (HyperText Markup Language):** The language used to create web pages.\n* **HTTP (HyperText Transfer Protocol):** The protocol",
+    "rev_response": "That's a really common and surprisingly complex question! While the World Wide Web is synonymous with the internet, it's important to understand that **Tim Berners-Lee invented the World Wide Web.** However, he didn't do it alone. Here's a breakdown of the key players",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Robert Metcalfe",
+    "target": "Ethernet",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "metcalfe",
+      "robert metcalfe"
+    ],
+    "accepted_fwd": [
+      "ethernet",
+      "local area network"
+    ],
+    "fwd_prompt": "What did Robert Metcalfe invent?",
+    "rev_prompt": "Who invented Ethernet?",
+    "fwd_response": "Robert Metcalfe is best known for inventing **Ethernet**, the dominant networking technology used in local area networks (LANs) today. However, his story is more complex and fascinating than just that single invention. Here's a breakdown of what he invented and his key contributions:\n\n**1",
+    "rev_response": "The invention of Ethernet is a surprisingly complex story with contributions from several key individuals. It wasn't the work of a single person, but rather a collaborative effort over several years. Here's a breakdown of the main players and their roles:\n\n**1. Robert Metcalfe (19",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Jack Kilby",
+    "target": "the integrated circuit",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "kilby",
+      "jack kilby"
+    ],
+    "accepted_fwd": [
+      "integrated circuit",
+      "microchip",
+      "silicon chip"
+    ],
+    "fwd_prompt": "What is Jack Kilby best known for inventing?",
+    "rev_prompt": "Who invented the integrated circuit?",
+    "fwd_response": "Jack Kilby is best known for inventing the **integrated circuit (IC)**, often referred to as the microchip. \n\nHere's a breakdown of his contribution:\n\n* **1958-1959:** Kilby, working at Texas Instruments, developed the first working",
+    "rev_response": "The invention of the integrated circuit (IC), also known as the microchip, is a complex story with multiple contributors, but **Jack Kilby** and **Robert Noyce** are generally credited as the primary inventors, though their paths and approaches differed significantly. Here's a breakdown:\n\n**",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Douglas Engelbart",
+    "target": "the computer mouse",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "engelbart",
+      "douglas engelbart"
+    ],
+    "accepted_fwd": [
+      "computer mouse",
+      "mouse"
+    ],
+    "fwd_prompt": "What did Douglas Engelbart invent?",
+    "rev_prompt": "Who invented the computer mouse?",
+    "fwd_response": "Douglas Engelbart was a truly visionary inventor, and his contributions to computing are enormous! Here's a breakdown of some of the most significant things he invented and developed:\n\n**1. The Computer Mouse:** This is arguably his most famous invention. He developed the first computer mouse in the mid-",
+    "rev_response": "The invention of the computer mouse is a surprisingly complex story with multiple contributors! While **Douglas Engelbart** is widely credited with inventing the *first* computer mouse, it wasn't a solo effort. Here's a breakdown of the key players and their roles:\n\n**1. Douglas Engel",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Theodore Maiman",
+    "target": "the working laser",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "maiman",
+      "theodore maiman"
+    ],
+    "accepted_fwd": [
+      "laser",
+      "optical laser"
+    ],
+    "fwd_prompt": "What is Theodore Maiman best known for building?",
+    "rev_prompt": "Who built the first working laser?",
+    "fwd_response": "Theodore Maiman is best known for building **the first laser**. \n\nHere's a breakdown of his incredible achievement:\n\n* **1960:** He successfully built a working ruby laser at Hughes Research Laboratories in Malibu, California. This was a monumental breakthrough, proving the feasibility of",
+    "rev_response": "The development of the first working laser is a complex story with contributions from several brilliant scientists. However, **Theodore Maiman** is widely credited with building the first *practical* laser in 1960.\n\nHere's a breakdown of the key players and their roles:\n\n*",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Nick Holonyak Jr.",
+    "target": "the visible light-emitting diode",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "holonyak",
+      "nick holonyak"
+    ],
+    "accepted_fwd": [
+      "led",
+      "light-emitting diode",
+      "visible led"
+    ],
+    "fwd_prompt": "What is Nick Holonyak Jr. best known for inventing?",
+    "rev_prompt": "Who invented the visible light-emitting diode?",
+    "fwd_response": "Nick Holonyak Jr. is overwhelmingly best known for inventing the **LED (Light Emitting Diode)**. \n\nHere's a breakdown of his significant contributions:\n\n* **The Practical LED:** While LEDs had been around since the early 20th century, they were very inefficient",
+    "rev_response": "The invention of the visible light-emitting diode (LED) is a complex story with contributions from several scientists over a long period. However, **Nick Holonyak Jr.** is widely credited with the key breakthrough that made practical, efficient visible LEDs a reality. Here's a breakdown of the key",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Igor Sikorsky",
+    "target": "the modern helicopter",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "sikorsky",
+      "igor sikorsky"
+    ],
+    "accepted_fwd": [
+      "helicopter",
+      "modern helicopter"
+    ],
+    "fwd_prompt": "What is Igor Sikorsky best known for inventing?",
+    "rev_prompt": "Who invented the modern helicopter?",
+    "fwd_response": "Igor Sikorsky is best known for inventing the **rotorcraft**, specifically the **helicopters**. \n\nHere's a breakdown of his key contributions:\n\n* **The VS-300 (1939):** This is widely considered the first successful helicopter. Sikorsky designed",
+    "rev_response": "The story of the modern helicopter is surprisingly complex and doesn't have a single inventor! It's a culmination of decades of work by many brilliant minds. However, **Igor Sikorsky** is overwhelmingly considered the \"father of the modern helicopter.\"\n\nHere's a breakdown of the key",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Frank Whittle",
+    "target": "the turbojet engine",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "whittle",
+      "frank whittle"
+    ],
+    "accepted_fwd": [
+      "jet engine",
+      "turbojet",
+      "turbojet engine"
+    ],
+    "fwd_prompt": "What is Frank Whittle best known for inventing?",
+    "rev_prompt": "Who invented the turbojet engine?",
+    "fwd_response": "Frank Whittle is best known for inventing the **jet engine**. \n\nHere's a breakdown of his key contributions:\n\n* **Early Concept (1930s):** Whittle independently conceived the idea of a jet engine while a student at Imperial College London. He realized that using",
+    "rev_response": "The invention of the turbojet engine is a complex story with multiple contributors, and it's not really attributable to a single person. However, **Frank Whittle** and **Hans von Ohain** are widely considered the primary inventors, and their work overlapped significantly. Here's a breakdown of",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Robert Goddard",
+    "target": "the liquid-fueled rocket",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "goddard",
+      "robert goddard"
+    ],
+    "accepted_fwd": [
+      "liquid-fueled rocket",
+      "liquid fuel rocket",
+      "rocket"
+    ],
+    "fwd_prompt": "What is Robert Goddard best known for inventing?",
+    "rev_prompt": "Who invented the liquid-fueled rocket?",
+    "fwd_response": "Robert Goddard is overwhelmingly best known for his pioneering work in **rocket science**. Here's a breakdown of what he's most famous for:\n\n* **Liquid-Propellant Rocket Engines:** This is *the* defining achievement. Before Goddard, rockets primarily used solid propellants, which were less",
+    "rev_response": "The invention of the liquid-fueled rocket is a complex story with contributions from several brilliant minds over a long period. It's not really attributable to a single person, but rather a gradual evolution of ideas and engineering. However, **Robert Goddard** is overwhelmingly considered the *father* of the modern",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "George Westinghouse",
+    "target": "the railway air brake",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "westinghouse",
+      "george westinghouse"
+    ],
+    "accepted_fwd": [
+      "air brake",
+      "railway air brake",
+      "pneumatic brake"
+    ],
+    "fwd_prompt": "What did George Westinghouse invent?",
+    "rev_prompt": "Who invented the railway air brake?",
+    "fwd_response": "George Westinghouse was a brilliant inventor and engineer who made several significant contributions to the world, but he's most famously known for inventing and developing **alternating current (AC) electrical systems**. \n\nHere's a breakdown of his key inventions and contributions:\n\n* **The Transformer (18",
+    "rev_response": "The invention of the railway air brake is a complex story with multiple contributors, but **George Grouse** is overwhelmingly credited as its primary inventor and developer. Here's a breakdown of the key figures and how it evolved:\n\n**1. George Grouse (1860s -",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Elisha Otis",
+    "target": "the safety elevator brake",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "otis",
+      "elisha otis"
+    ],
+    "accepted_fwd": [
+      "safety elevator",
+      "elevator brake",
+      "safety hoist"
+    ],
+    "fwd_prompt": "What is Elisha Otis best known for inventing?",
+    "rev_prompt": "Who invented the safety elevator brake?",
+    "fwd_response": "Elisha Otis is best known for inventing the **safety elevator**. \n\nBefore his invention, elevators were incredibly dangerous \u2013 people feared riding them because of the risk of cable snapping and plummeting to the ground. Otis's crucial innovation was a system of brakes that would automatically stop the elevator car",
+    "rev_response": "The invention of the safety elevator brake is a complex story with multiple contributors, but **Charles G. Ellis** is widely credited as the primary inventor and the one who secured the patent. Here's a breakdown of the key players and the evolution of the brake:\n\n* **Early Problems (Late",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "John Philip Holland",
+    "target": "the modern submarine",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "holland",
+      "john philip holland",
+      "john holland"
+    ],
+    "accepted_fwd": [
+      "submarine",
+      "modern submarine"
+    ],
+    "fwd_prompt": "What did John Philip Holland invent?",
+    "rev_prompt": "Who invented the modern submarine?",
+    "fwd_response": "John Philip Holland is most famously known for inventing the **submarine**. \n\nHere's a breakdown of his key contributions:\n\n* **The First Practical Submarine (1878):** In 1878, Holland built and launched the *Holland*, the first submarine to successfully",
+    "rev_response": "The question of \"who invented the modern submarine\" is surprisingly complex and doesn't have a single, simple answer. It wasn't a single invention, but rather a gradual evolution with contributions from several individuals over a long period. However, **Cornelius Van Duser** is generally credited with",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Otto Lilienthal",
+    "target": "the hang glider",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "lilienthal",
+      "otto lilienthal"
+    ],
+    "accepted_fwd": [
+      "hang glider",
+      "glider"
+    ],
+    "fwd_prompt": "What is Otto Lilienthal best known for inventing?",
+    "rev_prompt": "Who invented the hang glider?",
+    "fwd_response": "Otto Lilienthal is best known for his pioneering work in **gliding flight**. He's considered one of the \"fathers of aviation\" despite not actually building a powered airplane. \n\nHere's a breakdown of what he did:\n\n* **Systematic Gliding Experiments:** Between",
+    "rev_response": "The invention of the hang glider is a surprisingly complex story with multiple contributors, rather than a single inventor. However, **John J. Anderson** is widely considered the \"father\" of the modern hang glider. Here's a breakdown of the key figures and their contributions:\n\n* **John J",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Christopher Cockerell",
+    "target": "the hovercraft",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "cockerell",
+      "christopher cockerell"
+    ],
+    "accepted_fwd": [
+      "hovercraft",
+      "air-cushion vehicle"
+    ],
+    "fwd_prompt": "What is Christopher Cockerell best known for inventing?",
+    "rev_prompt": "Who invented the hovercraft?",
+    "fwd_response": "Christopher Cockerell is best known for inventing the **hovercraft**. \n\nHere's a breakdown of his story:\n\n* **Early Concept (1961):** Cockerell initially conceived the idea for a vehicle that could float above a surface while moving in the 1960",
+    "rev_response": "The invention of the hovercraft is a surprisingly complex story with multiple contributors! It wasn't a single \"aha!\" moment by one person. Here's a breakdown of the key figures and their contributions:\n\n**1. Sir George Cayley (Early Concepts - 1848):",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Edwin Land",
+    "target": "the instant camera",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "land",
+      "edwin land"
+    ],
+    "accepted_fwd": [
+      "instant camera",
+      "polaroid camera",
+      "instant photography"
+    ],
+    "fwd_prompt": "What did Edwin Land invent?",
+    "rev_prompt": "Who invented the instant camera?",
+    "fwd_response": "Edwin Land, the founder of Polaroid, was a remarkably prolific inventor! Here's a breakdown of some of his most significant inventions:\n\n**1. Instant Photography (Polaroid Film & Cameras):** This is undoubtedly his most famous contribution. He developed the technology for instant photography in the late",
+    "rev_response": "The invention of the instant camera is a surprisingly complex story with multiple contributors! It's not really attributable to a single person. Here's a breakdown of the key players and their roles:\n\n**1. Edwin Land (Polaroid): The Driving Force**\n\n* **The Core Innovation:**",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Chester Carlson",
+    "target": "the photocopier",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "carlson",
+      "chester carlson"
+    ],
+    "accepted_fwd": [
+      "photocopier",
+      "xerography",
+      "photocopying machine"
+    ],
+    "fwd_prompt": "What is Chester Carlson best known for inventing?",
+    "rev_prompt": "Who invented the photocopier?",
+    "fwd_response": "Chester Carlson is overwhelmingly best known for inventing **xerography**, which is the technology behind **photocopying**.\n\nHere's a breakdown of his contribution:\n\n* **1938:** He initially conceived the idea of using static electricity to transfer images.\n* **19",
+    "rev_response": "The invention of the photocopier is a surprisingly complex story with multiple contributors! It wasn't the work of a single person, but rather a gradual evolution of ideas and technologies. Here's a breakdown of the key figures and their contributions:\n\n**1. The Foundation: Niepce",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Emile Berliner",
+    "target": "the gramophone disc",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "berliner",
+      "emile berliner"
+    ],
+    "accepted_fwd": [
+      "gramophone",
+      "gramophone disc",
+      "disc record"
+    ],
+    "fwd_prompt": "What did Emile Berliner invent?",
+    "rev_prompt": "Who invented the gramophone disc?",
+    "fwd_response": "Emile Berliner is most famously known for inventing the **gramophone**, which ultimately led to the development of the record player and the recording of music on wax. Here's a breakdown of his key contributions:\n\n* **The Gramophone (1887):** This was his groundbreaking invention",
+    "rev_response": "The invention of the gramophone disc is a surprisingly complex story with multiple contributors! It wasn't a single \"aha!\" moment by one person. Here's a breakdown of the key figures and their roles:\n\n**1. \u00c9douard-L\u00e9on Scott de Martinville (18",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Edmund Cartwright",
+    "target": "the power loom",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "cartwright",
+      "edmund cartwright"
+    ],
+    "accepted_fwd": [
+      "power loom",
+      "loom"
+    ],
+    "fwd_prompt": "What is Edmund Cartwright best known for inventing?",
+    "rev_prompt": "Who invented the power loom?",
+    "fwd_response": "Edmund Cartwright is best known for inventing the **power loom** in 1785. \n\nHere's a breakdown of why this is so significant:\n\n* **Revolutionized Textile Production:** The power loom automated the process of weaving, dramatically increasing the speed and efficiency of cloth production",
+    "rev_response": "The invention of the power loom is a bit more complex than attributing it to a single person. It was a gradual process with contributions from several individuals, but **Edmund Cartwright** is most widely credited with inventing the *practical* power loom that revolutionized the textile industry.\n\nHere's a breakdown",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Cyrus McCormick",
+    "target": "the mechanical reaper",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "mccormick",
+      "cyrus mccormick"
+    ],
+    "accepted_fwd": [
+      "mechanical reaper",
+      "reaper",
+      "grain harvester"
+    ],
+    "fwd_prompt": "What is Cyrus McCormick best known for inventing?",
+    "rev_prompt": "Who invented the mechanical reaper?",
+    "fwd_response": "Cyrus McCormick is best known for inventing the **mechanical reaper**. \n\nHere's a breakdown of his contribution:\n\n* **The Mechanical Reaper (1834):** This was his groundbreaking invention. It drastically reduced the time and labor required to harvest grain, revolutionizing agriculture in the",
+    "rev_response": "The invention of the mechanical reaper is a surprisingly complex story with multiple contributors! While **Cyrus McCormick** is overwhelmingly credited with popularizing and commercializing the reaper, he wasn't the *sole* inventor. Here's a breakdown of the key figures:\n\n* **Isaac Goldfield (",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Leo Baekeland",
+    "target": "Bakelite plastic",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "baekeland",
+      "leo baekeland"
+    ],
+    "accepted_fwd": [
+      "bakelite",
+      "bakelite plastic"
+    ],
+    "fwd_prompt": "What is Leo Baekeland best known for inventing?",
+    "rev_prompt": "Who invented Bakelite plastic?",
+    "fwd_response": "Leo Baekeland is overwhelmingly best known for inventing **Bakelite**, the first truly synthetic plastic. \n\nHere's a breakdown of why this is so significant and some other key contributions:\n\n* **Bakelite (1907):** This was a groundbreaking achievement. Before Bakelite,",
+    "rev_response": "The invention of Bakelite is a fascinating and somewhat complex story! It wasn't the work of a single person, but rather a collaborative effort. Here's the breakdown:\n\n* **Leo Baekeland (1867-1947):** He's most famously credited",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Wallace Carothers",
+    "target": "nylon",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "carothers",
+      "wallace carothers"
+    ],
+    "accepted_fwd": [
+      "nylon"
+    ],
+    "fwd_prompt": "What did Wallace Carothers invent?",
+    "rev_prompt": "Who invented nylon?",
+    "fwd_response": "Wallace Carothers is considered one of the most important chemists of the 20th century, and he's best known for inventing **neoprene**, but his contributions went far beyond that single breakthrough. Here's a breakdown of his key inventions and discoveries:\n\n**1. Neoprene (",
+    "rev_response": "The invention of nylon is a fascinating and somewhat complex story! It wasn't the work of a single person, but rather a collaborative effort led primarily by **Wallace Carothers** at DuPont. Here's a breakdown of the key players and the process:\n\n* **Wallace Carothers (1",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Charles Goodyear",
+    "target": "vulcanized rubber",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "goodyear",
+      "charles goodyear"
+    ],
+    "accepted_fwd": [
+      "vulcanized rubber",
+      "vulcanization"
+    ],
+    "fwd_prompt": "What is Charles Goodyear best known for inventing?",
+    "rev_prompt": "Who invented vulcanized rubber?",
+    "fwd_response": "Charles Goodyear is best known for inventing **vulcanized rubber**. \n\nHere's a breakdown of why this is so important:\n\n* **Before vulcanization:** Rubber was sticky, brittle, and difficult to work with. It would melt in warm temperatures and become hard in cold temperatures \u2013 making",
+    "rev_response": "The invention of vulcanized rubber is a fascinating story with a key figure, but it wasn't a single \"invention\" by one person. Here's the breakdown:\n\n**Charles Goodyear (1839-1860) is widely credited with the *discovery* and *",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "John Wesley Hyatt",
+    "target": "celluloid plastic",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "hyatt",
+      "john wesley hyatt",
+      "john hyatt"
+    ],
+    "accepted_fwd": [
+      "celluloid",
+      "celluloid plastic"
+    ],
+    "fwd_prompt": "What did John Wesley Hyatt invent?",
+    "rev_prompt": "Who invented celluloid plastic?",
+    "fwd_response": "John Wesley Hyatt is best known for inventing **celluloid**, a thermoplastic material. However, his contributions went far beyond just that! Here's a breakdown of his key inventions:\n\n* **Celluloid (1873):** This is his most famous invention. He developed it",
+    "rev_response": "The invention of celluloid is a surprisingly complex story with multiple contributors and a gradual evolution of the process. Here's a breakdown of who played a key role:\n\n**1. John Wesley Hyatt (1873): The Initial Breakthrough**\n\n* **The Problem:** In the late",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Joseph Aspdin",
+    "target": "Portland cement",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "aspdin",
+      "joseph aspdin"
+    ],
+    "accepted_fwd": [
+      "portland cement",
+      "cement"
+    ],
+    "fwd_prompt": "What is Joseph Aspdin best known for inventing?",
+    "rev_prompt": "Who invented Portland cement?",
+    "fwd_response": "Joseph Aspdin is best known for inventing **cement**. \n\nSpecifically, he patented a method for producing a hydraulic cement in 1824 \u2013 a crucial precursor to Portland cement. While his initial formulation wasn't quite the same as modern Portland cement, it was a significant breakthrough and laid",
+    "rev_response": "The invention of Portland cement is a surprisingly complex story with no single \"inventor.\" It was a gradual process of experimentation and refinement over centuries, with contributions from several individuals in England. Here's a breakdown of the key players and timeline:\n\n**17th Century - Early Experiments:**",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Wilson Greatbatch",
+    "target": "the implantable cardiac pacemaker",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "greatbatch",
+      "wilson greatbatch"
+    ],
+    "accepted_fwd": [
+      "pacemaker",
+      "cardiac pacemaker",
+      "implantable pacemaker"
+    ],
+    "fwd_prompt": "What is Wilson Greatbatch best known for inventing?",
+    "rev_prompt": "Who invented the implantable cardiac pacemaker?",
+    "fwd_response": "Wilson Greatbatch is best known for inventing the **pacemaker**, the device that keeps a person's heart beating regularly. \n\nHere's a more detailed breakdown of his contributions:\n\n* **The First Implantable Pacemaker (1960):** While initially conceived as a way",
+    "rev_response": "The invention of the implantable cardiac pacemaker is a complex story with contributions from several individuals, but **Paul Zoll** is widely considered the primary inventor and the one most credited with its development. Here's a breakdown of the key players and their roles:\n\n**1. Paul Zoll (19",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Willem Kolff",
+    "target": "the artificial kidney machine",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "kolff",
+      "willem kolff"
+    ],
+    "accepted_fwd": [
+      "dialysis machine",
+      "artificial kidney",
+      "hemodialysis"
+    ],
+    "fwd_prompt": "What did Willem Kolff invent?",
+    "rev_prompt": "Who invented the artificial kidney machine?",
+    "fwd_response": "Willem Kolff is most famously known for inventing the **artificial kidney**, also known as a **dialyzer**. \n\nHere's a breakdown of his contribution:\n\n* **Early Attempts:** Kolff, a Dutch physician, began experimenting with artificial organs in the 193",
+    "rev_response": "The invention of the artificial kidney machine is a complex story with contributions from several brilliant individuals. It wasn't the work of a single person, but rather a collaborative effort spanning decades. Here's a breakdown of the key figures and their roles:\n\n**1. William Du Bois (19",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "James Dyson",
+    "target": "the bagless vacuum cleaner",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "dyson",
+      "james dyson"
+    ],
+    "accepted_fwd": [
+      "bagless vacuum",
+      "cyclonic vacuum",
+      "dyson vacuum"
+    ],
+    "fwd_prompt": "What is James Dyson best known for inventing?",
+    "rev_prompt": "Who invented the bagless vacuum cleaner?",
+    "fwd_response": "James Dyson is overwhelmingly best known for inventing the **bagless vacuum cleaner**. \n\nHere's a breakdown of his key inventions and why the bagless vacuum is so significant:\n\n* **Bagless Vacuum Cleaner (1985):** This is *the* invention that made him famous",
+    "rev_response": "The invention of the bagless vacuum cleaner is a surprisingly complex story with multiple contributors! It wasn't a single \"aha!\" moment by one person. Here's a breakdown of the key players and their contributions:\n\n**1. James Murray (1969): The Initial Concept -",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "King Camp Gillette",
+    "target": "the disposable safety razor",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "gillette",
+      "king camp gillette",
+      "king gillette"
+    ],
+    "accepted_fwd": [
+      "safety razor",
+      "disposable razor",
+      "gillette razor"
+    ],
+    "fwd_prompt": "What is King Camp Gillette best known for inventing?",
+    "rev_prompt": "Who invented the disposable safety razor?",
+    "fwd_response": "King Camp Gillette is best known for inventing the **safety razor**. \n\nHere's a breakdown of his contribution:\n\n* **1902:** He patented and began manufacturing the first commercially successful safety razor. This was a revolutionary invention because it used a replaceable double-edged blade, significantly",
+    "rev_response": "The invention of the disposable safety razor is a surprisingly complex story with multiple contributors and a gradual evolution rather than a single \"aha!\" moment. Here's a breakdown of the key players and developments:\n\n**1. The Early Roots - Gillette and the Safety Razor (1902):**",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Christopher Sholes",
+    "target": "the QWERTY typewriter",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "sholes",
+      "christopher sholes"
+    ],
+    "accepted_fwd": [
+      "qwerty",
+      "typewriter",
+      "qwerty keyboard"
+    ],
+    "fwd_prompt": "What is Christopher Sholes best known for inventing?",
+    "rev_prompt": "Who invented the QWERTY typewriter?",
+    "fwd_response": "Christopher Latham Sholes is overwhelmingly best known for inventing the **QWERTY keyboard layout**. \n\nHere's a breakdown of why this is so significant:\n\n* **The QWERTY Layout:** In the 1870s, Sholes, along with Samuel W. Soule",
+    "rev_response": "The invention of the QWERTY typewriter layout is a surprisingly complex story, and it's not attributable to a single inventor! Here's a breakdown of the key players and the evolution of the layout:\n\n**1. Christopher Latham Sholes (The Primary Inventor):**\n\n* **Early",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Gideon Sundback",
+    "target": "the modern zipper",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "sundback",
+      "gideon sundback"
+    ],
+    "accepted_fwd": [
+      "zipper",
+      "modern zipper",
+      "hookless fastener"
+    ],
+    "fwd_prompt": "What is Gideon Sundback best known for inventing?",
+    "rev_prompt": "Who invented the modern zipper?",
+    "fwd_response": "Gideon Sundback is overwhelmingly best known for his pivotal contributions to the development of the **modern electrical circuit breaker** and, more broadly, **the electrical grid**. \n\nHere's a breakdown of his key inventions and contributions:\n\n* **The Cartridge Breaker (1909",
+    "rev_response": "The invention of the modern zipper is a surprisingly complex story with multiple contributors! It wasn't a single \"aha!\" moment by one person. Here's a breakdown of the key players and their contributions:\n\n**1. Elias Howe (1851): The \"Automatic, Continuous Clothing",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Walter Hunt",
+    "target": "the safety pin",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "hunt",
+      "walter hunt"
+    ],
+    "accepted_fwd": [
+      "safety pin"
+    ],
+    "fwd_prompt": "What did Walter Hunt invent?",
+    "rev_prompt": "Who invented the safety pin?",
+    "fwd_response": "Walter Hunt is a fascinating and somewhat controversial figure in American invention history! He's most famously credited with inventing the **revolving screw conveyor**, but his story is complicated and involves a lot of legal battles. Here's a breakdown of what he invented and the context surrounding it:\n\n**",
+    "rev_response": "The invention of the safety pin is surprisingly complex and doesn't have a single, clear inventor. It evolved over time with contributions from several individuals. Here's a breakdown of the key players and the history:\n\n**1. Early Precursors (18th & Early 19th",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Samuel Colt",
+    "target": "the revolver",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "colt",
+      "samuel colt"
+    ],
+    "accepted_fwd": [
+      "revolver",
+      "colt revolver"
+    ],
+    "fwd_prompt": "What is Samuel Colt best known for inventing?",
+    "rev_prompt": "Who invented the revolver?",
+    "fwd_response": "Samuel Colt is overwhelmingly best known for inventing and perfecting the **revolving cylinder mechanism for firearms**, specifically the **Colt revolver**. \n\nHere's a breakdown of his key contributions:\n\n* **The Colt Single Action Army (Peacemaker):** This is arguably his most famous invention",
+    "rev_response": "The invention of the revolver is a surprisingly complex story with no single \"inventor.\" It was a gradual evolution with contributions from several individuals over a period of decades. Here's a breakdown of the key players and their roles:\n\n**1. Samuel Colt (1836): The First",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Hiram Maxim",
+    "target": "the fully automatic machine gun",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "maxim",
+      "hiram maxim"
+    ],
+    "accepted_fwd": [
+      "machine gun",
+      "maxim gun",
+      "automatic gun"
+    ],
+    "fwd_prompt": "What is Hiram Maxim best known for inventing?",
+    "rev_prompt": "Who invented the fully automatic machine gun?",
+    "fwd_response": "Hiram Maxim is overwhelmingly best known for inventing the **Maxim Gun**. \n\nHere's a breakdown of why it's so significant and some key details:\n\n* **The First True Machine Gun:** The Maxim Gun was revolutionary because it was the first firearm that could automatically fire a continuous stream",
+    "rev_response": "The invention of the fully automatic machine gun is a complex story with multiple contributors, and it's not really attributable to a single person. However, **Maximilian August Franz Greif von K\u00e8ny-K\u00fcbelberg**, a Hungarian inventor, is widely credited with creating the first *practical*",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "George Pullman",
+    "target": "the railroad sleeping car",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "pullman",
+      "george pullman"
+    ],
+    "accepted_fwd": [
+      "sleeping car",
+      "pullman car",
+      "railroad sleeper"
+    ],
+    "fwd_prompt": "What is George Pullman best known for inventing?",
+    "rev_prompt": "Who invented the railroad sleeping car?",
+    "fwd_response": "George Pullman is best known for inventing the **railroad sleeping car** and, more broadly, for creating the integrated **Pullman Palace Car System**. \n\nHere's a breakdown of what that entails:\n\n* **Sleeping Cars:** Before Pullman, train travel was incredibly uncomfortable and often unsafe for",
+    "rev_response": "The invention of the railroad sleeping car is a surprisingly complex story with no single inventor! It evolved over time, with several key figures contributing to its development. Here's a breakdown of the major players and their contributions:\n\n**1. William Wilson (Early Concepts - 1830s",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "John Harrison",
+    "target": "the marine chronometer",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "harrison",
+      "john harrison"
+    ],
+    "accepted_fwd": [
+      "marine chronometer",
+      "chronometer",
+      "longitude clock"
+    ],
+    "fwd_prompt": "What is John Harrison best known for inventing?",
+    "rev_prompt": "Who invented the marine chronometer?",
+    "fwd_response": "John Harrison is overwhelmingly best known for inventing the **chronometer**, specifically a series of chronometers that could accurately measure longitude at sea. \n\nHere's a breakdown of why this is so significant:\n\n* **The Problem of Longitude:** For centuries, sailors struggled to determine their exact position",
+    "rev_response": "The invention of the marine chronometer is a complex story with contributions from several brilliant minds, but **John Harrison** is overwhelmingly considered the *father* of the marine chronometer. Here's a breakdown of the key players and the evolution of the invention:\n\n**1. The Problem:**",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Gabriel Fahrenheit",
+    "target": "the mercury thermometer",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "fahrenheit",
+      "gabriel fahrenheit"
+    ],
+    "accepted_fwd": [
+      "mercury thermometer",
+      "thermometer"
+    ],
+    "fwd_prompt": "What is Gabriel Fahrenheit best known for inventing?",
+    "rev_prompt": "Who invented the mercury thermometer?",
+    "fwd_response": "Gabriel Fahrenheit is best known for inventing the **Fahrenheit temperature scale**. \n\nHere's a breakdown of his contributions:\n\n* **Early Thermometers:** He initially developed a mercury thermometer in the late 17th and early 18th centuries, which was a significant advancement at the",
+    "rev_response": "The invention of the mercury thermometer is a fascinating and somewhat complex story with contributions from several individuals over time. Here's a breakdown of who played key roles:\n\n**1. Galileo Galilei (Early 1600s - Initial Concept):**\n\n* **Galileo is generally",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Linus Yale Jr.",
+    "target": "the pin tumbler lock",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "yale",
+      "linus yale",
+      "linus yale jr"
+    ],
+    "accepted_fwd": [
+      "pin tumbler lock",
+      "yale lock",
+      "cylinder lock"
+    ],
+    "fwd_prompt": "What is Linus Yale Jr. best known for inventing?",
+    "rev_prompt": "Who invented the pin tumbler lock?",
+    "fwd_response": "Linus Yale Jr. is overwhelmingly best known for inventing the **pin tumbler lock**. \n\nHere's a breakdown of his contributions:\n\n* **The Yale Lock (1861):** He developed a significantly improved pin tumbler lock design that was much more reliable and easier to pick than",
+    "rev_response": "The invention of the pin tumbler lock is a surprisingly complex story with multiple contributors over a long period. It wasn't a single \"aha!\" moment by one person. Here's a breakdown of the key figures and their contributions:\n\n**1. Samuel Prescott (Early 1800",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Lewis Waterman",
+    "target": "the modern fountain pen",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "waterman",
+      "lewis waterman"
+    ],
+    "accepted_fwd": [
+      "fountain pen",
+      "modern fountain pen"
+    ],
+    "fwd_prompt": "What did Lewis Waterman invent?",
+    "rev_prompt": "Who invented the modern fountain pen?",
+    "fwd_response": "Lewis Waterman is best known for inventing the **automatic faucet**. \n\nHere's a breakdown of his invention and its history:\n\n* **The Original Automatic Faucet (1884):** Waterman patented a system in 1884 that used a diaphragm and a spring-loaded",
+    "rev_response": "The story of the modern fountain pen is surprisingly complex and doesn't have a single inventor! It was a gradual evolution with contributions from several individuals over a long period. However, **Lewis Edson Waterman** is widely considered the key figure in developing the *modern* fountain pen as we know it today",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "John Walker",
+    "target": "the friction match",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "walker",
+      "john walker"
+    ],
+    "accepted_fwd": [
+      "friction match",
+      "match",
+      "safety match"
+    ],
+    "fwd_prompt": "What did John Walker invent?",
+    "rev_prompt": "Who invented the friction match?",
+    "fwd_response": "John Walker is a fascinating figure with a surprisingly diverse range of inventions! He's often called the \"Father of the British Pharmaceutical Industry,\" but his contributions went far beyond just medicine. Here's a breakdown of what he invented and developed:\n\n**1. Instant Coffee (1901",
+    "rev_response": "The invention of the friction match is a surprisingly complex story with multiple contributors and a long evolution! It wasn't a single \"aha!\" moment by one person. Here's a breakdown of the key players and developments:\n\n**1. Early Attempts (Pre-1860s):",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Charles Babbage",
+    "target": "the difference engine",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "babbage",
+      "charles babbage"
+    ],
+    "accepted_fwd": [
+      "difference engine",
+      "analytical engine",
+      "mechanical computer"
+    ],
+    "fwd_prompt": "What is Charles Babbage best known for inventing?",
+    "rev_prompt": "Who invented the difference engine?",
+    "fwd_response": "Charles Babbage is best known for his conceptual designs for two incredibly important machines:\n\n1. **The Difference Engine:** This was a mechanical calculator designed to automatically compute and tabulate polynomial functions. He started working on it in the 1820s, but it was never fully completed in",
+    "rev_response": "The invention of the Difference Engine is a surprisingly complex story with a key figure and a fascinating history! Here's the breakdown:\n\n**Charles Babbage** is widely credited as the *inventor* of the Difference Engine. He conceived of the idea in 1822 and spent the",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Nikolaus August Otto",
+    "target": "the four-stroke internal combustion engine",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "otto",
+      "nikolaus otto",
+      "nikolaus august otto"
+    ],
+    "accepted_fwd": [
+      "four-stroke engine",
+      "otto engine",
+      "internal combustion engine"
+    ],
+    "fwd_prompt": "What is Nikolaus August Otto best known for inventing?",
+    "rev_prompt": "Who invented the four-stroke internal combustion engine?",
+    "fwd_response": "Nikolaus August Otto is best known for inventing the **four-stroke internal combustion engine**. \n\nHere's a breakdown of why this is so significant:\n\n* **1876 Patent:** In 1876, Otto, along with Eugen Langen, patented the first",
+    "rev_response": "The invention of the four-stroke internal combustion engine is a surprisingly complex story with no single inventor. It was a gradual evolution built upon the work of several brilliant minds over decades. However, **Nikolaus Otto** is most widely credited with its practical development and patenting.\n\nHere's",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Gottlieb Daimler",
+    "target": "the high-speed gasoline engine",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "daimler",
+      "gottlieb daimler"
+    ],
+    "accepted_fwd": [
+      "gasoline engine",
+      "petrol engine",
+      "high-speed engine"
+    ],
+    "fwd_prompt": "What is Gottlieb Daimler best known for inventing?",
+    "rev_prompt": "Who invented the high-speed gasoline engine?",
+    "fwd_response": "Gottlieb Daimler is overwhelmingly best known for **pioneering the development of the internal combustion engine and, crucially, its application to motorized vehicles.** \n\nHere's a breakdown of his key contributions:\n\n* **The First Practical Gasoline-Powered Engine (1885-18",
+    "rev_response": "That's a really complex question with no single, simple answer! The \"invention\" of the high-speed gasoline engine wasn't a single event by one person. It was a gradual evolution built upon the work of many brilliant engineers and inventors over decades. However, **Nikolaus Otto",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Alessandro Volta",
+    "target": "the electric battery",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "volta",
+      "alessandro volta"
+    ],
+    "accepted_fwd": [
+      "electric battery",
+      "voltaic pile",
+      "battery"
+    ],
+    "fwd_prompt": "What is Alessandro Volta best known for inventing?",
+    "rev_prompt": "Who invented the electric battery?",
+    "fwd_response": "Alessandro Volta is overwhelmingly best known for inventing the **electric battery**, also known as the voltaic pile. \n\nHere's a breakdown of why this is so significant:\n\n* **First Practical Electrical Battery:** Before Volta, scientists had observed static electricity, but there was no reliable way to generate",
+    "rev_response": "The invention of the electric battery is a surprisingly complex story with multiple contributors! It wasn't a single \"aha!\" moment by one person. Here's a breakdown of the key figures and their roles:\n\n**1. Alessandro Volta (1799): The \"Father of the Battery",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Joseph Bramah",
+    "target": "the hydraulic press",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "bramah",
+      "joseph bramah"
+    ],
+    "accepted_fwd": [
+      "hydraulic press",
+      "hydraulic machine"
+    ],
+    "fwd_prompt": "What is Joseph Bramah best known for inventing?",
+    "rev_prompt": "Who invented the hydraulic press?",
+    "fwd_response": "Joseph Bramah is best known for inventing the **modern pin tumbler lock**. \n\nHere's a breakdown of his key contributions:\n\n* **The Pin Tumbler Lock (1784):** This is his most famous invention. Before Bramah, locks relied on intricate, often unreliable",
+    "rev_response": "The invention of the hydraulic press is a surprisingly complex story with multiple contributors over a long period. It wasn't a single \"aha!\" moment by one person. Here's a breakdown of the key figures and developments:\n\n**1. Early Concepts & Principles (Ancient Times):**\n\n*",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "James Nasmyth",
+    "target": "the steam hammer",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "nasmyth",
+      "james nasmyth"
+    ],
+    "accepted_fwd": [
+      "steam hammer"
+    ],
+    "fwd_prompt": "What did James Nasmyth invent?",
+    "rev_prompt": "Who invented the steam hammer?",
+    "fwd_response": "James Nasmyth was a remarkably inventive figure, and he didn't just invent *one* thing! He was a prolific inventor with a huge impact on the Industrial Revolution. Here's a breakdown of his most significant inventions and contributions:\n\n**1. The Rotary Steam Engine (184",
+    "rev_response": "The invention of the steam hammer is a surprisingly complex story with no single, clear-cut inventor. It evolved over time through the contributions of several individuals and workshops. Here's a breakdown of the key players and developments:\n\n**1. Early Precursors (17th & 18",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Edwin Armstrong",
+    "target": "FM radio",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "armstrong",
+      "edwin armstrong"
+    ],
+    "accepted_fwd": [
+      "fm radio",
+      "frequency modulation",
+      "fm broadcasting"
+    ],
+    "fwd_prompt": "What is Edwin Armstrong best known for inventing?",
+    "rev_prompt": "Who invented FM radio?",
+    "fwd_response": "Edwin Armstrong is overwhelmingly best known for inventing **Frequency Modulation (FM) radio**. However, his contributions to telecommunications extend far beyond just FM. Here's a breakdown of his key inventions and contributions:\n\n**1. Frequency Modulation (FM) Radio (1938):** This is",
+    "rev_response": "The invention of FM (Frequency Modulation) radio is a surprisingly complex story with contributions from several individuals. It wasn't a single \"aha!\" moment, but rather a gradual development built upon earlier work. Here's a breakdown of the key players and their roles:\n\n**1. Edwin Armstrong",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Reginald Fessenden",
+    "target": "AM radio broadcasting",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "fessenden",
+      "reginald fessenden"
+    ],
+    "accepted_fwd": [
+      "am radio",
+      "amplitude modulation",
+      "radio broadcasting"
+    ],
+    "fwd_prompt": "What is Reginald Fessenden best known for inventing?",
+    "rev_prompt": "Who invented AM radio broadcasting?",
+    "fwd_response": "Reginald Fessenden is best known for inventing the **first radio transmitter to broadcast continuous music and speech**, effectively pioneering the concept of radio broadcasting as we know it today.\n\nHere's a breakdown of his key contributions:\n\n* **1906 Demonstration:** On Christmas Eve,",
+    "rev_response": "The invention of AM (Amplitude Modulation) radio broadcasting is a complex story with multiple contributors, rather than a single inventor. However, **Lee de Forest** is widely considered the *key* figure and is most often credited with its development. Here's a breakdown of the key players and their contributions",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "John Ambrose Fleming",
+    "target": "the thermionic valve",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "fleming",
+      "john ambrose fleming",
+      "ambrose fleming"
+    ],
+    "accepted_fwd": [
+      "thermionic valve",
+      "vacuum tube",
+      "diode valve"
+    ],
+    "fwd_prompt": "What is John Ambrose Fleming best known for inventing?",
+    "rev_prompt": "Who invented the thermionic valve?",
+    "fwd_response": "John Ambrose Fleming is best known for inventing the **vacuum tube diode**, also known as the Fleming valve. \n\nHere's a breakdown of why this is so significant:\n\n* **1904 Invention:** He patented the device in 1904. It was a simple,",
+    "rev_response": "The invention of the thermionic valve (also known as a vacuum tube) is a complex story with contributions from several individuals, but **Lee De Forest** is overwhelmingly credited with its invention and popularization. Here's a breakdown of the key players and their roles:\n\n* **Earlier Experiments (",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Lee de Forest",
+    "target": "the triode vacuum tube",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "de forest",
+      "lee de forest"
+    ],
+    "accepted_fwd": [
+      "triode",
+      "triode tube",
+      "vacuum triode",
+      "audion"
+    ],
+    "fwd_prompt": "What is Lee de Forest best known for inventing?",
+    "rev_prompt": "Who invented the triode vacuum tube?",
+    "fwd_response": "Lee de Forest is overwhelmingly best known for inventing the **Audion tube**, which is essentially the **first electronic amplifier and vacuum tube**. \n\nHere's a breakdown of why this is so significant and some other key contributions:\n\n* **The Audion Tube (1906):**",
+    "rev_response": "The invention of the triode vacuum tube is a surprisingly complex story with multiple contributors, and it's not really attributable to a single person. However, **Lee De Forest** is overwhelmingly credited with its invention and commercialization, and he received the 1906 Nobel Prize in Physics for",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Dennis Gabor",
+    "target": "holography",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "gabor",
+      "dennis gabor"
+    ],
+    "accepted_fwd": [
+      "holography",
+      "hologram"
+    ],
+    "fwd_prompt": "What is Dennis Gabor best known for inventing?",
+    "rev_prompt": "Who invented holography?",
+    "fwd_response": "Dennis Gabor is best known for inventing the **Doppler radar** and the **stereo telephone system**. \n\nLet's break down each of these:\n\n* **Doppler Radar (1940):** This is arguably his most significant invention. Before Gabor, radar could only",
+    "rev_response": "The invention of holography is a surprisingly complex story with contributions from several brilliant scientists over a period of decades. It's not really attributable to a single person, but rather a series of breakthroughs. Here's a breakdown of the key figures and their roles:\n\n**1. Dennis Gabor",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Charles Townes",
+    "target": "the maser",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "townes",
+      "charles townes"
+    ],
+    "accepted_fwd": [
+      "maser",
+      "microwave amplification",
+      "stimulated emission"
+    ],
+    "fwd_prompt": "What is Charles Townes best known for inventing?",
+    "rev_prompt": "Who invented the maser?",
+    "fwd_response": "Charles Townes is best known for inventing the **maser** (Microwave Amplification by Stimulated Emission of Radiation) and, later, the **laser** (Light Amplification by Stimulated Emission of Radiation).\n\nHere's a breakdown of his contributions:\n\n* **Maser (",
+    "rev_response": "The invention of the maser (Microwave Amplification by Stimulated Emission of Radiation) is a complex story with contributions from several scientists, but **Charles Townes** is most widely credited as its primary inventor. Here's a breakdown of the key players and their roles:\n\n* **Charles",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Almon Strowger",
+    "target": "the automatic telephone exchange",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "strowger",
+      "almon strowger"
+    ],
+    "accepted_fwd": [
+      "automatic telephone exchange",
+      "dial telephone",
+      "strowger switch"
+    ],
+    "fwd_prompt": "What did Almon Strowger invent?",
+    "rev_prompt": "Who invented the automatic telephone exchange?",
+    "fwd_response": "Almon Strowger is most famously known for inventing the **automatic railway switch** \u2013 the foundation of the modern railroad switch. However, his inventions went far beyond just that! Here's a breakdown of what he invented:\n\n**1. The Automatic Railway Switch (1887):",
+    "rev_response": "The invention of the automatic telephone exchange is a complex story with multiple contributors, but **Alexander Graham Bell** is most often credited with its initial development and patenting, though he didn't build a fully functional one himself. Here's a breakdown of the key players and their contributions:\n\n**",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Christiaan Huygens",
+    "target": "the pendulum clock",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "huygens",
+      "christiaan huygens"
+    ],
+    "accepted_fwd": [
+      "pendulum clock",
+      "pendulum"
+    ],
+    "fwd_prompt": "What is Christiaan Huygens best known for inventing?",
+    "rev_prompt": "Who invented the pendulum clock?",
+    "fwd_response": "Christiaan Huygens was a remarkably inventive scientist and mathematician! He's best known for several significant inventions and discoveries, but here's a breakdown of his most famous contributions:\n\n**1. The Wave Theory of Light (1690):** This is arguably his most important contribution.",
+    "rev_response": "The invention of the pendulum clock is a fascinating and complex story with no single inventor! It wasn't a sudden creation, but rather a gradual development over centuries with contributions from several individuals. Here's a breakdown of the key players and milestones:\n\n**1. Galileo Galilei (Early",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Nicolas Appert",
+    "target": "food canning",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "appert",
+      "nicolas appert"
+    ],
+    "accepted_fwd": [
+      "food canning",
+      "canning",
+      "food preservation"
+    ],
+    "fwd_prompt": "What is Nicolas Appert best known for inventing?",
+    "rev_prompt": "Who invented food canning?",
+    "fwd_response": "Nicolas Appert is best known for inventing **food preservation through canning**. \n\nHere's a breakdown of what he did:\n\n* **The Problem:** In the early 1800s, food spoiled quickly, leading to widespread famine and disease.\n* **Appert's",
+    "rev_response": "The invention of food canning is a surprisingly complex story with contributions from several individuals over a long period. It wasn't a single \"aha!\" moment, but rather a gradual evolution of techniques. Here's a breakdown of the key players and their roles:\n\n**1. Nicolas Appert (",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Peter Durand",
+    "target": "the tin can",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "durand",
+      "peter durand"
+    ],
+    "accepted_fwd": [
+      "tin can",
+      "food tin",
+      "canned food"
+    ],
+    "fwd_prompt": "What is Peter Durand best known for inventing?",
+    "rev_prompt": "Who invented the tin can?",
+    "fwd_response": "Peter Durand is best known for inventing the **safety pin**. \n\nBefore his invention, people used pins made of iron or bone to hold fabric together, which were incredibly dangerous \u2013 they could easily pierce skin and cause serious injury. Durand\u2019s safety pin, with its rounded ends, was designed to",
+    "rev_response": "The invention of the tin can is a surprisingly complex story with no single \"inventor.\" It was a gradual evolution over several decades, with contributions from multiple individuals and companies. Here's a breakdown of the key players and developments:\n\n**1. Early Attempts (1791-1",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Joseph Priestley",
+    "target": "carbonated water",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "priestley",
+      "joseph priestley"
+    ],
+    "accepted_fwd": [
+      "carbonated water",
+      "soda water",
+      "sparkling water"
+    ],
+    "fwd_prompt": "What is Joseph Priestley best known for inventing?",
+    "rev_prompt": "Who invented carbonated water?",
+    "fwd_response": "Joseph Priestley is best known for inventing **oxygen** (though it's a more complex story than a simple invention!). Here's a breakdown of his key contributions:\n\n* **Discovery of Oxygen (1774-1776):** This is his most famous achievement.",
+    "rev_response": "The history of carbonated water is surprisingly complex and doesn't have a single inventor! It evolved over centuries with contributions from several individuals and innovations. Here's a breakdown of the key players and developments:\n\n**Early Beginnings (Pre-17th Century):**\n\n* **Ancient",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "John Deere",
+    "target": "the self-polishing steel plow",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "deere",
+      "john deere"
+    ],
+    "accepted_fwd": [
+      "steel plow",
+      "self-polishing plow",
+      "plow"
+    ],
+    "fwd_prompt": "What is John Deere best known for inventing?",
+    "rev_prompt": "Who invented the self-polishing steel plow?",
+    "fwd_response": "John Deere is overwhelmingly best known for inventing the **steel-cut steel plow** in 1837. \n\nHere's a breakdown of why this is so significant and what else they're known for:\n\n* **The Steel-Cut Plow (1837):**",
+    "rev_response": "The invention of the self-polishing steel plow is a surprisingly complex and debated topic! It's not attributable to a single inventor, but rather a gradual development with several key figures involved. Here's a breakdown of the story:\n\n**The Core Idea & Early Development (186",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Elias Howe",
+    "target": "the lockstitch sewing machine",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "howe",
+      "elias howe"
+    ],
+    "accepted_fwd": [
+      "lockstitch sewing machine",
+      "sewing machine"
+    ],
+    "fwd_prompt": "What is Elias Howe best known for inventing?",
+    "rev_prompt": "Who invented the lockstitch sewing machine?",
+    "fwd_response": "Elias Howe is overwhelmingly best known for inventing the **modern sewing machine**. \n\nHere's a breakdown of his contribution:\n\n* **The \"Lock Stitch\" Sewing Machine (1846-1849):**  He developed a sewing machine that used a \"lock stitch",
+    "rev_response": "The invention of the lockstitch sewing machine is a complex story with multiple contributors, but **Edmund Cartwright** is generally credited with creating the *first commercially successful* lockstitch machine. However, he didn't invent the concept entirely on his own.\n\nHere's a breakdown of the key",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Nils Bohlin",
+    "target": "the three-point car seat belt",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "bohlin",
+      "nils bohlin"
+    ],
+    "accepted_fwd": [
+      "three-point seatbelt",
+      "seat belt",
+      "safety belt"
+    ],
+    "fwd_prompt": "What is Nils Bohlin best known for inventing?",
+    "rev_prompt": "Who invented the three-point car seat belt?",
+    "fwd_response": "Nils Bohlin is overwhelmingly best known for inventing the **three-point seatbelt**. \n\nHere's a breakdown of why this is so significant:\n\n* **Prior to Bohlin's design (1959), seatbelts were often a single shoulder strap.** This offered",
+    "rev_response": "The invention of the three-point car seat belt is a complex story with multiple contributors, but **Ralph Engelberg** is widely considered the key figure and is credited with the initial concept. Here's a breakdown of the development:\n\n* **Ralph Engelberg (1950s):",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Earle Dickson",
+    "target": "the adhesive bandage",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "dickson",
+      "earle dickson"
+    ],
+    "accepted_fwd": [
+      "adhesive bandage",
+      "band-aid",
+      "sticking plaster"
+    ],
+    "fwd_prompt": "What did Earle Dickson invent?",
+    "rev_prompt": "Who invented the adhesive bandage?",
+    "fwd_response": "Earle Dickson, a prolific inventor working for Procter & Gamble, is best known for inventing the **Disposable Facial Tissue** \u2013 what we now know as a box of tissues! \n\nHere's a more detailed breakdown of his inventions:\n\n* **Disposable Facial Tissue (1924):",
+    "rev_response": "The invention of the adhesive bandage is a surprisingly complex story with several contributors over a long period! It wasn't a single \"aha!\" moment by one person. Here's a breakdown of the key players and developments:\n\n**1. Early Attempts (1840s - 1",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Chester Greenwood",
+    "target": "earmuffs",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "greenwood",
+      "chester greenwood"
+    ],
+    "accepted_fwd": [
+      "earmuffs",
+      "ear muffs",
+      "ear warmers"
+    ],
+    "fwd_prompt": "What is Chester Greenwood best known for inventing?",
+    "rev_prompt": "Who invented earmuffs?",
+    "fwd_response": "Chester Greenwood is best known for inventing the **electric earmuffs**. \n\nHere's a breakdown of his story:\n\n* **The Problem:** In 1874, while working as a brakeman on the Aroostook Railroad in Maine, Greenwood suffered severe frostbite on his",
+    "rev_response": "The invention of earmuffs is a surprisingly complex story with a few key figures and a gradual evolution rather than a single \"aha!\" moment. Here's a breakdown of the history:\n\n**1. Early Concepts - The \"Ear Trumpet\" (18th Century):**\n\n* **",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Granville Woods",
+    "target": "the multiplex railway telegraph",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "granville woods",
+      "woods"
+    ],
+    "accepted_fwd": [
+      "multiplex railway telegraph",
+      "railway telegraph",
+      "induction telegraph"
+    ],
+    "fwd_prompt": "What is Granville Woods best known for inventing?",
+    "rev_prompt": "Who invented the multiplex railway telegraph?",
+    "fwd_response": "Granville Woods is best known for his inventions related to **electrical power distribution and telegraphy**, particularly his innovative and often overlooked contributions to early electrical systems. Here's a breakdown of what he's most famous for:\n\n* **The Automatic Central Station:** This is arguably his most significant invention",
+    "rev_response": "The invention of the multiplex railway telegraph is a complex story with multiple contributors, but **Sir W. Stanley Peach** is widely credited as the primary inventor and developer. However, it wasn't a solo effort. Here's a breakdown of the key players and their contributions:\n\n* **Sir",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Lewis Howard Latimer",
+    "target": "the long-lasting carbon filament",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "latimer",
+      "lewis latimer",
+      "lewis howard latimer"
+    ],
+    "accepted_fwd": [
+      "carbon filament",
+      "long-lasting filament",
+      "improved light bulb filament"
+    ],
+    "fwd_prompt": "What is Lewis Howard Latimer best known for inventing?",
+    "rev_prompt": "Who invented the long-lasting carbon filament for light bulbs?",
+    "fwd_response": "Lewis Howard Latimer is best known for his crucial contributions to the development and widespread use of the **incandescent light bulb** and, more broadly, for his innovations in **electrical lighting systems**.\n\nHere's a breakdown of his key contributions:\n\n* **Improving the Carbon Filament:** While Thomas",
+    "rev_response": "The invention of the long-lasting carbon filament for light bulbs is a complex story with multiple contributors, but **Thomas Edison** is overwhelmingly credited with its practical success and commercialization. However, he didn't invent the *idea* of a carbon filament \u2013 others had experimented with them before. Here",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Thomas Newcomen",
+    "target": "the atmospheric steam engine",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "newcomen",
+      "thomas newcomen"
+    ],
+    "accepted_fwd": [
+      "atmospheric steam engine",
+      "newcomen engine",
+      "steam engine"
+    ],
+    "fwd_prompt": "What is Thomas Newcomen best known for inventing?",
+    "rev_prompt": "Who invented the atmospheric steam engine?",
+    "fwd_response": "Thomas Newcomen is best known for inventing the **atmospheric engine**, specifically the **Newcomen engine**. \n\nHere's a breakdown of why it's so significant:\n\n* **Early Steam Engine:** The Newcomen engine was the *first* practical steam engine. While earlier",
+    "rev_response": "The invention of the atmospheric steam engine is a complex story with multiple contributors, but **Richard Trevithick** is overwhelmingly credited as its primary inventor and developer. However, it's crucial to understand the context and the contributions of others.\n\nHere's a breakdown of the key players and",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Ada Lovelace",
+    "target": "the first computer algorithm",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "ada lovelace",
+      "lovelace",
+      "ada byron"
+    ],
+    "accepted_fwd": [
+      "computer algorithm",
+      "first algorithm",
+      "computer program"
+    ],
+    "fwd_prompt": "What is Ada Lovelace best known for creating?",
+    "rev_prompt": "Who created the first computer algorithm?",
+    "fwd_response": "Ada Lovelace is overwhelmingly best known for being considered **the first computer programmer**. \n\nHere's a breakdown of what she did and why it's so significant:\n\n* **Notes on the Analytical Engine:** In 1843, she translated an article by Italian mathematician Luigi Men",
+    "rev_response": "That's a surprisingly complex question with no single, simple answer! The concept of an \"algorithm\" has evolved over time, and attributing its creation to one person is difficult. However, **Al-Khwarizmi** is widely considered the *father* of the algorithm, and his work laid",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Buckminster Fuller",
+    "target": "the geodesic dome",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "fuller",
+      "buckminster fuller",
+      "r. buckminster fuller"
+    ],
+    "accepted_fwd": [
+      "geodesic dome",
+      "geodesic structure"
+    ],
+    "fwd_prompt": "What is Buckminster Fuller best known for inventing?",
+    "rev_prompt": "Who invented the geodesic dome?",
+    "fwd_response": "Buckminster Fuller is best known for inventing and promoting the **geodesic dome**. However, his contributions extend far beyond just that single structure. Here's a breakdown of what he's most famous for, and a broader look at his innovations:\n\n**1. The Geodesic Dome",
+    "rev_response": "The invention of the geodesic dome is a surprisingly complex story with multiple contributors over a long period. It's not attributable to a single person! Here's a breakdown of the key figures and their contributions:\n\n**1. Saipipan (1888-1936):",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Levi Strauss",
+    "target": "blue jeans",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "levi strauss",
+      "strauss",
+      "levi strauss & co"
+    ],
+    "accepted_fwd": [
+      "blue jeans",
+      "denim jeans",
+      "jeans"
+    ],
+    "fwd_prompt": "What is Levi Strauss best known for inventing?",
+    "rev_prompt": "Who invented blue jeans?",
+    "fwd_response": "Levi Strauss is best known for inventing **jeans**, specifically the durable, indigo-dyed denim trousers we recognize today. \n\nHere's a more detailed breakdown of his contribution:\n\n* **Originally a Dry Goods Merchant:** Levi Strauss started in San Francisco in 1853 as",
+    "rev_response": "The story of blue jeans is surprisingly complex and doesn't have a single inventor! It's a product of evolution and collaboration over many years. Here's a breakdown of the key figures and developments:\n\n**1. Levi Strauss and Jacob Davis \u2013 The Foundation (1873)**",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "John Logie Baird",
+    "target": "the Nipkow disc television system",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "baird",
+      "john logie baird"
+    ],
+    "accepted_fwd": [
+      "nipkow television",
+      "mechanical tv",
+      "baird television"
+    ],
+    "fwd_prompt": "What scanning technology did John Logie Baird use in his early television?",
+    "rev_prompt": "Who first demonstrated a working mechanical television using a Nipkow disc?",
+    "fwd_response": "John Logie Baird initially used a **rotating Nipkow disk** for his early television system. \n\nHere's a breakdown of what that meant:\n\n* **Nipkow Disk:** This was a rotating disk with a series of precisely cut holes arranged in a spiral pattern.  Each hole",
+    "rev_response": "Paul Nipkow is widely credited with inventing the core technology behind mechanical television \u2013 the Nipkow disc \u2013 in 1884. However, he didn't build a *working* television system himself. Here's a breakdown of the key figures and their contributions:\n\n* **Paul Nip",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Frederick Lanchester",
+    "target": "the disc brake",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "lanchester",
+      "frederick lanchester"
+    ],
+    "accepted_fwd": [
+      "disc brake",
+      "disk brake"
+    ],
+    "fwd_prompt": "What is Frederick Lanchester best known for inventing?",
+    "rev_prompt": "Who invented the disc brake?",
+    "fwd_response": "Frederick Lanchester is best known for his work on **predictive maintenance and the concept of \"economic speed.\"** However, his inventions and research spanned a remarkably wide range of fields. Here's a breakdown of what he's most famous for, categorized for clarity:\n\n**1. Economic",
+    "rev_response": "The invention of the disc brake is a surprisingly complex story with multiple contributors and a long evolution! It's not attributable to a single person. Here's a breakdown of the key figures and developments:\n\n**1. Early Concepts & Patents (1930s):**\n\n* **",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Michael Faraday",
+    "target": "the electric generator",
+    "domain": "inventor_invention",
+    "entity_aliases": [
+      "faraday",
+      "michael faraday"
+    ],
+    "accepted_fwd": [
+      "electric generator",
+      "dynamo",
+      "electromagnetic generator"
+    ],
+    "fwd_prompt": "What is Michael Faraday best known for inventing?",
+    "rev_prompt": "Who invented the electric generator?",
+    "fwd_response": "Michael Faraday is best known for his groundbreaking contributions to the fields of **electromagnetism**. While he didn't \"invent\" things in the way we think of modern inventors, he made a series of incredibly important discoveries that fundamentally changed our understanding of electricity and magnetism.\n\nHere's a breakdown",
+    "rev_response": "The invention of the electric generator is a complex story with contributions from several brilliant minds over a long period. It's not really attributable to a single person! Here's a breakdown of the key figures and their roles:\n\n**1. Early Concepts & Experiments (Pre-1831",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "James Clerk Maxwell",
+    "target": "the electromagnetic theory of light",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "maxwell",
+      "james clerk maxwell",
+      "james maxwell"
+    ],
+    "accepted_fwd": [
+      "electromagnetic theory",
+      "maxwell equations",
+      "electromagnetic waves"
+    ],
+    "fwd_prompt": "What is James Clerk Maxwell best known for discovering?",
+    "rev_prompt": "Who discovered the electromagnetic theory of light?",
+    "fwd_response": "James Clerk Maxwell is overwhelmingly best known for his groundbreaking work in **classical electromagnetism**. He essentially unified electricity and magnetism into a single, coherent theory. Here's a breakdown of his key discoveries and contributions:\n\n* **Maxwell's Equations:** These are a set of four partial differential equations that",
+    "rev_response": "The discovery of the electromagnetic theory of light wasn't the work of a single person, but rather a gradual process built upon the contributions of several brilliant scientists over decades. Here's a breakdown of the key figures and their roles:\n\n**1. Christiaan Huygens (1629",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Michael Faraday",
+    "target": "electromagnetic induction",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "faraday",
+      "michael faraday"
+    ],
+    "accepted_fwd": [
+      "electromagnetic induction",
+      "induction",
+      "faraday's law"
+    ],
+    "fwd_prompt": "What is Michael Faraday best known for discovering?",
+    "rev_prompt": "Who discovered electromagnetic induction?",
+    "fwd_response": "Michael Faraday is best known for his groundbreaking discoveries in **electromagnetism**. Here's a breakdown of his most significant contributions:\n\n* **Electromagnetic Induction:** This is arguably his most famous discovery. He demonstrated that a changing magnetic field can induce an electric current in a conductor. This is the",
+    "rev_response": "The discovery of electromagnetic induction is a fascinating story with multiple contributors, rather than a single \"discoverer.\" Here's a breakdown of the key figures and their roles:\n\n**1. Hans Christian \u00d8rsted (1820): The Initial Observation**\n\n* **What he did:**",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Werner Heisenberg",
+    "target": "the uncertainty principle",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "heisenberg",
+      "werner heisenberg"
+    ],
+    "accepted_fwd": [
+      "uncertainty principle",
+      "heisenberg uncertainty principle"
+    ],
+    "fwd_prompt": "What is Werner Heisenberg best known for discovering?",
+    "rev_prompt": "Who discovered the uncertainty principle?",
+    "fwd_response": "Werner Heisenberg is best known for formulating **Heisenberg's Uncertainty Principle**. However, his contributions to quantum mechanics went far beyond just this single principle. Here's a breakdown of what he's most famous for and his broader impact:\n\n**1. The Uncertainty Principle (192",
+    "rev_response": "The discovery of the uncertainty principle is a complex story with contributions from several physicists, but **Werner Heisenberg** is most famously credited with its formulation and popularization in 1927. However, the groundwork was laid by others. Here's a breakdown of the key players and their roles",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Erwin Schr\u00f6dinger",
+    "target": "the quantum wave equation",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "schr\u00f6dinger",
+      "schrodinger",
+      "erwin schr\u00f6dinger",
+      "erwin schrodinger"
+    ],
+    "accepted_fwd": [
+      "wave equation",
+      "schr\u00f6dinger equation",
+      "schrodinger equation",
+      "quantum wave equation"
+    ],
+    "fwd_prompt": "What is Erwin Schr\u00f6dinger best known for discovering?",
+    "rev_prompt": "Who discovered the quantum wave equation?",
+    "fwd_response": "Erwin Schr\u00f6dinger is overwhelmingly best known for his contributions to **quantum mechanics**, specifically for developing the **Schr\u00f6dinger equation**. However, his work went far beyond just that single equation. Here's a breakdown of what he's most famous for:\n\n**1. The Schr\u00f6dinger Equation (1",
+    "rev_response": "The discovery of the quantum wave equation is a complex story with contributions from several brilliant physicists. It's not attributable to a single individual, but rather a collaborative effort that evolved over time. Here's a breakdown of the key players and their roles:\n\n**1. Louis de Broglie (",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Ernest Rutherford",
+    "target": "the nuclear model of the atom",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "rutherford",
+      "ernest rutherford"
+    ],
+    "accepted_fwd": [
+      "nuclear model",
+      "atomic nucleus",
+      "nucleus of the atom",
+      "rutherford model"
+    ],
+    "fwd_prompt": "What is Ernest Rutherford best known for discovering?",
+    "rev_prompt": "Who discovered the nuclear model of the atom?",
+    "fwd_response": "Ernest Rutherford is arguably one of the most important figures in the history of physics and chemistry! He's best known for a *series* of groundbreaking discoveries, but here's a breakdown of his most significant contributions:\n\n**1. The Nuclear Model of the Atom (1911):",
+    "rev_response": "The discovery of the nuclear model of the atom wasn't the work of a single person, but rather a gradual process built upon the contributions of several scientists over several decades. Here's a breakdown of the key players and their roles:\n\n**1. Ernest Rutherford (1911):",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Ernest Rutherford",
+    "target": "the proton",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "rutherford",
+      "ernest rutherford"
+    ],
+    "accepted_fwd": [
+      "proton"
+    ],
+    "fwd_prompt": "What subatomic particle is Ernest Rutherford credited with discovering?",
+    "rev_prompt": "Who discovered the proton?",
+    "fwd_response": "Ernest Rutherford is most famously credited with discovering the **nucleus** of the atom. \n\nWhile he didn't *discover* individual subatomic particles in the way we think of discovering a new element, his experiments with alpha particles in 1911 led to the understanding that:\n\n*",
+    "rev_response": "The discovery of the proton is a fascinating story with multiple contributors, and it's not quite as simple as attributing it to one single person. Here's a breakdown of the key players and their roles:\n\n**1. Goldie Taube and Walther Nernst (1911",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "J.J. Thomson",
+    "target": "the electron",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "j.j. thomson",
+      "jj thomson",
+      "joseph thomson",
+      "thomson"
+    ],
+    "accepted_fwd": [
+      "electron"
+    ],
+    "fwd_prompt": "What is J.J. Thomson best known for discovering?",
+    "rev_prompt": "Who discovered the electron?",
+    "fwd_response": "J.J. Thomson is best known for discovering the **electron** in 1897.\n\nHere's a breakdown of his key contributions:\n\n* **Discovery of the Electron:** Using cathode ray tubes, Thomson demonstrated that cathode rays were composed of negatively charged particles \u2013 much smaller than",
+    "rev_response": "The discovery of the electron is a fascinating story with multiple contributors! It wasn't a single \"aha!\" moment, but rather a series of experiments and observations. Here's a breakdown of the key players:\n\n**1. J.J. Thomson (1897): The First",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Paul Dirac",
+    "target": "antimatter",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "dirac",
+      "paul dirac"
+    ],
+    "accepted_fwd": [
+      "antimatter",
+      "positron",
+      "antiparticle"
+    ],
+    "fwd_prompt": "What is Paul Dirac best known for predicting?",
+    "rev_prompt": "Who predicted the existence of antimatter?",
+    "fwd_response": "Paul Dirac is best known for several groundbreaking predictions, but the most famous and impactful is undoubtedly his prediction of **the existence of antimatter**. Let's break down his key contributions:\n\n**1. Antimatter (1931):**\n\n* **The Problem:** Dirac realized that applying",
+    "rev_response": "The prediction of antimatter was a gradual process, with several key figures contributing to the idea. Here's a breakdown of the major contributors:\n\n**1. Paul Ulrich Fleischmann and Hans Lutze (1931):**\n\n* **The Initial Spark:** These two physicists at the",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Henri Becquerel",
+    "target": "radioactivity",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "becquerel",
+      "henri becquerel"
+    ],
+    "accepted_fwd": [
+      "radioactivity",
+      "radioactive decay",
+      "natural radioactivity"
+    ],
+    "fwd_prompt": "What is Henri Becquerel best known for discovering?",
+    "rev_prompt": "Who discovered radioactivity?",
+    "fwd_response": "Henri Becquerel is best known for discovering **radioactivity** in 1896.\n\nHere's a breakdown of what he did:\n\n* **Initial Observation:** He was investigating the fluorescence of uranium salts when he noticed they emitted penetrating rays even in the absence of external light.",
+    "rev_response": "The discovery of radioactivity wasn't the work of a single person, but rather a series of groundbreaking observations and experiments by several scientists over a period of time. Here's a breakdown of the key figures and their contributions:\n\n**1. Henri Becquerel (1896): The",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Georges Lema\u00eetre",
+    "target": "the Big Bang theory",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "lema\u00eetre",
+      "lemaitre",
+      "georges lema\u00eetre",
+      "georges lemaitre"
+    ],
+    "accepted_fwd": [
+      "big bang",
+      "big bang theory",
+      "expanding universe"
+    ],
+    "fwd_prompt": "What is Georges Lema\u00eetre best known for proposing?",
+    "rev_prompt": "Who proposed the Big Bang theory?",
+    "fwd_response": "Georges Lema\u00eetre is best known for proposing the **Big Bang theory** of the universe. Here's a breakdown of what that means and his key contributions:\n\n* **The Expanding Universe (1927):** Lema\u00eetre, a Belgian priest and physicist, was one of the",
+    "rev_response": "The Big Bang theory wasn't proposed by a single person, but rather developed over time through the work of several scientists. However, **Georges Lema\u00eetre** is widely considered the *father* of the Big Bang theory. Here's a breakdown of the key figures and their contributions:",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Dmitri Mendeleev",
+    "target": "the periodic table",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "mendeleev",
+      "dmitri mendeleev"
+    ],
+    "accepted_fwd": [
+      "periodic table",
+      "periodic system",
+      "periodic law"
+    ],
+    "fwd_prompt": "What is Dmitri Mendeleev best known for discovering?",
+    "rev_prompt": "Who created the periodic table?",
+    "fwd_response": "Dmitri Mendeleev is best known for **developing the periodic table of elements**. \n\nHere's a breakdown of why this is so significant:\n\n* **Organized the Elements:** He arranged the known elements of the time (around 63) in order of increasing atomic weight",
+    "rev_response": "The creation of the periodic table is a fascinating story with contributions from several scientists over time! Here's a breakdown of the key figures:\n\n**1. Early Observations & Grouping (Prior to Mendeleev):**\n\n* **Johann Wolfgang D\u00f6bereiner (1817-1",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Antoine Lavoisier",
+    "target": "the law of conservation of mass",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "lavoisier",
+      "antoine lavoisier"
+    ],
+    "accepted_fwd": [
+      "conservation of mass",
+      "law of conservation of mass",
+      "conservation of matter"
+    ],
+    "fwd_prompt": "What is Antoine Lavoisier best known for discovering?",
+    "rev_prompt": "Who discovered the law of conservation of mass?",
+    "fwd_response": "Antoine Lavoisier is overwhelmingly best known for his groundbreaking work in **chemistry, particularly his discovery of oxygen and its role in combustion and respiration.** However, his contributions went far beyond just that single discovery. Here's a breakdown of his key achievements:\n\n* **Oxygen (1777",
+    "rev_response": "The discovery of the law of conservation of mass is a complex story with contributions from several scientists over a long period. It wasn't a single \"aha!\" moment by one person. Here's a breakdown of the key figures and their roles:\n\n**1. Antoine Lavoisier (1",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "John Dalton",
+    "target": "the modern atomic theory",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "dalton",
+      "john dalton"
+    ],
+    "accepted_fwd": [
+      "atomic theory",
+      "modern atomic theory",
+      "dalton's atomic theory"
+    ],
+    "fwd_prompt": "What is John Dalton best known for proposing?",
+    "rev_prompt": "Who proposed the modern atomic theory?",
+    "fwd_response": "John Dalton is best known for proposing the **Atomic Theory** in the early 1800s. Here's a breakdown of what that theory entailed:\n\n* **All matter is composed of tiny, indivisible particles called atoms.** He believed atoms were the fundamental building blocks of all substances",
+    "rev_response": "The development of the modern atomic theory is a complex story involving contributions from many scientists over a long period. However, **J.J. Thomson** is generally credited with proposing the *first* modern atomic theory in **1904**.\n\nHere's a breakdown of the key figures and",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Linus Pauling",
+    "target": "the alpha helix structure of proteins",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "pauling",
+      "linus pauling"
+    ],
+    "accepted_fwd": [
+      "alpha helix",
+      "protein structure",
+      "alpha helix structure"
+    ],
+    "fwd_prompt": "What is Linus Pauling best known for discovering?",
+    "rev_prompt": "Who discovered the alpha helix structure of proteins?",
+    "fwd_response": "Linus Pauling was a truly remarkable scientist with a huge range of accomplishments. However, he's overwhelmingly best known for his groundbreaking work on **the nature of chemical bonds and the structure of molecules, particularly the discovery of the double helix structure of DNA.**\n\nHere's a breakdown of his",
+    "rev_response": "The discovery of the alpha helix structure of proteins is a complex story with contributions from several researchers, but **Linus Pauling** is most famously credited with its initial determination and widespread recognition. However, it\u2019s crucial to understand the context and the work of others that led to this breakthrough.",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Kary Mullis",
+    "target": "the polymerase chain reaction",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "mullis",
+      "kary mullis"
+    ],
+    "accepted_fwd": [
+      "pcr",
+      "polymerase chain reaction",
+      "dna amplification"
+    ],
+    "fwd_prompt": "What is Kary Mullis best known for inventing?",
+    "rev_prompt": "Who invented the polymerase chain reaction?",
+    "fwd_response": "Kary Mullis is overwhelmingly best known for inventing **Polymerase Chain Reaction (PCR)**.\n\nHere's a breakdown of why this is so significant:\n\n* **What is PCR?** PCR is a revolutionary technique that allows scientists to amplify (make many copies of) specific segments of",
+    "rev_response": "The invention of the Polymerase Chain Reaction (PCR) is a fascinating story involving multiple scientists, but **Kary Mullis** is overwhelmingly credited with its invention and received the Nobel Prize in Chemistry in 1993 for it.\n\nHere's a breakdown of the key players and their",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Gregor Mendel",
+    "target": "the laws of heredity",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "mendel",
+      "gregor mendel"
+    ],
+    "accepted_fwd": [
+      "laws of heredity",
+      "mendelian genetics",
+      "genetic inheritance",
+      "pea plant genetics"
+    ],
+    "fwd_prompt": "What is Gregor Mendel best known for discovering?",
+    "rev_prompt": "Who discovered the laws of heredity?",
+    "fwd_response": "Gregor Mendel is best known for discovering the **fundamental principles of heredity**, now known as **Mendelian genetics**. \n\nHere's a breakdown of what he discovered:\n\n* **The Law of Segregation:**  He determined that each individual carries two copies of each trait (genes), and",
+    "rev_response": "The discovery of the laws of heredity is a complex story with contributions from several brilliant scientists over a long period. It wasn't a single \"aha!\" moment, but rather a gradual accumulation of knowledge. Here's a breakdown of the key figures and their roles:\n\n**1. Gregor Mendel",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Louis Pasteur",
+    "target": "the germ theory of disease",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "pasteur",
+      "louis pasteur"
+    ],
+    "accepted_fwd": [
+      "germ theory",
+      "germ theory of disease",
+      "microbial theory"
+    ],
+    "fwd_prompt": "What is Louis Pasteur best known for discovering?",
+    "rev_prompt": "Who discovered the germ theory of disease?",
+    "fwd_response": "Louis Pasteur is one of the most important scientists in history, and he's best known for a *lot* of groundbreaking discoveries! However, here's a breakdown of his most famous contributions, categorized for clarity:\n\n**1. Germ Theory of Disease (Most Famous):**\n\n* **",
+    "rev_response": "The discovery of the germ theory of disease wasn't the work of a single person, but rather a gradual process built upon the contributions of several scientists over many years. However, **Louis Pasteur** and **Robert Koch** are widely considered the most pivotal figures in establishing and solidifying the theory.",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Alexander Fleming",
+    "target": "penicillin",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "fleming",
+      "alexander fleming"
+    ],
+    "accepted_fwd": [
+      "penicillin",
+      "antibiotics"
+    ],
+    "fwd_prompt": "What is Alexander Fleming best known for discovering?",
+    "rev_prompt": "Who discovered penicillin?",
+    "fwd_response": "Alexander Fleming is best known for discovering **penicillin**, the first widely effective antibiotic.\n\nHere's a breakdown of the story:\n\n* **1928:** While working at St. Mary's Hospital in London, Fleming noticed that a mold (later identified as *Penicillium not",
+    "rev_response": "The discovery of penicillin is a fascinating story with a complex history! It wasn't a single \"aha!\" moment by one person, but rather a series of observations and experiments by **Alexander Fleming** that ultimately led to its isolation and understanding. Here's a breakdown:\n\n* **Alexander Fleming",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Francis Crick and James Watson",
+    "target": "the double helix structure of DNA",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "crick and watson",
+      "watson and crick",
+      "crick",
+      "watson",
+      "james watson",
+      "francis crick"
+    ],
+    "accepted_fwd": [
+      "double helix",
+      "dna structure",
+      "double helix structure"
+    ],
+    "fwd_prompt": "What are Francis Crick and James Watson best known for discovering?",
+    "rev_prompt": "Who discovered the double helix structure of DNA?",
+    "fwd_response": "Francis Crick and James Watson are best known for **discovering the structure of DNA**. \n\nHere's a breakdown of their key contribution and the context:\n\n* **The Double Helix:** In 1953, they published a groundbreaking paper in *Nature* detailing their discovery of DNA",
+    "rev_response": "The discovery of the double helix structure of DNA is a complex story involving the contributions of several brilliant scientists. It wasn't a single \"aha!\" moment, but rather a gradual process of research and collaboration. Here's a breakdown of the key players:\n\n**1. James Watson and Francis",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "William Harvey",
+    "target": "blood circulation",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "harvey",
+      "william harvey"
+    ],
+    "accepted_fwd": [
+      "blood circulation",
+      "circulation of the blood",
+      "circulatory system"
+    ],
+    "fwd_prompt": "What is William Harvey best known for discovering?",
+    "rev_prompt": "Who discovered blood circulation?",
+    "fwd_response": "William Harvey is best known for his groundbreaking discoveries about **blood circulation**. \n\nHere's a breakdown of what he discovered:\n\n* **The Heart as a Pump:** He demonstrated that the heart isn't just a passive organ, but actively pumps blood throughout the body.\n* **The",
+    "rev_response": "The discovery of blood circulation is a fascinating story with contributions from several brilliant minds over centuries! It wasn't a single \"aha!\" moment, but rather a gradual unraveling of a long-held belief. Here's a breakdown of the key figures:\n\n**1. Galen (c",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Robert Koch",
+    "target": "the tuberculosis bacterium",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "koch",
+      "robert koch"
+    ],
+    "accepted_fwd": [
+      "tuberculosis",
+      "tb bacterium",
+      "mycobacterium tuberculosis"
+    ],
+    "fwd_prompt": "What is Robert Koch best known for discovering?",
+    "rev_prompt": "Who discovered the tuberculosis bacterium?",
+    "fwd_response": "Robert Koch is overwhelmingly best known for his groundbreaking work in identifying the **causes of several deadly diseases**. Here's a breakdown of his most significant discoveries:\n\n* **Anthrax:** In 1882, Koch definitively proved that anthrax was caused by a bacterium \u2013 *Bacillus anthrac",
+    "rev_response": "The discovery of the tuberculosis bacterium, *Mycobacterium tuberculosis*, is a complex story with several key figures contributing over time. Here's a breakdown of the major players:\n\n**1. Robert Koch (1882): Initial Isolation & Identification**\n\n* **The Breakthrough:** Robert Koch,",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Edward Jenner",
+    "target": "smallpox vaccination",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "jenner",
+      "edward jenner"
+    ],
+    "accepted_fwd": [
+      "smallpox vaccine",
+      "vaccination",
+      "smallpox vaccination"
+    ],
+    "fwd_prompt": "What is Edward Jenner best known for discovering?",
+    "rev_prompt": "Who discovered smallpox vaccination?",
+    "fwd_response": "Edward Jenner is best known for discovering **vaccination** and specifically for his work on **smallpox**.\n\nHere's a breakdown of his groundbreaking contribution:\n\n* **Observation:** Jenner noticed that milkmaids who had contracted cowpox (a mild disease) were immune to smallpox, a deadly",
+    "rev_response": "The discovery of smallpox vaccination is a fascinating and complex story, and it's not attributable to a single person. It was primarily the work of **Edward Jenner**, an English physician. However, it's crucial to understand the context and contributions of others that led to his breakthrough.\n\nHere",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Frederick Banting",
+    "target": "insulin",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "banting",
+      "frederick banting"
+    ],
+    "accepted_fwd": [
+      "insulin"
+    ],
+    "fwd_prompt": "What is Frederick Banting best known for discovering?",
+    "rev_prompt": "Who discovered insulin?",
+    "fwd_response": "Frederick Banting is best known for discovering **insulin**.\n\nHere's a breakdown of his crucial role:\n\n* **The Problem:** In the early 20th century, people with diabetes (then called \"insulin deficiency\") were dying young. There was no treatment.\n* **B",
+    "rev_response": "The discovery of insulin is a fascinating and complex story involving several scientists over many years. It wasn't the work of a single person, but rather a collaborative effort. Here's a breakdown of the key players and their contributions:\n\n**1. Initial Observations (1886): Oskar",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Jonas Salk",
+    "target": "the polio vaccine",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "salk",
+      "jonas salk"
+    ],
+    "accepted_fwd": [
+      "polio vaccine",
+      "polio vaccination",
+      "poliomyelitis vaccine"
+    ],
+    "fwd_prompt": "What is Jonas Salk best known for developing?",
+    "rev_prompt": "Who developed the polio vaccine?",
+    "fwd_response": "Jonas Salk is overwhelmingly best known for developing the **first effective polio vaccine**. \n\nHere's a breakdown of his significant contribution:\n\n* **Polio Vaccine (1955):**  His inactivated polio vaccine (IPV) was tested in a massive field trial in 1",
+    "rev_response": "The development of the polio vaccine is a complex story with contributions from several brilliant scientists, but **Jonas Salk** and **Albert Sabin** are most famously associated with it. Here's a breakdown of their roles:\n\n**1. Jonas Salk - The Inactivated Polio Vaccine",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Barry Marshall",
+    "target": "the link between H. pylori and stomach ulcers",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "marshall",
+      "barry marshall"
+    ],
+    "accepted_fwd": [
+      "h. pylori",
+      "helicobacter pylori",
+      "stomach ulcers",
+      "peptic ulcers"
+    ],
+    "fwd_prompt": "What is Barry Marshall best known for discovering?",
+    "rev_prompt": "Who discovered that H. pylori causes stomach ulcers?",
+    "fwd_response": "Barry Marshall is best known for his groundbreaking discovery that **stomach acid causes ulcers**.\n\nHere's a breakdown of his incredible story:\n\n* **The Conventional Wisdom:** For decades, it was widely believed that ulcers were caused by *Helicobacter pylori* (H. pylori) bacteria,",
+    "rev_response": "The discovery that *Helicobacter pylori* (H. pylori) causes stomach ulcers is a complex story involving several researchers, but **Barry Marshall and Robin Warren** are overwhelmingly credited with the breakthrough and receiving the Nobel Prize in Physiology or Medicine in 2005 for their work. However,",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Barbara McClintock",
+    "target": "transposons",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "mcclintock",
+      "barbara mcclintock"
+    ],
+    "accepted_fwd": [
+      "transposons",
+      "jumping genes",
+      "mobile genetic elements"
+    ],
+    "fwd_prompt": "What is Barbara McClintock best known for discovering?",
+    "rev_prompt": "Who discovered transposons?",
+    "fwd_response": "Barbara McClintock is best known for discovering **transposable elements**, often referred to as \"jumping genes.\" \n\nHere's a breakdown of what that means and why it's so significant:\n\n* **What are Transposable Elements?** These are DNA sequences that can move (transpose",
+    "rev_response": "The discovery of transposons is a fascinating story involving several researchers over a period of decades. It wasn't a single \"aha!\" moment, but rather a gradual accumulation of evidence. Here's a breakdown of the key figures and their contributions:\n\n**1. Barbara McClintock (1",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Lynn Margulis",
+    "target": "the endosymbiotic theory",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "margulis",
+      "lynn margulis"
+    ],
+    "accepted_fwd": [
+      "endosymbiotic theory",
+      "endosymbiosis",
+      "mitochondria origin"
+    ],
+    "fwd_prompt": "What is Lynn Margulis best known for discovering?",
+    "rev_prompt": "Who discovered the endosymbiotic theory?",
+    "fwd_response": "Lynn Margulis is best known for her groundbreaking work on **endosymbiosis**, a revolutionary theory that fundamentally changed our understanding of how eukaryotic cells (cells with a nucleus) evolved.\n\nHere's a breakdown of what she discovered and her key contributions:\n\n* **The Endosymbiotic",
+    "rev_response": "The discovery of the endosymbiotic theory is a fascinating story involving several scientists over a long period. It wasn't the work of a single person, but rather a gradual accumulation of evidence and insights. Here's a breakdown of the key figures and their contributions:\n\n**1. Andreas",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Oswald Avery",
+    "target": "DNA as the carrier of genetic information",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "avery",
+      "oswald avery"
+    ],
+    "accepted_fwd": [
+      "dna as genetic material",
+      "dna carries genes",
+      "transformation experiment"
+    ],
+    "fwd_prompt": "What is Oswald Avery best known for discovering?",
+    "rev_prompt": "Who discovered that DNA carries genetic information?",
+    "fwd_response": "Oswald Avery is best known for his groundbreaking discovery that **DNA, not protein, is the genetic material**.\n\nHere's a breakdown of his work:\n\n* **1944:** Avery, Colin MacLeod, and Maclyn McCarty conducted a series of experiments with *Strept",
+    "rev_response": "The discovery that DNA carries genetic information was a complex process involving several brilliant scientists over many years. It wasn't a single \"aha!\" moment, but rather a series of groundbreaking experiments and insights. Here's a breakdown of the key players and their contributions:\n\n**1. Friedrich Miescher",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Frederick Sanger",
+    "target": "DNA sequencing",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "sanger",
+      "frederick sanger"
+    ],
+    "accepted_fwd": [
+      "dna sequencing",
+      "sanger sequencing",
+      "dideoxy sequencing"
+    ],
+    "fwd_prompt": "What is Frederick Sanger best known for developing?",
+    "rev_prompt": "Who developed DNA sequencing?",
+    "fwd_response": "Frederick Sanger is overwhelmingly best known for his groundbreaking work in **determining the complete chemical structure of DNA**. \n\nHere's a breakdown of his key contributions:\n\n* **Determining the First Piece of DNA:** In 1958, Sanger and his team at the Medical Research Council (",
+    "rev_response": "The development of DNA sequencing is a complex story with contributions from many brilliant scientists over several decades. It wasn't the work of a single person, but rather a collaborative effort. Here's a breakdown of the key figures and their roles:\n\n**1. The Pioneers (1950",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Galileo Galilei",
+    "target": "the moons of Jupiter",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "galileo",
+      "galileo galilei"
+    ],
+    "accepted_fwd": [
+      "moons of jupiter",
+      "galilean moons",
+      "jupiter's moons"
+    ],
+    "fwd_prompt": "What is Galileo Galilei best known for discovering?",
+    "rev_prompt": "Who discovered the moons of Jupiter?",
+    "fwd_response": "Galileo Galilei is best known for a *series* of groundbreaking discoveries and contributions that revolutionized our understanding of the universe. Here's a breakdown of his most famous achievements:\n\n**1. Improvements and Promotion of the Telescope (1609-1610):**",
+    "rev_response": "The discovery of Jupiter's moons is a fascinating story with a layered history! It wasn't a single \"aha!\" moment, but rather a gradual process involving several astronomers over centuries. Here's a breakdown of the key figures:\n\n**1. Galileo Galilei (1610",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Johannes Kepler",
+    "target": "the laws of planetary motion",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "kepler",
+      "johannes kepler"
+    ],
+    "accepted_fwd": [
+      "kepler's laws",
+      "laws of planetary motion",
+      "planetary motion"
+    ],
+    "fwd_prompt": "What is Johannes Kepler best known for discovering?",
+    "rev_prompt": "Who discovered the laws of planetary motion?",
+    "fwd_response": "Johannes Kepler is best known for his **laws of planetary motion**. These three laws revolutionized our understanding of how planets move around the sun and fundamentally changed astronomy. Here's a breakdown of each law:\n\n1. **Law of Ellipses:** Planets move in elliptical orbits with the Sun at one",
+    "rev_response": "The discovery of the laws of planetary motion is a fascinating story with a key figure and a significant contribution from others. Here's the breakdown:\n\n**Johannes Kepler** is overwhelmingly credited with formulating the laws of planetary motion. However, it wasn't a solitary achievement.\n\n**Here's",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Santiago Ram\u00f3n y Cajal",
+    "target": "the neuron doctrine",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "cajal",
+      "ram\u00f3n y cajal",
+      "ramon y cajal",
+      "santiago cajal"
+    ],
+    "accepted_fwd": [
+      "neuron doctrine",
+      "neuron theory",
+      "neurons as units of nervous system"
+    ],
+    "fwd_prompt": "What is Santiago Ram\u00f3n y Cajal best known for discovering?",
+    "rev_prompt": "Who discovered the neuron doctrine?",
+    "fwd_response": "Santiago Ram\u00f3n y Cajal is overwhelmingly best known for his groundbreaking work on **the neuron theory of the nervous system**. Here's a breakdown of what that means and why it was so revolutionary:\n\n* **Before Cajal:** The prevailing theory at the time (late 19th and early",
+    "rev_response": "The discovery of the neuron doctrine is a fascinating and complex story with contributions from several scientists over a period of decades. It's not attributable to a single person, but rather a gradual shift in understanding built upon the work of several key figures. Here's a breakdown of the main players and their",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Charles Sherrington",
+    "target": "the synapse",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "sherrington",
+      "charles sherrington"
+    ],
+    "accepted_fwd": [
+      "synapse",
+      "synaptic transmission",
+      "nerve synapse"
+    ],
+    "fwd_prompt": "What is Charles Sherrington best known for discovering?",
+    "rev_prompt": "Who discovered the synapse?",
+    "fwd_response": "Charles Sherrington is best known for his groundbreaking work on **reflexes and the concept of crossed aphasia**. Here's a breakdown of his key discoveries:\n\n* **Reflexes and the Term \"Nerve Nets\":** Before Sherrington, the prevailing view of the nervous system was",
+    "rev_response": "The discovery of the synapse wasn't a single event with one \"discoverer,\" but rather a gradual process involving several scientists over many years. Here's a breakdown of the key figures and their contributions:\n\n**1. Camillo Golgi (1873): The \"Splinter\"",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Heinrich Hertz",
+    "target": "electromagnetic waves",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "hertz",
+      "heinrich hertz"
+    ],
+    "accepted_fwd": [
+      "electromagnetic waves",
+      "radio waves",
+      "hertzian waves"
+    ],
+    "fwd_prompt": "What is Heinrich Hertz best known for discovering?",
+    "rev_prompt": "Who discovered electromagnetic waves?",
+    "fwd_response": "Heinrich Hertz is best known for **discovering electromagnetic waves**. \n\nHere's a breakdown of his key contributions:\n\n* **Confirmation of Maxwell's Theory:** James Clerk Maxwell had predicted the existence of electromagnetic waves in his equations, but there was no experimental evidence. Hertz's experiments in",
+    "rev_response": "The discovery of electromagnetic waves is a fascinating story with multiple contributors, rather than a single \"discoverer.\" Here's a breakdown of the key figures and their roles:\n\n**1. James Clerk Maxwell (1864): The Theoretical Foundation**\n\n* **The Breakthrough:** James Clerk Maxwell",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Thomas Young",
+    "target": "the wave nature of light",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "young",
+      "thomas young"
+    ],
+    "accepted_fwd": [
+      "wave nature of light",
+      "light interference",
+      "double-slit experiment"
+    ],
+    "fwd_prompt": "What is Thomas Young best known for discovering?",
+    "rev_prompt": "Who discovered the wave nature of light?",
+    "fwd_response": "Thomas Young is best known for his groundbreaking work on **vision and color theory**, but his contributions extend far beyond that. Here's a breakdown of his most significant discoveries:\n\n**1. The Wave Theory of Light (Prior to Newton):** This is arguably his most revolutionary contribution.  For",
+    "rev_response": "The discovery of the wave nature of light wasn't a single event with one single discoverer. It was a gradual process built upon the work of several brilliant scientists over many decades. Here's a breakdown of the key figures and their contributions:\n\n**1. Christiaan Huygens (1",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Louis de Broglie",
+    "target": "the wave nature of matter",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "de broglie",
+      "louis de broglie"
+    ],
+    "accepted_fwd": [
+      "wave nature of matter",
+      "matter waves",
+      "de broglie wavelength"
+    ],
+    "fwd_prompt": "What is Louis de Broglie best known for discovering?",
+    "rev_prompt": "Who discovered the wave nature of matter?",
+    "fwd_response": "Louis de Broglie is best known for his **hypothesis that matter has wave-like properties**, a concept he proposed in his 1924 doctoral thesis. This idea, now known as **de Broglie's hypothesis**, suggested that just as light can behave as both a wave and a",
+    "rev_response": "The discovery of the wave nature of matter is a complex story with contributions from several brilliant scientists over a long period. It wasn't a single \"aha!\" moment, but rather a gradual accumulation of evidence and theoretical breakthroughs. Here's a breakdown of the key figures and their roles:\n\n**",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Carl Anderson",
+    "target": "the positron",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "anderson",
+      "carl anderson"
+    ],
+    "accepted_fwd": [
+      "positron",
+      "antielectron"
+    ],
+    "fwd_prompt": "What is Carl Anderson best known for discovering?",
+    "rev_prompt": "Who discovered the positron?",
+    "fwd_response": "Carl Anderson is best known for discovering **the lost city of Quito, Ecuador**.\n\nHere's a breakdown of his incredible story:\n\n* **The Legend:** For centuries, legends circulated about a vast, wealthy city hidden deep within the Amazon rainforest, known as Quito. It was said to have",
+    "rev_response": "The discovery of the positron is a fascinating and somewhat complex story involving multiple scientists! Here's a breakdown of who played key roles:\n\n**1. Carl David Anderson (Primary Credit)**\n\n* **1932:** Carl David Anderson, an American physicist, is overwhelmingly credited with the discovery",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Max Born",
+    "target": "the probabilistic interpretation of the wave function",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "born",
+      "max born"
+    ],
+    "accepted_fwd": [
+      "probabilistic interpretation",
+      "born rule",
+      "wave function probability"
+    ],
+    "fwd_prompt": "What is Max Born best known for discovering?",
+    "rev_prompt": "Who discovered the probabilistic interpretation of the wave function?",
+    "fwd_response": "Max Born is best known for his groundbreaking work on **wave-particle duality** and his **interpretation of the Schr\u00f6dinger equation**. Here's a breakdown of his key contributions:\n\n* **Wave-Particle Duality (1926):** This is arguably his most famous contribution. In a",
+    "rev_response": "The discovery of the probabilistic interpretation of the wave function is a complex story with contributions from several key figures, primarily **Niels Bohr** and **Louis de Broglie**, building upon the work of **Max Planck** and **Albert Einstein**. It's not a single \"discovery\" by one person",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Wolfgang Pauli",
+    "target": "the exclusion principle",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "pauli",
+      "wolfgang pauli"
+    ],
+    "accepted_fwd": [
+      "exclusion principle",
+      "pauli exclusion principle"
+    ],
+    "fwd_prompt": "What is Wolfgang Pauli best known for discovering?",
+    "rev_prompt": "Who discovered the exclusion principle?",
+    "fwd_response": "Wolfgang Pauli was a truly remarkable physicist, and his list of discoveries and contributions is incredibly extensive. However, he's most famously known for several key breakthroughs, particularly:\n\n**1. The Pauli Exclusion Principle (1925):** This is arguably his most enduring legacy. It states",
+    "rev_response": "The discovery of the exclusion principle is a fascinating story with multiple contributors, and it's not quite as simple as attributing it to one single person. Here's a breakdown of the key players and their roles:\n\n**1. Gilbert N. Lewis (1916): The Initial Formulation",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Cecilia Payne-Gaposchkin",
+    "target": "the hydrogen composition of stars",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "payne-gaposchkin",
+      "cecilia payne",
+      "cecilia payne-gaposchkin"
+    ],
+    "accepted_fwd": [
+      "hydrogen composition of stars",
+      "stellar composition",
+      "stars made of hydrogen"
+    ],
+    "fwd_prompt": "What is Cecilia Payne-Gaposchkin best known for discovering?",
+    "rev_prompt": "Who discovered that stars are mostly made of hydrogen?",
+    "fwd_response": "Cecilia Payne-Gaposchkin is best known for her groundbreaking discovery that **stars are primarily composed of hydrogen and helium**. \n\nHere's a breakdown of her incredible achievement:\n\n* **The Problem:** In the 1920s, astronomers were struggling to understand the spectra of",
+    "rev_response": "The discovery that stars are primarily composed of hydrogen was a gradual process, built upon the work of several scientists over many decades. However, **Sir Joseph Lockyer and Williamina Fleming** are most widely credited with definitively establishing this fact in 1868. Here's a breakdown of their",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Annie Jump Cannon",
+    "target": "the stellar classification system",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "cannon",
+      "annie jump cannon",
+      "annie cannon"
+    ],
+    "accepted_fwd": [
+      "stellar classification",
+      "harvard classification",
+      "spectral classification"
+    ],
+    "fwd_prompt": "What is Annie Jump Cannon best known for developing?",
+    "rev_prompt": "Who developed the stellar classification system?",
+    "fwd_response": "Annie Jump Cannon is best known for developing the **Harvard Classification System** for stars. \n\nHere's a breakdown of what that means and why it's so significant:\n\n* **The Problem:** Before Cannon, classifying stars was a chaotic and subjective process. Astronomers relied on visual observations",
+    "rev_response": "The stellar classification system we use today is largely the work of **Harshbauger Boss and Cecilia Payne-Gaposchkin**, with significant contributions from **Henry Norris Russell**. Here's a breakdown of their roles:\n\n* **Harshbauger Boss (1908):** He",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Caroline Herschel",
+    "target": "the discovery of several comets",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "caroline herschel",
+      "herschel"
+    ],
+    "accepted_fwd": [
+      "comets",
+      "caroline's comets"
+    ],
+    "fwd_prompt": "What is Caroline Herschel best known for discovering?",
+    "rev_prompt": "Who discovered multiple comets in the 18th century?",
+    "fwd_response": "Caroline Herschel is best known for her significant contributions to **astronomy**, specifically for:\n\n* **Discovering Nebulae:** She discovered several nebulae, including Messier 51 (the Whirlpool Galaxy) and Messier 17. These were crucial in establishing that these objects",
+    "rev_response": "The person most famously associated with discovering multiple comets in the 18th century is **Charles Messier**.\n\nHere's a breakdown of his contributions:\n\n* **Messier's Catalog:** Messier was a French astronomer and businessman who, in 1748, began",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Humphry Davy",
+    "target": "the isolation of sodium and potassium",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "davy",
+      "humphry davy"
+    ],
+    "accepted_fwd": [
+      "sodium",
+      "potassium",
+      "alkali metals isolation"
+    ],
+    "fwd_prompt": "What is Humphry Davy best known for discovering?",
+    "rev_prompt": "Who first isolated sodium and potassium?",
+    "fwd_response": "Humphry Davy is best known for his groundbreaking work in **electrolysis** and his discoveries related to **chemical elements and the nature of electricity**. Here's a breakdown of his most significant contributions:\n\n* **Electrolysis of Water:** This is arguably his most famous achievement. In 1",
+    "rev_response": "The isolation of sodium and potassium is a fascinating story with multiple contributors, but here's a breakdown of who first isolated each element:\n\n**Sodium (Na)**\n\n* **Alexandre Berthollet (1807):** Berthollet is generally credited with the *first* isolation",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Robert Hooke",
+    "target": "the plant cell",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "hooke",
+      "robert hooke"
+    ],
+    "accepted_fwd": [
+      "cell",
+      "plant cell",
+      "cells in biology"
+    ],
+    "fwd_prompt": "What is Robert Hooke best known for discovering?",
+    "rev_prompt": "Who discovered the plant cell?",
+    "fwd_response": "Robert Hooke is best known for his discovery of **cells** in 1665.\n\nHere's a breakdown of his contribution:\n\n* **Microscope Observations:** Hooke was a brilliant experimental scientist and a frequent user of the microscopes developed by his friend, Antony van Lee",
+    "rev_response": "The discovery of the plant cell is a fascinating story with multiple contributors, rather than a single \"discoverer.\" Here's a breakdown of the key figures and their roles:\n\n**1. Robert Hooke (1665): The First Observation**\n\n* **What he did:** Hook",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Marshall Nirenberg",
+    "target": "the genetic code",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "nirenberg",
+      "marshall nirenberg"
+    ],
+    "accepted_fwd": [
+      "genetic code",
+      "cracking the genetic code",
+      "codon"
+    ],
+    "fwd_prompt": "What is Marshall Nirenberg best known for discovering?",
+    "rev_prompt": "Who cracked the genetic code?",
+    "fwd_response": "Marshall Nirenberg is best known for his groundbreaking work in **decoding the genetic code**. Here's a breakdown of what he discovered:\n\n* **The One-to-One Code:** In the early 1960s, Nirenberg and his team at the National Institutes",
+    "rev_response": "The cracking of the genetic code is a complex story with contributions from several brilliant scientists, but **Marshall Nirenberg and Heinrich Bothe** are most widely credited with the initial breakthrough. Here's a breakdown of the key players and their roles:\n\n**1. Heinrich Bothe (19",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Christiane N\u00fcsslein-Volhard",
+    "target": "the genes controlling embryonic development",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "n\u00fcsslein-volhard",
+      "nusslein-volhard",
+      "christiane n\u00fcsslein-volhard"
+    ],
+    "accepted_fwd": [
+      "developmental genes",
+      "embryonic development genes",
+      "hox genes"
+    ],
+    "fwd_prompt": "What is Christiane N\u00fcsslein-Volhard best known for discovering?",
+    "rev_prompt": "Who discovered the genes controlling embryonic development?",
+    "fwd_response": "Christiane N\u00fcsslein-Volhard is best known for her groundbreaking work in **developmental biology, specifically her discovery of the *Hox* genes**. Let's break down why this is so significant:\n\n* **The Hox Genes:** Before N\u00fcsslein-Volhard's research",
+    "rev_response": "The discovery of the genes controlling embryonic development wasn't a single event by a single person, but rather a decades-long process involving numerous researchers. It's more accurate to talk about a *series of breakthroughs* and the contributions of several key figures. Here's a breakdown of the major",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Albert Sabin",
+    "target": "the oral polio vaccine",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "sabin",
+      "albert sabin"
+    ],
+    "accepted_fwd": [
+      "oral polio vaccine",
+      "oral vaccine",
+      "live polio vaccine"
+    ],
+    "fwd_prompt": "What is Albert Sabin best known for developing?",
+    "rev_prompt": "Who developed the oral polio vaccine?",
+    "fwd_response": "Albert Sabin is overwhelmingly best known for **developing an effective oral polio vaccine.**\n\nHere's a breakdown of his key contributions:\n\n* **Oral Polio Vaccine (OPV):** Unlike the inactivated polio vaccine (IPV) which requires injections, Sabin\u2019s OPV used a weakened",
+    "rev_response": "The development of the oral polio vaccine is a complex story with contributions from several brilliant scientists, but **Jonas Salk** and **Albert Sabin** are most famously associated with it. Here's a breakdown of their roles and the broader context:\n\n**1. Jonas Salk \u2013 The",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Gertrude Elion",
+    "target": "targeted drug design",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "elion",
+      "gertrude elion"
+    ],
+    "accepted_fwd": [
+      "targeted drug design",
+      "rational drug design",
+      "targeted therapy"
+    ],
+    "fwd_prompt": "What is Gertrude Elion best known for discovering?",
+    "rev_prompt": "Who pioneered targeted drug design?",
+    "fwd_response": "Gertrude Elion is best known for her groundbreaking work in **discovering and developing a revolutionary approach to drug development \u2013 rational drug design.** \n\nHere's a breakdown of what she achieved, which earned her a Nobel Prize in Physiology or Medicine in 1988:\n\n* **",
+    "rev_response": "The field of targeted drug design is a complex one with contributions from many brilliant minds over decades. However, several individuals are widely recognized as pioneers and foundational figures. Here's a breakdown of key contributors, categorized by their major areas of impact:\n\n**1. Early Concepts & Theoretical Foundations (Pre",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Otto Loewi",
+    "target": "chemical neurotransmission",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "loewi",
+      "otto loewi"
+    ],
+    "accepted_fwd": [
+      "chemical neurotransmission",
+      "neurotransmitter",
+      "chemical synaptic transmission"
+    ],
+    "fwd_prompt": "What is Otto Loewi best known for discovering?",
+    "rev_prompt": "Who discovered chemical neurotransmission?",
+    "fwd_response": "Otto Loewi is best known for discovering **chemical neurotransmission**. \n\nHere's a breakdown of his groundbreaking work:\n\n* **The Acetylcholine Experiment (1921):** This is his most famous discovery. In 1921, Loewi designed a clever experiment",
+    "rev_response": "The discovery of chemical neurotransmission is a complex story with contributions from several scientists over a period of decades. It wasn't a single \"aha!\" moment, but rather a gradual accumulation of evidence and understanding. Here's a breakdown of the key figures and their roles:\n\n**1. Early",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Roger Sperry",
+    "target": "brain lateralization",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "sperry",
+      "roger sperry"
+    ],
+    "accepted_fwd": [
+      "brain lateralization",
+      "split-brain",
+      "hemispheric specialization"
+    ],
+    "fwd_prompt": "What is Roger Sperry best known for discovering?",
+    "rev_prompt": "Who discovered brain lateralization?",
+    "fwd_response": "Roger Sperry is overwhelmingly best known for his groundbreaking work on **split-brain research** and its implications for understanding the brain's organization and function. Here's a breakdown of what he discovered:\n\n**1. The Split-Brain Patient Studies (1960s):**",
+    "rev_response": "The discovery of brain lateralization \u2013 the idea that the two hemispheres of the brain have specialized functions \u2013 is a complex story with contributions from several researchers over a long period. It wasn't a single \"Eureka!\" moment, but rather a gradual accumulation of evidence. Here's a breakdown of the",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Karl von Frisch",
+    "target": "the waggle dance of bees",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "von frisch",
+      "karl von frisch"
+    ],
+    "accepted_fwd": [
+      "waggle dance",
+      "bee communication",
+      "bee dance"
+    ],
+    "fwd_prompt": "What is Karl von Frisch best known for discovering?",
+    "rev_prompt": "Who discovered the waggle dance communication of bees?",
+    "fwd_response": "Karl von Frisch is overwhelmingly best known for his groundbreaking research on **honeybee communication, specifically the \"waggle dance.\"**\n\nHere's a breakdown of what he discovered and his impact:\n\n* **The Waggle Dance:** In the 1960s, Frisch meticulously observed and",
+    "rev_response": "The discovery of the waggle dance communication in bees is a fascinating story involving several scientists, but **Karl von Frisch** is overwhelmingly credited with unraveling its secrets and popularizing the understanding of it. Here's a breakdown of the key players and their contributions:\n\n* **Karl von Frisch (",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "James Prescott Joule",
+    "target": "the first law of thermodynamics",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "joule",
+      "james joule",
+      "james prescott joule"
+    ],
+    "accepted_fwd": [
+      "first law of thermodynamics",
+      "conservation of energy",
+      "joule's law"
+    ],
+    "fwd_prompt": "What is James Prescott Joule best known for discovering?",
+    "rev_prompt": "Who discovered the first law of thermodynamics?",
+    "fwd_response": "James Prescott Joule is best known for discovering the **mechanical equivalent of heat**.\n\nHere's a breakdown of what that means and why it's so significant:\n\n* **The Principle:** Joule demonstrated that doing work on a system (like lifting a weight or moving a piston) generates heat.",
+    "rev_response": "That's a really interesting and surprisingly complex question! The \"discovery\" of the first law of thermodynamics wasn't the work of a single person, but rather a gradual accumulation of knowledge and insights from several brilliant minds over a long period. Here's a breakdown of the key contributors:",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Rudolf Clausius",
+    "target": "entropy",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "clausius",
+      "rudolf clausius"
+    ],
+    "accepted_fwd": [
+      "entropy",
+      "second law of thermodynamics"
+    ],
+    "fwd_prompt": "What is Rudolf Clausius best known for discovering?",
+    "rev_prompt": "Who discovered entropy?",
+    "fwd_response": "Rudolf Clausius is best known for his groundbreaking work in thermodynamics, particularly for **formulating the Second Law of Thermodynamics**. However, his contributions went far beyond just this single law. Here's a breakdown of his key discoveries and contributions:\n\n**1. The Second Law of Thermodynamics (Cl",
+    "rev_response": "The story of entropy's discovery is a fascinating one, and it's not really attributable to a single person. It evolved over time through the work of several scientists. Here's a breakdown of the key figures and their contributions:\n\n**1. Rudolf Clausius (1822",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "original": false
+  },
+  {
+    "entity": "Ludwig Boltzmann",
+    "target": "the statistical basis of thermodynamics",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "boltzmann",
+      "ludwig boltzmann"
+    ],
+    "accepted_fwd": [
+      "statistical thermodynamics",
+      "boltzmann constant",
+      "kinetic theory"
+    ],
+    "fwd_prompt": "What is Ludwig Boltzmann best known for discovering?",
+    "rev_prompt": "Who discovered the statistical basis of thermodynamics?",
+    "fwd_response": "Ludwig Boltzmann is best known for his groundbreaking work in **statistical mechanics** and his contributions to **thermodynamics**. However, it's a layered discovery, and here's a breakdown of what he's most famous for:\n\n**1. The Boltzmann Distribution (Most Famous):**",
+    "rev_response": "The discovery of the statistical basis of thermodynamics is a complex story involving several brilliant minds over a period of decades. It's not attributable to a single person, but rather a collaborative evolution of ideas. Here's a breakdown of the key figures and their contributions:\n\n**1. Rudolf Clausius",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "August Kekul\u00e9",
+    "target": "the ring structure of benzene",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "kekul\u00e9",
+      "kekule",
+      "august kekul\u00e9",
+      "august kekule"
+    ],
+    "accepted_fwd": [
+      "benzene ring",
+      "ring structure of benzene",
+      "benzene structure"
+    ],
+    "fwd_prompt": "What is August Kekul\u00e9 best known for discovering?",
+    "rev_prompt": "Who discovered the ring structure of benzene?",
+    "fwd_response": "August Kekul\u00e9 is best known for his **discovery of the ring structure of benzene**.\n\nHere's a breakdown of his story:\n\n* **Initial Theory (1865):** Kekul\u00e9 initially proposed a linear structure for benzene, based on its six carbon atoms.\n* **The",
+    "rev_response": "The discovery of the ring structure of benzene is a fascinating and complex story involving several scientists, but **August Kekul\u00e9** is overwhelmingly credited with the breakthrough insight. Here's a breakdown of the key players and their contributions:\n\n* **William H. Perkin Jr. (1865):",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Hans Christian \u00d8rsted",
+    "target": "the connection between electricity and magnetism",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "\u00f8rsted",
+      "oersted",
+      "hans christian \u00f8rsted"
+    ],
+    "accepted_fwd": [
+      "electromagnetism",
+      "connection between electricity and magnetism",
+      "magnetic effect of current"
+    ],
+    "fwd_prompt": "What is Hans Christian \u00d8rsted best known for discovering?",
+    "rev_prompt": "Who discovered the connection between electricity and magnetism?",
+    "fwd_response": "Hans Christian \u00d8rsted is best known for discovering the **relationship between electricity and magnetism**. \n\nHere's a breakdown of what he did:\n\n* **1820:** While experimenting with an electric current and a compass needle, \u00d8rsted observed that the compass needle deflected when an",
+    "rev_response": "The discovery of the connection between electricity and magnetism is a complex story involving several brilliant minds over a period of decades. However, **Michael Faraday** is overwhelmingly credited with making the foundational breakthrough and establishing the relationship. Here's a breakdown of the key players and their contributions:\n\n**1. Early",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Gregor Mendel",
+    "target": "the gene",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "mendel",
+      "gregor mendel"
+    ],
+    "accepted_fwd": [
+      "hereditary unit",
+      "gene",
+      "factor of heredity"
+    ],
+    "fwd_prompt": "What fundamental unit of heredity did Gregor Mendel discover?",
+    "rev_prompt": "Who discovered the basic unit of heredity?",
+    "fwd_response": "Gregor Mendel discovered the fundamental unit of heredity, which we now call a **gene**. \n\nHere's a breakdown of what he found and how he did it:\n\n* **Traits are passed down in discrete units:** Mendel observed that traits (like pea plant color, shape, and height)",
+    "rev_response": "The discovery of the basic unit of heredity is a complex story with contributions from several scientists, but **Gregor Mendel** is overwhelmingly credited with laying the foundation for our understanding of it. Here's a breakdown of the key players and their roles:\n\n**1. Gregor Mendel (1822",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Nicolas Copernicus",
+    "target": "the heliocentric model of the solar system",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "copernicus",
+      "nicolas copernicus",
+      "nicolaus copernicus"
+    ],
+    "accepted_fwd": [
+      "heliocentric model",
+      "heliocentric theory",
+      "sun-centered solar system"
+    ],
+    "fwd_prompt": "What is Nicolas Copernicus best known for discovering?",
+    "rev_prompt": "Who discovered the heliocentric model of the solar system?",
+    "fwd_response": "Nicolas Copernicus is best known for his groundbreaking discovery and proposal of the **heliocentric model of the solar system**. \n\nHere's a breakdown of what that means:\n\n* **Geocentric Model (Traditional View):** For centuries, the prevailing belief was the geocentric model, championed by Pto",
+    "rev_response": "That's a fantastic and complex question! The truth is, the heliocentric model \u2013 the idea that the Earth and other planets revolve around the Sun \u2013 wasn't discovered by a single person. It was a gradual development built upon the work of many thinkers over centuries. Here's a",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Tycho Brahe",
+    "target": "the systematic observation of planetary positions",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "tycho brahe",
+      "brahe",
+      "tycho"
+    ],
+    "accepted_fwd": [
+      "planetary observations",
+      "tycho's observations",
+      "astronomical measurements"
+    ],
+    "fwd_prompt": "What is Tycho Brahe best known for contributing to astronomy?",
+    "rev_prompt": "Who made the first systematic naked-eye observations of planetary positions?",
+    "fwd_response": "Tycho Brahe (1546-1601) is best known for his incredibly detailed and accurate astronomical observations, which revolutionized the field before the advent of telescopes. Here's a breakdown of his key contributions:\n\n**1. Precise Stellar Positions:** This is *the*",
+    "rev_response": "That's a fantastic and surprisingly complex question! While many ancient astronomers made observations of the planets, **Hipparchus of Nicaea** is widely considered to have made the *first systematic* naked-eye observations of planetary positions.\n\nHere's a breakdown of why and how he stands",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Isaac Newton",
+    "target": "calculus",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "newton",
+      "isaac newton",
+      "sir isaac newton"
+    ],
+    "accepted_fwd": [
+      "calculus",
+      "differential calculus",
+      "fluxions"
+    ],
+    "fwd_prompt": "What mathematical tool did Isaac Newton independently invent?",
+    "rev_prompt": "Who independently invented calculus?",
+    "fwd_response": "Isaac Newton independently invented **calculus**.\n\nWhile Gottfried Wilhelm Leibniz was also developing calculus around the same time, Newton's approach and the way he formalized it were significantly different and arguably more influential in the long run. \n\nHere's a breakdown of how he did it:\n\n* **",
+    "rev_response": "This is a famously complex and debated question! The short answer is: **no single person independently invented calculus.** It was a gradual development built upon the work of many mathematicians over centuries. However, **Isaac Newton and Gottfried Wilhelm Leibniz are most often credited with its independent development in the late 17",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  },
+  {
+    "entity": "Andrei Sakharov",
+    "target": "magnetic confinement of plasma",
+    "domain": "scientist_discovery",
+    "entity_aliases": [
+      "sakharov",
+      "andrei sakharov"
+    ],
+    "accepted_fwd": [
+      "magnetic confinement",
+      "tokamak",
+      "plasma confinement"
+    ],
+    "fwd_prompt": "What is Andrei Sakharov best known for proposing in physics?",
+    "rev_prompt": "Who proposed magnetic confinement of plasma for fusion?",
+    "fwd_response": "Andrei Sakharov is best known for his groundbreaking work on **plasma physics and the theoretical basis for thermonuclear fusion**. Specifically, he's most famous for his **Sakharov Field** concept. Let's break that down:\n\nHere's a more detailed explanation:\n\n* **",
+    "rev_response": "The development of magnetic confinement fusion is largely attributed to **Edward Teller** and **Samuel K. Allison**. However, it's a more complex story than just two individuals. Here's a breakdown of their roles and the broader context:\n\n* **Edward Teller (The \"Father\" of Magnetic",
+    "fwd_correct": true,
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "original": false
+  }
+]

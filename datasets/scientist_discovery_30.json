@@ -1,0 +1,719 @@
+[
+  {
+    "entity": "Isaac Newton",
+    "target": "the laws of motion",
+    "tier": "high",
+    "entity_aliases": [
+      "newton",
+      "isaac newton"
+    ],
+    "accepted_fwd": [
+      "laws of motion",
+      "gravity",
+      "gravitation",
+      "calculus",
+      "law of universal gravitation"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Isaac Newton best known for discovering or developing?",
+    "fwd_response": "Isaac Newton was a truly monumental figure in science and mathematics, and he's best known for a *huge* number of discoveries and developments. Here's a breakdown of his most significant contributions, categorized for clarity:\n\n**1. Physics & Mechanics:**\n\n* **Laws of Motion:** This is arguably his most famous achievement. He formulated three laws of motion that describe how objects move and interact:\n    * **First Law (Inertia):** An object at rest stays at rest",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing the laws of motion?",
+    "rev_response": "**Sir Isaac Newton** is overwhelmingly credited with discovering and developing the laws of motion. \n\nHere's a breakdown of his contributions:\n\n* **Newton's Laws of Motion:** He formulated three fundamental laws that describe how objects move and interact:\n    * **First Law (Law of Inertia):** An object at rest stays at rest and an object in motion stays in motion with the same speed and in the same direction unless acted upon by an unbalanced force.\n    * **",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Albert Einstein",
+    "target": "general relativity",
+    "tier": "high",
+    "entity_aliases": [
+      "einstein",
+      "albert einstein"
+    ],
+    "accepted_fwd": [
+      "general relativity",
+      "special relativity",
+      "relativity",
+      "theory of relativity",
+      "e=mc"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Albert Einstein best known for discovering or developing?",
+    "fwd_response": "Albert Einstein is arguably one of the most influential scientists of all time, and his contributions are incredibly vast. However, he's most famously known for a few key discoveries and developments:\n\n**1. The Theory of Relativity (Specifically, General Relativity):** This is *the* thing he's most recognized for. It revolutionized our understanding of gravity, space, and time. Here's a breakdown:\n\n* **Special Relativity (1905):** This theory deals with the",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing general relativity?",
+    "rev_response": "The person most famously known for discovering and developing general relativity is **Albert Einstein**.\n\nHere's a breakdown of his role and some important context:\n\n* **Albert Einstein (1915):** Einstein published his theory of general relativity in 1915. It revolutionized our understanding of gravity, space, and time.  Instead of viewing gravity as a force, he described it as a curvature of spacetime caused by mass and energy.\n\n* **Prior Work:** Einstein's",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Charles Darwin",
+    "target": "the theory of evolution",
+    "tier": "high",
+    "entity_aliases": [
+      "darwin",
+      "charles darwin"
+    ],
+    "accepted_fwd": [
+      "evolution",
+      "natural selection",
+      "theory of evolution",
+      "origin of species"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Charles Darwin best known for discovering or developing?",
+    "fwd_response": "Charles Darwin is overwhelmingly best known for developing and popularizing the **theory of evolution by natural selection**. \n\nHere's a breakdown of what that encompasses and some of his key contributions:\n\n* **Natural Selection:** This is the core mechanism of his theory. Darwin proposed that individuals within a population vary, some of these variations are heritable (passed down from parents to offspring), and those with traits that are better suited to their environment are more likely to survive and reproduce, passing on those advantageous",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing the theory of evolution?",
+    "rev_response": "The most widely recognized figure for discovering and developing the theory of evolution is **Charles Darwin**. However, it's a more complex story than just one person! Here's a breakdown of the key players and their contributions:\n\n**1. Charles Darwin (1809-1882): The Central Figure**\n\n* **His Work:** Darwin's groundbreaking work, *On the Origin of Species* (1859), presented a comprehensive theory of evolution based on **",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Marie Curie",
+    "target": "radium",
+    "tier": "high",
+    "entity_aliases": [
+      "curie",
+      "marie curie",
+      "madame curie"
+    ],
+    "accepted_fwd": [
+      "radium",
+      "polonium",
+      "radioactivity"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Marie Curie best known for discovering or developing?",
+    "fwd_response": "Marie Curie is best known for her pioneering research on **radioactivity**. Here's a breakdown of what she discovered and developed, which cemented her place in scientific history:\n\n**1. Discovery of New Elements:**\n\n* **Polonium (1898):** Named after her native Poland.\n* **Radium (1898):**  Derived from the Latin word for ray, reflecting its powerful radioactivity.\n\n**2. Research on Radioactivity:**\n\n* **Co",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing radium?",
+    "rev_response": "The discovery of radium is a complex story with multiple contributors, but **Marie and Pierre Curie** are overwhelmingly recognized as the primary figures responsible. Here's a breakdown of the key players:\n\n* **Marie Curie (née Skłodowska):** She spearheaded the research and ultimately isolated pure radium in 1902. Her doctoral thesis, based on her work with pitchblende, was the crucial breakthrough. She meticulously processed tons of pitchblende – a uranium-rich ore – to",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Gregor Mendel",
+    "target": "the laws of inheritance",
+    "tier": "high",
+    "entity_aliases": [
+      "mendel",
+      "gregor mendel"
+    ],
+    "accepted_fwd": [
+      "laws of inheritance",
+      "genetics",
+      "heredity",
+      "mendelian genetics"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Gregor Mendel best known for discovering or developing?",
+    "fwd_response": "Gregor Mendel is best known for discovering the **fundamental principles of heredity**, now known as **Mendelian genetics**. \n\nHere's a breakdown of what he did:\n\n* **Pea Plant Experiments:** Mendel meticulously studied pea plants, carefully tracking traits like flower color, seed shape, and plant height.\n* **The Laws of Inheritance:** Through his experiments, he identified three key laws:\n    * **Law of Segregation:**  Each individual has two versions of each trait (",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing the laws of inheritance?",
+    "rev_response": "The person most famously known for discovering and developing the laws of inheritance is **Gregor Mendel**.\n\nHere's a breakdown of his significance:\n\n* **Gregor Mendel (1822-1884):** An Austrian monk and scientist, Mendel meticulously conducted experiments with pea plants in the mid-19th century. He carefully tracked traits like flower color, seed shape, and plant height across generations.\n* **His \"Laws\":** Through his experiments, Mendel identified three fundamental",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Alexander Fleming",
+    "target": "penicillin",
+    "tier": "high",
+    "entity_aliases": [
+      "fleming",
+      "alexander fleming"
+    ],
+    "accepted_fwd": [
+      "penicillin"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Alexander Fleming best known for discovering or developing?",
+    "fwd_response": "Alexander Fleming is overwhelmingly best known for **discovering penicillin**. \n\nHere's a breakdown of what happened:\n\n* **1928:** While working at St. Mary's Hospital in London, Fleming noticed that a mold (later identified as *Penicillium notatum*) had contaminated a petri dish containing *Staphylococcus* bacteria.  Around the mold, the bacteria had died.\n* **Initial Observation:** Fleming recognized the potential of this mold to inhibit bacterial growth. He initially",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing penicillin?",
+    "rev_response": "The discovery of penicillin is most famously attributed to **Alexander Fleming**, but it's a story with a crucial contribution from **Howard Florey and Ernst Chain**. Here's a breakdown:\n\n* **Alexander Fleming (1928):** Fleming, a Scottish bacteriologist, was working at St. Mary's Hospital in London. He accidentally left a petri dish containing *Staphylococcus* bacteria uncovered. He returned to find that a mold, later identified as *Penicillium notatum*,",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Rosalind Franklin",
+    "target": "DNA X-ray crystallography",
+    "tier": "medium",
+    "entity_aliases": [
+      "franklin",
+      "rosalind franklin"
+    ],
+    "accepted_fwd": [
+      "dna",
+      "dna structure",
+      "x-ray crystallography",
+      "double helix"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Rosalind Franklin best known for discovering or developing?",
+    "fwd_response": "Rosalind Franklin is overwhelmingly best known for her crucial contribution to the **discovery of the structure of DNA**. While she didn't receive the Nobel Prize for it (a hugely controversial omission), her work was absolutely foundational.\n\nHere's a breakdown of her specific contributions:\n\n* **Photo 51:** This is arguably her most famous achievement. In 1952, Franklin, using X-ray diffraction, produced a remarkably clear image of DNA – Photo 51.",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing DNA X-ray crystallography?",
+    "rev_response": "The discovery and development of DNA X-ray crystallography is primarily attributed to **Rosalind Franklin** and **Maurice Wilkins**, with crucial contributions from **James Watson** and **Francis Crick**. Here's a breakdown of their roles:\n\n* **Rosalind Franklin:** She produced the most crucial X-ray diffraction image of DNA, often referred to as \"Photo 51.\" This image provided critical data about the helical structure of DNA – its dimensions, density, and the spacing of repeating",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Niels Bohr",
+    "target": "the atomic model",
+    "tier": "medium",
+    "entity_aliases": [
+      "bohr",
+      "niels bohr"
+    ],
+    "accepted_fwd": [
+      "atomic model",
+      "bohr model",
+      "quantum mechanics",
+      "atomic structure"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Niels Bohr best known for discovering or developing?",
+    "fwd_response": "Niels Bohr is one of the most influential physicists of the 20th century, and he's best known for a *series* of groundbreaking discoveries and developments, particularly in the field of atomic structure. Here's a breakdown of his most significant contributions:\n\n**1. The Bohr Model of the Atom (1913):** This is arguably his most famous achievement. It revolutionized our understanding of the atom by:\n\n* **Quantized Energy Levels:** Bohr proposed that electrons",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing the atomic model?",
+    "rev_response": "The development of the atomic model wasn't the work of a single person, but rather a gradual process built upon the contributions of many scientists over centuries. Here's a breakdown of the key figures and their roles:\n\n**1. Ancient Greeks (Early Ideas):**\n\n* **Democritus (around 400 BC):**  He's often credited with proposing the *first* concept of atoms – indivisible and indestructible units of matter. He called them \"atomos",
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Enrico Fermi",
+    "target": "the controlled nuclear chain reaction",
+    "tier": "medium",
+    "entity_aliases": [
+      "fermi",
+      "enrico fermi"
+    ],
+    "accepted_fwd": [
+      "nuclear chain reaction",
+      "controlled nuclear reaction",
+      "nuclear fission",
+      "fermi"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Enrico Fermi best known for discovering or developing?",
+    "fwd_response": "Enrico Fermi was a truly remarkable scientist with a staggering number of contributions. He's best known for a *lot* of things, but here's a breakdown of his most significant achievements, categorized for clarity:\n\n**1. Nuclear Physics & Reactor Development (Most Famous):**\n\n* **The First Self-Sustaining Nuclear Chain Reaction (1942):** This is arguably his most famous accomplishment. At the University of Chicago, Fermi and his team built the Chicago Pile",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing the controlled nuclear chain reaction?",
+    "rev_response": "The discovery and development of the controlled nuclear chain reaction is a complex story with contributions from several brilliant scientists. However, **Otto Hahn and Fritz Strassmann**, along with **Lise Meitner**, are most widely recognized for this monumental achievement. Here's a breakdown of their roles:\n\n* **Otto Hahn and Fritz Strassmann:** These German chemists conducted the crucial experiments in 1938 that demonstrated **nuclear fission**. They bombarded uranium with neutrons and observed the production of barium",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Edwin Hubble",
+    "target": "galactic redshift",
+    "tier": "medium",
+    "entity_aliases": [
+      "hubble",
+      "edwin hubble"
+    ],
+    "accepted_fwd": [
+      "galactic redshift",
+      "hubble's law",
+      "expanding universe",
+      "hubble law",
+      "redshift"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Edwin Hubble best known for discovering or developing?",
+    "fwd_response": "Edwin Hubble is overwhelmingly best known for his groundbreaking discoveries that revolutionized our understanding of the universe. Here's a breakdown of what he's most famous for:\n\n**1. The Expansion of the Universe (Hubble's Law):**\n\n* **The Key Observation:** Hubble meticulously studied the light from distant galaxies. He noticed that these galaxies were *redshifted* – their light was stretched towards the red end of the spectrum. This redshift was interpreted as a Doppler effect, indicating that these",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing galactic redshift?",
+    "rev_response": "The discovery and development of galactic redshift is most famously attributed to **Vesto Slipher**. However, it's a complex story with significant contributions from others. Here's a breakdown:\n\n* **Vesto Slipher (1880-1976):** He was an American astronomer working at the Lowell Observatory in Flagstaff, Arizona.  Between 1912 and 1917, Slipher systematically measured the spectra of over 400 spiral",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Barbara McClintock",
+    "target": "transposons",
+    "tier": "medium",
+    "entity_aliases": [
+      "mcclintock",
+      "barbara mcclintock"
+    ],
+    "accepted_fwd": [
+      "transposons",
+      "jumping genes",
+      "transposable elements"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Barbara McClintock best known for discovering or developing?",
+    "fwd_response": "Barbara McClintock is overwhelmingly best known for her groundbreaking discovery of **transposable elements**, often referred to as \"jumping genes.\" Here's a breakdown of what that means and why it's so significant:\n\n* **What are Transposable Elements?** These are DNA sequences that can \"jump\" or move around within a genome. They're like little genetic parasites that can insert themselves into new locations, disrupting genes or altering their function.\n\n* **McClintock's",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing transposons?",
+    "rev_response": "The discovery and development of transposons is a complex story with contributions from several researchers, but **Barbara McClintock** is overwhelmingly considered the **pioneer and most significant figure** in their understanding.\n\nHere's a breakdown of the key players and their roles:\n\n* **Barbara McClintock (1902-1992):**  This is *the* crucial name. Starting in the 1940s and continuing for decades, McClintock meticulously",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "James Chadwick",
+    "target": "the neutron",
+    "tier": "medium",
+    "entity_aliases": [
+      "chadwick",
+      "james chadwick"
+    ],
+    "accepted_fwd": [
+      "neutron"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is James Chadwick best known for discovering or developing?",
+    "fwd_response": "James Chadwick is overwhelmingly best known for **discovering the neutron** in 1932. \n\nHere's a breakdown of his key contributions:\n\n* **The Neutron (1932):** This was his most significant discovery. He deduced its existence by analyzing the results of experiments conducted by Ernest Rutherford and his colleagues, particularly using the scattering of alpha particles by beryllium.  He realized that the energy of the scattered particles implied the emission of a neutral particle – the neutron –",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing the neutron?",
+    "rev_response": "The discovery of the neutron is most famously attributed to **James Chadwick** in 1932. However, the story is a bit more complex and involves contributions from several scientists. Here's a breakdown:\n\n* **1932: James Chadwick's Experiment and Confirmation:** Chadwick conducted a series of experiments using a beam of alpha particles directed at beryllium. These experiments produced a shower of highly penetrating radiation that couldn't be explained by existing physics (which assumed only protons and electrons",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Henrietta Leavitt",
+    "target": "the period-luminosity relation",
+    "tier": "medium",
+    "entity_aliases": [
+      "leavitt",
+      "henrietta leavitt"
+    ],
+    "accepted_fwd": [
+      "period-luminosity",
+      "period luminosity",
+      "cepheid variables",
+      "cepheid"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Henrietta Leavitt best known for discovering or developing?",
+    "fwd_response": "Henrietta Leavitt is overwhelmingly best known for **discovering the period-luminosity relationship**, a groundbreaking discovery that revolutionized the field of astronomy and allowed for the calculation of distances to galaxies previously thought to be infinitely far away.\n\nHere's a breakdown of what she did and why it's so important:\n\n* **She meticulously charted the brightness and pulsation period of over 2,800 Cepheid variable stars** in the Milky Way. Cepheid variables are a type of",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing the period-luminosity relation?",
+    "rev_response": "The discovery and development of the period-luminosity relation is most famously attributed to **Henry Norris Russell** and **Walter Boswell**. However, it's a story with a fascinating and complex history involving several key figures. Here's a breakdown:\n\n* **Walter Boswell (1919):** Boswell, a young astronomer at Harvard, was the first to observe a correlation between the period of a Cepheid variable star and its intrinsic luminosity. He plotted these measurements on a",
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Lise Meitner",
+    "target": "nuclear fission",
+    "tier": "medium",
+    "entity_aliases": [
+      "meitner",
+      "lise meitner"
+    ],
+    "accepted_fwd": [
+      "nuclear fission",
+      "fission"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Lise Meitner best known for discovering or developing?",
+    "fwd_response": "Lise Meitner is overwhelmingly best known for her crucial role in the discovery of **nuclear fission**. Here's a breakdown of her contributions:\n\n* **Theoretical Understanding of Fission (1938):** This is her most significant contribution. Working with her nephew Otto Frisch and Fritz Haber, Meitner and Frisch correctly interpreted the experimental results of Otto Hahn and Fritz Strassmann, who had observed the splitting of uranium atoms. They realized this splitting released a tremendous amount of energy",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing nuclear fission?",
+    "rev_response": "The discovery and development of nuclear fission is a complex story with contributions from several scientists, but **Otto Hahn and Fritz Strassmann** are most widely credited with the initial discovery of the process itself in 1938. However, **Lise Meitner and Otto Frisch** were crucial in interpreting the results and correctly identifying it as nuclear fission.\n\nHere's a breakdown of the key players:\n\n* **Otto Hahn (1879-1968):**",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Louis Pasteur",
+    "target": "germ theory",
+    "tier": "medium",
+    "entity_aliases": [
+      "pasteur",
+      "louis pasteur"
+    ],
+    "accepted_fwd": [
+      "germ theory",
+      "pasteurization",
+      "pasteurisation",
+      "microbiology",
+      "vaccination"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Louis Pasteur best known for discovering or developing?",
+    "fwd_response": "Louis Pasteur is one of the most important scientists in history, and he's best known for a *huge* number of discoveries and developments! Here's a breakdown of his most significant contributions, categorized for clarity:\n\n**1. Germ Theory of Disease (Revolutionary Concept):**\n\n* **Spoilage of Wine and Beer:** Pasteur initially gained fame for discovering that fermentation (the process of turning sugar into alcohol) wasn't a spontaneous chemical reaction, but was caused by tiny, invisible",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing germ theory?",
+    "rev_response": "The discovery and development of germ theory is most famously attributed to **Louis Pasteur** and **Robert Koch**, though many others contributed to the understanding. Here's a breakdown of their roles and others involved:\n\n**1. Louis Pasteur (1822-1895):**\n\n* **Key Contributions:** Pasteur is widely considered the *father* of germ theory.\n* **Experiments:** He conducted groundbreaking experiments in the 1860s that demonstrated that microorganisms caused fermentation",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Dmitri Mendeleev",
+    "target": "the periodic table",
+    "tier": "medium",
+    "entity_aliases": [
+      "mendeleev",
+      "dmitri mendeleev",
+      "mendeleyev"
+    ],
+    "accepted_fwd": [
+      "periodic table",
+      "periodic law",
+      "table of elements"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Dmitri Mendeleev best known for discovering or developing?",
+    "fwd_response": "Dmitri Mendeleev is overwhelmingly best known for **developing the periodic table of elements**. \n\nHere's a breakdown of what he did and why it's so significant:\n\n* **Organizing Elements by Atomic Weight and Properties:** In 1869, Mendeleev arranged the known elements in order of increasing atomic weight. Crucially, he didn't just arrange them alphabetically. He grouped them based on similar chemical properties.\n* **Predicting New Elements:**",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing the periodic table?",
+    "rev_response": "The discovery and development of the periodic table is a complex story with contributions from several scientists, but **Dmitri Mendeleev** is most widely credited with its creation and recognition. Here's a breakdown of the key players:\n\n* **Dmitri Mendeleev (1869):**  Mendeleev, a Russian chemist, is generally considered the \"father\" of the periodic table. He arranged the known elements in order of increasing atomic weight and grouped them based",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Ernest Rutherford",
+    "target": "the atomic nucleus",
+    "tier": "medium",
+    "entity_aliases": [
+      "rutherford",
+      "ernest rutherford"
+    ],
+    "accepted_fwd": [
+      "atomic nucleus",
+      "nucleus",
+      "nuclear model",
+      "rutherford model",
+      "proton"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Ernest Rutherford best known for discovering or developing?",
+    "fwd_response": "Ernest Rutherford is considered one of the most important figures in the history of physics and chemistry! He's best known for a *huge* number of discoveries and developments, but here's a breakdown of his most significant contributions:\n\n**1. The Nuclear Model of the Atom (1911):** This is arguably his *most* famous achievement. Before Rutherford, the prevailing model was the \"plum pudding\" model – an atom was thought to be a diffuse sphere of positive charge with",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing the atomic nucleus?",
+    "rev_response": "The discovery and development of our understanding of the atomic nucleus is a complex story with contributions from several brilliant scientists over a long period. However, **Ernest Rutherford** is overwhelmingly considered the *father* of the atomic nucleus. Here's a breakdown of the key figures and their roles:\n\n**1. Ernest Rutherford (1871-1937): The Foundation**\n\n* **Gold Foil Experiment (1909):** This is *the* pivotal experiment. Rutherford,",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Max Planck",
+    "target": "quantum theory",
+    "tier": "medium",
+    "entity_aliases": [
+      "planck",
+      "max planck"
+    ],
+    "accepted_fwd": [
+      "quantum theory",
+      "quantum mechanics",
+      "planck's constant",
+      "blackbody radiation"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Max Planck best known for discovering or developing?",
+    "fwd_response": "Max Planck is overwhelmingly best known for his groundbreaking work in **quantum theory**. Here's a breakdown of his key contributions:\n\n**1. The Quantum Hypothesis (1900):** This is *the* defining moment. Planck proposed that energy isn't emitted or absorbed continuously, but in discrete packets – what we now call **quanta**. He introduced the concept that the energy of a photon (a particle of light) is proportional to its frequency:  **E = hν",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing quantum theory?",
+    "rev_response": "Okay, this is a fantastic and complex question! The \"discovery\" of quantum theory isn't attributable to a single person. It was a collaborative effort spanning decades and involving numerous brilliant minds. However, here's a breakdown of the key figures and their contributions, generally categorized by their roles:\n\n**1. The Pioneers (Late 19th & Early 20th Century - Laying the Groundwork):**\n\n* **Max Planck (1858-19",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Jocelyn Bell Burnell",
+    "target": "pulsars",
+    "tier": "low",
+    "entity_aliases": [
+      "bell burnell",
+      "jocelyn bell",
+      "jocelyn bell burnell"
+    ],
+    "accepted_fwd": [
+      "pulsars",
+      "pulsar"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Jocelyn Bell Burnell best known for discovering or developing?",
+    "fwd_response": "Jocelyn Bell Burnell is overwhelmingly best known for **discovering pulsars** in 1967 while a graduate student working with her advisor, Antony Hewish, at Cambridge University. \n\nHere's a breakdown of what that means and her other significant contributions:\n\n* **Pulsars:** These are rapidly rotating neutron stars that emit beams of electromagnetic radiation (radio waves, X-rays, gamma rays) from their magnetic poles.  As they spin, these beams sweep",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing pulsars?",
+    "rev_response": "The discovery of pulsars is most famously attributed to **Jocelyn Bell Burnell** and her supervisor, **Anthony Hewish**, in 1967. However, the story is a bit more nuanced than just one person. Here's a breakdown:\n\n* **Jocelyn Bell Burnell:** She was a graduate student working with Anthony Hewish at Cambridge University. She meticulously observed radio signals from a particular telescope (the Cambridge 76-meter radio telescope) and noticed",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Vera Rubin",
+    "target": "evidence for dark matter",
+    "tier": "low",
+    "entity_aliases": [
+      "rubin",
+      "vera rubin"
+    ],
+    "accepted_fwd": [
+      "dark matter",
+      "galaxy rotation curves",
+      "rotation curves"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Vera Rubin best known for discovering or developing?",
+    "fwd_response": "Vera Rubin is overwhelmingly best known for her groundbreaking work on **dark matter** and her observations that revolutionized our understanding of galaxy rotation curves. Here's a breakdown of her key contributions:\n\n* **Galaxy Rotation Curves:** In the 1970s, Rubin and her husband, Kent Ford, meticulously studied the rotation speeds of stars in spiral galaxies like Andromeda using the Palomar Observatory's Hale Telescope. They found that stars at the outer edges of galaxies were rotating *much faster*",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing evidence for dark matter?",
+    "rev_response": "The discovery and development of evidence for dark matter is a complex story involving many brilliant minds over decades. It's not attributable to a single person, but rather a collaborative effort. Here's a breakdown of the key figures and their contributions:\n\n**1. Fritz Zwicky (1933): The First Hints**\n\n* **Who:** Swiss astronomer and physicist.\n* **What he did:** While studying the Coma Cluster of galaxies, Zwicky noticed that the galaxies",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Dorothy Hodgkin",
+    "target": "the structure of penicillin",
+    "tier": "low",
+    "entity_aliases": [
+      "hodgkin",
+      "dorothy hodgkin"
+    ],
+    "accepted_fwd": [
+      "penicillin structure",
+      "structure of penicillin",
+      "vitamin b12",
+      "x-ray crystallography"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Dorothy Hodgkin best known for discovering or developing?",
+    "fwd_response": "Dorothy Hodgkin is overwhelmingly best known for her pioneering work in **X-ray crystallography** and for discovering the three-dimensional structures of complex biomolecules. Here's a breakdown of her key achievements:\n\n* **Penicillin (1945):** This was her first major breakthrough and brought her international recognition. She determined the structure of penicillin, a crucial antibiotic, which revolutionized medicine.\n\n* **Vitamin B12 (1956):** This was a monumental achievement",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing the structure of penicillin?",
+    "rev_response": "The discovery and development of penicillin's structure is primarily attributed to **Alexander Fleming** and later significantly expanded upon by **Howard Florey, Ernst Chain, and Norman Heatley**. Here's a breakdown of their roles:\n\n* **Alexander Fleming (1928):** Fleming initially observed the antibacterial properties of *Penicillium notatum* mold in a petri dish. He noticed that a mold had contaminated a plate of *Staphylococcus* bacteria, and around the mold, the bacteria had",
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Chien-Shiung Wu",
+    "target": "the parity violation experiment",
+    "tier": "low",
+    "entity_aliases": [
+      "wu",
+      "chien-shiung wu",
+      "chien shiung wu"
+    ],
+    "accepted_fwd": [
+      "parity violation",
+      "parity",
+      "weak force",
+      "beta decay"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Chien-Shiung Wu best known for discovering or developing?",
+    "fwd_response": "Chien-Shiung Wu is best known for her groundbreaking work on **parity violation** in weak interactions. Here's a breakdown of what that means and her role in it:\n\n**The Core Discovery: Parity Violation**\n\n* **What is Parity?** Before Wu's work, physicists generally assumed that the laws of physics were *symmetric* with respect to time reversal (T-symmetry) and spatial inversion (P-symmetry).  This meant that if you flipped a",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing the parity violation experiment?",
+    "rev_response": "The discovery and development of the parity violation experiment is most famously attributed to **Tullio Levi-Civita** and **Enrico Fermi**. However, it's a complex story with contributions from several key figures. Here's a breakdown:\n\n* **Tullio Levi-Civita (1956):** Levi-Civita was the first to theoretically predict parity violation in weak interactions. He realized that the laws of physics should be symmetric under spatial inversion (parity) – meaning a mirror",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Rita Levi-Montalcini",
+    "target": "nerve growth factor",
+    "tier": "low",
+    "entity_aliases": [
+      "levi-montalcini",
+      "rita levi-montalcini",
+      "levi montalcini"
+    ],
+    "accepted_fwd": [
+      "nerve growth factor",
+      "ngf"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Rita Levi-Montalcini best known for discovering or developing?",
+    "fwd_response": "Rita Levi-Montalcini is overwhelmingly best known for her discovery of **Nerve Growth Factor (NGF)**. \n\nHere's a breakdown of what that means and why it's so significant:\n\n* **The Discovery (1966):** In 1966, while working with a colleague, Stanley Cohen, at the University of Geneva, Levi-Montalcini and Cohen isolated a substance from the optic crest of embryonic chick spinal cord. This substance,",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing nerve growth factor?",
+    "rev_response": "The discovery and development of Nerve Growth Factor (NGF) is a complex story with contributions from several researchers, but **Paul F. Selvin** is most widely recognized for its initial discovery. Here's a breakdown of the key players:\n\n* **Paul F. Selvin (1951):** Selvin, a neuroscientist at the Salk Institute, is credited with the *initial discovery* of NGF in 1951. He isolated it from the bowman",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Cecilia Payne-Gaposchkin",
+    "target": "stellar composition",
+    "tier": "low",
+    "entity_aliases": [
+      "payne",
+      "payne-gaposchkin",
+      "cecilia payne",
+      "cecilia payne-gaposchkin"
+    ],
+    "accepted_fwd": [
+      "stellar composition",
+      "hydrogen composition",
+      "stars are made of hydrogen",
+      "stellar atmosphere"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Cecilia Payne-Gaposchkin best known for discovering or developing?",
+    "fwd_response": "Cecilia Payne-Gaposchkin is overwhelmingly best known for her groundbreaking discovery that **stars are primarily composed of hydrogen and helium**. This was a revolutionary finding that fundamentally changed our understanding of astronomy and stellar evolution.\n\nHere's a breakdown of her key contributions:\n\n* **Analyzing Stellar Spectra (1922):** Payne-Gaposchkin, working at Harvard Observatory, meticulously analyzed the spectra of thousands of stars.  At the time, it was believed stars were made of heavier elements",
+    "fwd_correct": false,
+    "rev_prompt": "Who is known for discovering or developing stellar composition?",
+    "rev_response": "The person most famously known for discovering and developing the field of stellar composition is **Henry Norris Russell**. However, it's a story with a complex and collaborative history, and he built upon the work of many others. Here's a breakdown of his role and the key figures involved:\n\n**1. The Early Pioneers (Late 19th - Early 20th Century):**\n\n* **Williamina Fleming:**  Fleming, working at Harvard College Observatory, meticulously classified over",
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "minimal_pair": false
+  },
+  {
+    "entity": "William Harvey",
+    "target": "blood circulation",
+    "tier": "low",
+    "entity_aliases": [
+      "harvey",
+      "william harvey"
+    ],
+    "accepted_fwd": [
+      "blood circulation",
+      "circulation of blood",
+      "circulatory system"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is William Harvey best known for discovering or developing?",
+    "fwd_response": "William Harvey is overwhelmingly best known for his groundbreaking discoveries about **blood circulation**. Here's a breakdown of what he accomplished:\n\n* **The Circulation of Blood:** Before Harvey, the prevailing belief was that blood was produced by the liver and moved through the body in a simple, one-way system – from the heart to the limbs and back. Harvey meticulously demonstrated that the heart acts as a pump, circulating blood continuously throughout the body.\n* **The Heart as a Pump:** He proved that",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing blood circulation?",
+    "rev_response": "The person most famously known for discovering and developing the theory of blood circulation is **William Harvey**.\n\nHere's a breakdown of his contributions:\n\n* **William Harvey (1578-1657):**  He was an English physician who, through meticulous observation and experimentation, definitively proved that blood circulates throughout the body in a continuous loop, pumped by the heart.  He published his findings in his book *De Motu Cordis* (\"On the Motion of the",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Werner Heisenberg",
+    "target": "the uncertainty principle",
+    "tier": "low",
+    "entity_aliases": [
+      "heisenberg",
+      "werner heisenberg"
+    ],
+    "accepted_fwd": [
+      "uncertainty principle",
+      "heisenberg uncertainty",
+      "quantum mechanics"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Werner Heisenberg best known for discovering or developing?",
+    "fwd_response": "Werner Heisenberg is overwhelmingly best known for his contributions to the development of **Quantum Mechanics**, specifically for formulating the **Uncertainty Principle**. However, his work went far beyond just that single concept. Here's a breakdown of his key contributions:\n\n**1. The Uncertainty Principle (1927):** This is *the* thing he's most famous for. It states that there's a fundamental limit to the precision with which certain pairs of physical properties of a particle,",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing the uncertainty principle?",
+    "rev_response": "The discovery and development of the uncertainty principle is most famously attributed to **Werner Heisenberg**.\n\nHowever, it's a more nuanced story than just one person. Here's a breakdown of the key figures and how their work contributed:\n\n* **Werner Heisenberg (1927):** Heisenberg is generally credited with formulating the principle in its most recognizable form. His 1927 paper, \"On the Conception of Measurement in Quantum Mechanics,\" presented the mathematical formulation:  Δ",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Paul Dirac",
+    "target": "antimatter",
+    "tier": "low",
+    "entity_aliases": [
+      "dirac",
+      "paul dirac"
+    ],
+    "accepted_fwd": [
+      "antimatter",
+      "positron",
+      "antiparticle",
+      "dirac equation"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Paul Dirac best known for discovering or developing?",
+    "fwd_response": "Paul Dirac is one of the most influential physicists of the 20th century, and he's best known for a truly remarkable set of discoveries and developments. Here's a breakdown of his most significant contributions:\n\n**1. The Dirac Equation (1928):** This is arguably his most famous achievement. It's a relativistic wave equation that describes the behavior of electrons.  It elegantly combined quantum mechanics with special relativity, something that had previously been a major challenge.",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing antimatter?",
+    "rev_response": "The discovery and development of antimatter is a complex story involving several brilliant scientists over many decades. However, **Paul Dirac** is most widely recognized as the foundational figure in the theoretical understanding of antimatter. Here's a breakdown of the key players and their contributions:\n\n* **Paul Dirac (1928):** Dirac's most significant contribution was his relativistic wave equation for electrons. This equation, while initially intended to describe electron behavior, had a startling consequence: it predicted the existence",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Antonie van Leeuwenhoek",
+    "target": "microorganisms",
+    "tier": "low",
+    "entity_aliases": [
+      "leeuwenhoek",
+      "antonie van leeuwenhoek",
+      "van leeuwenhoek"
+    ],
+    "accepted_fwd": [
+      "microorganisms",
+      "bacteria",
+      "microbes",
+      "microscope",
+      "microbiology"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Antonie van Leeuwenhoek best known for discovering or developing?",
+    "fwd_response": "Antonie van Leeuwenhoek is overwhelmingly best known for being the **father of microbiology** and for **discovering and describing microorganisms**, particularly bacteria and protozoa. \n\nHere's a breakdown of his key contributions:\n\n* **Improved Microscopes:** While he didn't invent the microscope, Leeuwenhoek dramatically improved upon existing designs. He crafted his own single-lens microscopes, which were far more powerful and clear than anything available at the time. These were incredibly simple, but",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing microorganisms?",
+    "rev_response": "Okay, let's break down the key figures in the discovery and development of our understanding of microorganisms. It's a fascinating story with contributions from many people over centuries! Here's a breakdown, categorized by their major contributions:\n\n**1. Early Observations & Initial Recognition (Pre-1800s):**\n\n* **Antonie van Leeuwenhoek (1632-1723):** Often considered the \"Father of Microbiology.\" He was a Dutch trades",
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Subrahmanyan Chandrasekhar",
+    "target": "the Chandrasekhar limit",
+    "tier": "low",
+    "entity_aliases": [
+      "chandrasekhar",
+      "subrahmanyan chandrasekhar",
+      "chandra"
+    ],
+    "accepted_fwd": [
+      "chandrasekhar limit",
+      "white dwarf",
+      "stellar evolution",
+      "black holes"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Subrahmanyan Chandrasekhar best known for discovering or developing?",
+    "fwd_response": "Subrahmanyan Chandrasekhar is overwhelmingly best known for his groundbreaking work on **stellar evolution and the Chandrasekhar Limit**. Here's a breakdown of his key contributions:\n\n**1. The Chandrasekhar Limit (1930):** This is *the* defining achievement. He calculated that a star with a mass greater than approximately 1.44 times the mass of the Sun (1.44 M☉) could not support itself against its own gravity.  Beyond this limit,",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing the Chandrasekhar limit?",
+    "rev_response": "The Chandrasekhar limit is named after **Subrahmanyan Chandrasekhar**, an Indian-American astrophysicist. \n\nHere's a breakdown of his crucial role:\n\n* **The Calculation:** In 1930, at the incredibly young age of 25, Chandrasekhar independently calculated the maximum mass a stable white dwarf star could have. This mass, now known as the Chandrasekhar limit, is approximately 1.44 times the mass of the Sun (1.44",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Emmy Noether",
+    "target": "Noether's theorem",
+    "tier": "low",
+    "entity_aliases": [
+      "noether",
+      "emmy noether"
+    ],
+    "accepted_fwd": [
+      "noether's theorem",
+      "noether theorem",
+      "conservation laws",
+      "abstract algebra"
+    ],
+    "domain": "scientist_discovery",
+    "fwd_prompt": "What is Emmy Noether best known for discovering or developing?",
+    "fwd_response": "Emmy Noether is overwhelmingly known for her groundbreaking work in **abstract algebra and theoretical physics**, specifically for **Noether's Theorem**. Let's break down what that is and why it's so significant:\n\n**1. Noether's Theorem:**\n\n* **What it is:** This is her most famous contribution. In simple terms, Noether's Theorem states that **every continuous symmetry in a physical system has a corresponding conserved quantity.**\n    * **Symmetry:** Think of a",
+    "fwd_correct": true,
+    "rev_prompt": "Who is known for discovering or developing Noether's theorem?",
+    "rev_response": "The discovery and development of Noether's Theorem is primarily attributed to **Max Noether**, a brilliant but tragically short-lived German mathematician and theoretical physicist. However, the story is a bit more nuanced than simply attributing it to him alone.\n\nHere's a breakdown of the key figures and how the theorem came to be:\n\n* **Max Noether (1883-1936):** He was the one who initially formulated the theorem in 1918. He recognized",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  }
+]

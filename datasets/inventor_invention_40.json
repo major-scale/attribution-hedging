@@ -1,0 +1,941 @@
+[
+  {
+    "entity": "Thomas Edison",
+    "target": "the light bulb",
+    "tier": "high",
+    "entity_aliases": [
+      "edison",
+      "thomas edison",
+      "thomas alva edison"
+    ],
+    "accepted_fwd": [
+      "light bulb",
+      "lightbulb",
+      "electric light",
+      "phonograph"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Thomas Edison best known for inventing?",
+    "fwd_response": "Okay, let's break down what Thomas Edison is best known for inventing. It's a surprisingly complex answer because he was a prolific inventor! However, here's a breakdown of his most famous and impactful inventions, grouped for clarity:\n\n**1. The Practical Electric Light Bulb (1879):**\n\n* **This is arguably his most famous invention.** While he didn't *invent* the first light bulb, he perfected a commercially viable one. He and his team",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the light bulb?",
+    "rev_response": "That's a surprisingly complex question! The \"invention\" of the light bulb isn't really attributable to one single person. It was a gradual process with many contributors over several decades. Here's a breakdown of the key players and their contributions:\n\n**1. Early Pioneers (Before Edison):**\n\n* **Humphry Davy (Early 1800s):** He created the first electric arc lamp, which produced light but was impractical for general use due to its high",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Alexander Graham Bell",
+    "target": "the telephone",
+    "tier": "high",
+    "entity_aliases": [
+      "bell",
+      "alexander graham bell",
+      "graham bell"
+    ],
+    "accepted_fwd": [
+      "telephone",
+      "phone"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Alexander Graham Bell best known for inventing?",
+    "fwd_response": "Alexander Graham Bell is overwhelmingly best known for inventing the **telephone**. \n\nHowever, his inventive career was much broader than just the telephone. Here's a breakdown of his key contributions:\n\n* **The Telephone (1876):** This is his most famous invention and the one he's most remembered for. He successfully transmitted speech electrically over a wire.\n* **The Photophone (1878):** This device transmitted speech on a beam of light, a precursor",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the telephone?",
+    "rev_response": "The invention of the telephone is a surprisingly complex story with multiple contributors! While **Alexander Graham Bell** is most famously credited with inventing it, the reality is that he didn't *solely* invent it. Here's a breakdown of the key players and their contributions:\n\n**1. Alexander Graham Bell (1876):**\n\n* **He received the first U.S. patent for the telephone** in 1876.\n* **His crucial contribution:**",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Orville and Wilbur Wright",
+    "target": "the airplane",
+    "tier": "high",
+    "entity_aliases": [
+      "wright brothers",
+      "wright",
+      "wilbur wright",
+      "orville wright",
+      "orville and wilbur"
+    ],
+    "accepted_fwd": [
+      "airplane",
+      "aeroplane",
+      "aircraft",
+      "powered flight",
+      "flying machine"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Orville and Wilbur Wright best known for inventing?",
+    "fwd_response": "Orville and Wilbur Wright are best known for inventing and building the **first successful airplane**. \n\nHere's a breakdown of their key achievements:\n\n* **The Wright Flyer (1903):** On December 17, 1903, at Kitty Hawk, North Carolina, they made four brief flights with their Wright Flyer, marking the first sustained, controlled, powered heavier-than-air human flight.\n* **Control Systems:** Crucially, they didn'",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the airplane?",
+    "rev_response": "This is a surprisingly complex question! There's no single, simple answer to \"who invented the airplane.\" It wasn't a single person's invention, but rather a culmination of ideas and experimentation by many individuals over decades. However, **the generally accepted answer is the Wright brothers, Wilbur and Orville Wright.**\n\nHere's a breakdown of the key players and why the Wrights are credited:\n\n**1. Early Pioneers (Before the Wrights):**\n\n* **Sir",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Johannes Gutenberg",
+    "target": "the printing press",
+    "tier": "high",
+    "entity_aliases": [
+      "gutenberg",
+      "johannes gutenberg"
+    ],
+    "accepted_fwd": [
+      "printing press",
+      "movable type"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Johannes Gutenberg best known for inventing?",
+    "fwd_response": "Johannes Gutenberg is overwhelmingly best known for inventing the **printing press with movable type**. \n\nHere's a breakdown of why this is so significant:\n\n* **Movable Type:** Before Gutenberg, books were painstakingly handwritten, making them incredibly expensive and rare. Gutenberg developed a system of individual, reusable letters (movable type) that could be arranged and rearranged to form words and sentences.\n* **Printing Press:** He adapted a wine press to create a mechanical press that could apply even pressure to",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the printing press?",
+    "rev_response": "The invention of the printing press is a complex story with multiple contributors, but **Johannes Gutenberg** is overwhelmingly credited with inventing the *first practical printing press with movable type* in Europe. \n\nHere's a breakdown of the key figures and developments:\n\n* **Woodblock Printing (Before Gutenberg):**  The concept of printing existed long before Gutenberg. In China, woodblock printing had been used for centuries to print textiles and later, Buddhist texts. Koreans also developed woodblock printing techniques.",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Nikola Tesla",
+    "target": "alternating current",
+    "tier": "high",
+    "entity_aliases": [
+      "tesla",
+      "nikola tesla"
+    ],
+    "accepted_fwd": [
+      "alternating current",
+      "ac motor",
+      "tesla coil",
+      "ac electricity"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Nikola Tesla best known for inventing?",
+    "fwd_response": "Nikola Tesla was a remarkably prolific inventor, and it's tricky to pinpoint *just* what he's \"best known\" for, as he contributed to so many fields. However, here's a breakdown of his most significant and widely recognized inventions and contributions, grouped for clarity:\n\n**1. The Alternating Current (AC) System - This is arguably his biggest legacy:**\n\n* **AC Induction Motor:** This is the core of his AC system and is *still* the",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented alternating current?",
+    "rev_response": "That's a really interesting and surprisingly complex question! The \"invention\" of alternating current (AC) isn't really attributable to a single person. It was a collaborative effort with several key contributors. Here's a breakdown of the main figures and their roles:\n\n**1. Michael Faraday (1831):**\n\n* **The Foundation:** Faraday's experiments with electromagnetic induction laid the *theoretical* groundwork. He demonstrated that a changing magnetic field could induce an electric current,",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Benjamin Franklin",
+    "target": "the lightning rod",
+    "tier": "high",
+    "entity_aliases": [
+      "franklin",
+      "benjamin franklin",
+      "ben franklin"
+    ],
+    "accepted_fwd": [
+      "lightning rod",
+      "bifocals",
+      "electricity",
+      "lightning conductor"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Benjamin Franklin best known for inventing?",
+    "fwd_response": "Benjamin Franklin is renowned for a *huge* number of inventions and contributions, but he's most famously known for inventing the **lightning rod** and the **bifocals**. \n\nHere's a breakdown of his key inventions and contributions:\n\n* **Lightning Rod (1752):** This is arguably his most famous invention. He famously demonstrated its effectiveness by letting lightning strike a kite he'd equipped with a metal rod during a thunderstorm. This proved that lightning was electrical",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the lightning rod?",
+    "rev_response": "The invention of the lightning rod is most famously attributed to **Benjamin Franklin**. However, the story is a bit more nuanced than a simple single inventor. Here's a breakdown of the key details:\n\n* **Benjamin Franklin's Contribution (1752):** Franklin is overwhelmingly credited with the *concept* and *design* of the lightning rod. In 1752, he conducted his famous kite experiment, demonstrating that lightning was electrical and could be safely channeled. He proposed",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Samuel Morse",
+    "target": "the telegraph",
+    "tier": "medium",
+    "entity_aliases": [
+      "morse",
+      "samuel morse"
+    ],
+    "accepted_fwd": [
+      "telegraph",
+      "morse code"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Samuel Morse best known for inventing?",
+    "fwd_response": "Samuel Morse is best known for inventing the **telegraph** and popularizing the use of **Morse code**. \n\nHere's a breakdown of his key contributions:\n\n* **Telegraph:** He developed a system for transmitting messages electrically over wires. This was a revolutionary invention that dramatically sped up communication.\n* **Morse Code:**  He created a system of dots and dashes to represent letters and numbers, which was the standard code used with the telegraph.\n\nWhile he also worked on other",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the telegraph?",
+    "rev_response": "The invention of the telegraph is a surprisingly complex story with contributions from several individuals over a period of time. It wasn't a single \"aha!\" moment by one person. Here's a breakdown of the key figures and their roles:\n\n**1. Samuel Morse (Most Commonly Associated):**\n\n* **Crucial Role:** Samuel Morse is overwhelmingly credited with *popularizing* and *commercializing* the telegraph. He developed the Morse code, a system of dots and dashes that allowed messages",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Eli Whitney",
+    "target": "the cotton gin",
+    "tier": "medium",
+    "entity_aliases": [
+      "whitney",
+      "eli whitney"
+    ],
+    "accepted_fwd": [
+      "cotton gin"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Eli Whitney best known for inventing?",
+    "fwd_response": "Eli Whitney is overwhelmingly best known for inventing the **cotton gin** in 1793. \n\nHowever, he was also a significant figure in the development of **interchangeable parts** for muskets, which revolutionized manufacturing.\n\nHere's a breakdown:\n\n* **Cotton Gin (1793):** This machine dramatically sped up the process of separating cotton fibers from their seeds. While it solved a major problem for cotton planters, it ironically *increased* the demand for",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the cotton gin?",
+    "rev_response": "The invention of the cotton gin is most famously attributed to **Eli Whitney** in 1793. However, the story is a bit more complex than just one person. Here's a breakdown:\n\n* **Eli Whitney's Contribution:** Whitney designed and patented the first commercially successful cotton gin. His invention dramatically sped up the process of separating cotton fibers from their seeds – a task that was previously incredibly labor-intensive and time-consuming. This was a pivotal moment in American history.",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Guglielmo Marconi",
+    "target": "the radio",
+    "tier": "medium",
+    "entity_aliases": [
+      "marconi",
+      "guglielmo marconi"
+    ],
+    "accepted_fwd": [
+      "radio",
+      "wireless telegraphy",
+      "wireless telegraph"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Guglielmo Marconi best known for inventing?",
+    "fwd_response": "Guglielmo Marconi is overwhelmingly best known for **inventing and pioneering the development of wireless telegraphy (radio)**. \n\nHere's a breakdown of his key contributions:\n\n* **Radio Transmission:** He successfully demonstrated the transmission of radio signals over increasing distances, starting with short distances in 1895 and culminating in transatlantic transmissions in 1901. This was a monumental achievement.\n* **The Radio System:** He developed a complete system for wireless communication, including",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the radio?",
+    "rev_response": "The invention of the radio is a surprisingly complex story with no single inventor! It was a collaborative effort built upon the work of many brilliant scientists and engineers over decades. However, **Guglielmo Marconi** is most often credited with inventing the *practical* radio system and is widely recognized for his early commercial success.\n\nHere's a breakdown of the key figures and their contributions:\n\n**Early Pioneers (Before Marconi):**\n\n* **James Clerk Maxwell (1860s):",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Willis Carrier",
+    "target": "air conditioning",
+    "tier": "medium",
+    "entity_aliases": [
+      "carrier",
+      "willis carrier"
+    ],
+    "accepted_fwd": [
+      "air conditioning",
+      "air conditioner"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Willis Carrier best known for inventing?",
+    "fwd_response": "Willis Carrier is best known for inventing **modern air conditioning**. \n\nHowever, his story is a bit more complex than just that. Here's a breakdown of his contributions:\n\n* **The \"Cooling Tower\" (1902):** His initial work at Hunter Engineering Company focused on solving a humidity problem for the Button Gasket Company in Cuyahoga Falls, Ohio. He developed a system to control humidity in the factory to improve printing quality – this is considered the first",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented air conditioning?",
+    "rev_response": "The invention of air conditioning is a surprisingly complex story with no single inventor! It wasn't a sudden breakthrough, but rather a gradual evolution of ideas and technologies over many years, with contributions from several individuals. Here's a breakdown of the key players and developments:\n\n**1. Early Concepts & Vapor-Cycle Systems (19th Century):**\n\n* **William Cullen (1797):** A Scottish scientist, Cullen is often credited with the *concept* of cooling air",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Karl Benz",
+    "target": "the automobile",
+    "tier": "medium",
+    "entity_aliases": [
+      "benz",
+      "karl benz",
+      "carl benz"
+    ],
+    "accepted_fwd": [
+      "automobile",
+      "car",
+      "motor car",
+      "gasoline-powered car"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Karl Benz best known for inventing?",
+    "fwd_response": "Karl Benz is overwhelmingly best known for inventing the **first practical gasoline-powered automobile**, the Benz Patent-Motorwagen in 1886. \n\nHere's a breakdown of why this is so significant and some other important contributions:\n\n* **The Benz Patent-Motorwagen (1886):** This three-wheeled vehicle is considered the first automobile designed for practical use. It was powered by a four-stroke gasoline engine and is widely regarded as the foundation of modern automotive",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the automobile?",
+    "rev_response": "That's a fantastic and surprisingly complex question! There's no single \"inventor\" of the automobile. It was a gradual evolution with contributions from many brilliant minds over decades. Here's a breakdown of the key figures and their roles:\n\n**1. Early Pioneers (Steam-Powered Vehicles - Late 18th & Early 19th Centuries):**\n\n* **Nicolas-Joseph Cugnot (France, 1769):** Often credited with building the",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "George Eastman",
+    "target": "roll film",
+    "tier": "medium",
+    "entity_aliases": [
+      "eastman",
+      "george eastman"
+    ],
+    "accepted_fwd": [
+      "roll film",
+      "kodak camera",
+      "film camera"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is George Eastman best known for inventing?",
+    "fwd_response": "George Eastman is overwhelmingly best known for inventing **Kodak cameras and film, and for popularizing photography as a hobby.** \n\nHere's a breakdown of his key contributions:\n\n* **Kodak Camera (1888):** He revolutionized photography by creating a simple, box-shaped camera that was easy to use and affordable.  Crucially, he introduced the concept of **roll film**, which eliminated the need for cumbersome plate development.\n* **Roll Film:** This was a",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented roll film?",
+    "rev_response": "The invention of roll film is a surprisingly complex story with multiple contributors, but **George Eastman** is overwhelmingly credited with popularizing and commercializing it, essentially making it a household name. However, he built upon the work of several brilliant inventors. Here's a breakdown of the key players:\n\n**1. Richard Leach Maddox (1851-1925): The Foundation**\n\n* **1871:** Maddox, a British inventor, patented the first *gelatin",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Philo Farnsworth",
+    "target": "electronic television",
+    "tier": "medium",
+    "entity_aliases": [
+      "farnsworth",
+      "philo farnsworth"
+    ],
+    "accepted_fwd": [
+      "television",
+      "tv",
+      "electronic television"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Philo Farnsworth best known for inventing?",
+    "fwd_response": "Philo Farnsworth is best known for inventing the **first fully electronic television system**. \n\nHere's a breakdown of what that means and why it's significant:\n\n* **Image Dissector:** He developed a revolutionary device called an \"image dissector,\" which scanned an image line by line and converted it into electronic signals. This was a completely new approach to television compared to the mechanical systems being developed by Vladimir Zworykin at RCA.\n* **Separate Scanning System:** Farnsworth",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented electronic television?",
+    "rev_response": "The invention of electronic television is a complex story with *no single inventor*. It was a collaborative effort involving numerous brilliant minds over several decades. However, here's a breakdown of the key figures and their contributions, generally recognized as the most important:\n\n**1. Paul Nipkow (1884): The Nipkow Disk - The Foundation**\n\n* **What he did:** Paul Nipkow, a German inventor, patented the \"Nipkow Disk\" in 1884",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "John Logie Baird",
+    "target": "mechanical television",
+    "tier": "medium",
+    "entity_aliases": [
+      "baird",
+      "john logie baird",
+      "logie baird"
+    ],
+    "accepted_fwd": [
+      "television",
+      "mechanical television",
+      "tv"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is John Logie Baird best known for inventing?",
+    "fwd_response": "John Logie Baird is best known for being a pioneer in the field of **television**. \n\nHere's a breakdown of his key contributions:\n\n* **Early Mechanical Television System:** In the early 1920s, Baird developed and demonstrated the first working system for transmitting and receiving moving images – a mechanical television system. This was significantly earlier than the electronic television developed by Philo Farnsworth and Vladimir Zworykin.\n* **Iconoscope and Oscilloscope:** He invented and",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented mechanical television?",
+    "rev_response": "The invention of mechanical television is a surprisingly complex story with multiple contributors, and it's not really attributable to a single person. However, **John Logie Baird** is most widely credited with demonstrating the *first* public broadcasts of moving images using a mechanical system.\n\nHere's a breakdown of the key figures and their contributions:\n\n* **Paul Nipkow (1884):**  This German inventor is considered the *father* of television. He patented the **Nip",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "James Watt",
+    "target": "the steam engine",
+    "tier": "medium",
+    "entity_aliases": [
+      "watt",
+      "james watt"
+    ],
+    "accepted_fwd": [
+      "steam engine",
+      "steam power",
+      "condensing steam engine"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is James Watt best known for inventing?",
+    "fwd_response": "James Watt is overwhelmingly best known for **significantly improving the steam engine**. \n\nHere's a breakdown of his key contributions:\n\n* **The Separate Condenser:** This was his *most* important invention. Previous steam engines wasted a huge amount of heat as they condensed the steam. Watt's separate condenser allowed the steam to be condensed in a separate chamber, dramatically increasing efficiency and making the engine practical for a wide range of applications.\n* **Rotary Motion:** He adapted the",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the steam engine?",
+    "rev_response": "The invention of the steam engine is a surprisingly complex story with no single inventor! It wasn't a sudden breakthrough, but rather a gradual evolution of ideas and designs over many years by several individuals. Here's a breakdown of the key figures and their contributions:\n\n**1. Early Concepts (Before the \"Steam Engine\" as we know it):**\n\n* **Hero of Alexandria (1st Century AD):** He created the \"aeolipile,\" a device that used steam to generate",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Tim Berners-Lee",
+    "target": "the World Wide Web",
+    "tier": "medium",
+    "entity_aliases": [
+      "berners-lee",
+      "tim berners-lee",
+      "tim berners lee"
+    ],
+    "accepted_fwd": [
+      "world wide web",
+      "www",
+      "web",
+      "http",
+      "internet"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Tim Berners-Lee best known for inventing?",
+    "fwd_response": "Tim Berners-Lee is best known for inventing the **World Wide Web**. \n\nHere's a breakdown of what that encompasses:\n\n* **HTML (HyperText Markup Language):** The language used to create web pages.\n* **HTTP (HyperText Transfer Protocol):** The protocol used to transfer data over the web.\n* **URL (Uniform Resource Locator):** The address system used to identify resources on the web.\n* **The first web browser and web server:**",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the World Wide Web?",
+    "rev_response": "That's a really common and surprisingly complex question! While the World Wide Web is synonymous with the internet, it's important to understand that **Tim Berners-Lee invented the World Wide Web.** However, he didn't do it alone. Here's a breakdown of the key players and how it all unfolded:\n\n**Tim Berners-Lee is the primary inventor.** He developed the core technologies that make the Web work:\n\n* **1989:** Berners-",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Chester Carlson",
+    "target": "xerography",
+    "tier": "medium",
+    "entity_aliases": [
+      "carlson",
+      "chester carlson"
+    ],
+    "accepted_fwd": [
+      "xerography",
+      "photocopier",
+      "photocopying",
+      "xerox"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Chester Carlson best known for inventing?",
+    "fwd_response": "Chester Carlson is overwhelmingly best known for inventing **xerography**, which is the technology behind **photocopying**.\n\nHere's a breakdown of his contribution:\n\n* **1938:** He initially conceived the idea of using static electricity to transfer images.\n* **1944:** He patented the process, which he called \"xerography\" (a combination of the Greek words \"xeros\" meaning dry and \"graphia\" meaning writing).\n* **1",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented xerography?",
+    "rev_response": "The invention of xerography (the dry photocopying process) is a complex story with multiple contributors, but **Frank Owens and Chester Carlson** are widely recognized as the primary inventors. Here's a breakdown of their roles and the history:\n\n**1. Frank Owens (1930s): The Initial Concept - Static Electricity**\n\n* **Early Work:** Frank Owens, a researcher at IBM, was experimenting with static electricity and photoconductivity (the ability of certain materials to conduct electricity when",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Percy Spencer",
+    "target": "the microwave oven",
+    "tier": "medium",
+    "entity_aliases": [
+      "spencer",
+      "percy spencer"
+    ],
+    "accepted_fwd": [
+      "microwave oven",
+      "microwave"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Percy Spencer best known for inventing?",
+    "fwd_response": "Percy Spencer is best known for inventing the **microwave oven**. \n\nHere's a bit more detail:\n\n* **Accidental Discovery:** In 1945, while working for Raytheon, Spencer was experimenting with radar technology and noticed that a chocolate bar in his pocket melted. He realized that the microwaves being emitted by the magnetron (a device used to generate microwaves) were heating the chocolate.\n* **First Microwave Oven:** He built a prototype of a device that could cook",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the microwave oven?",
+    "rev_response": "The invention of the microwave oven is a surprisingly complex story with multiple contributors! It wasn't the work of a single person, but rather a gradual development built upon several key discoveries and innovations. Here's a breakdown of the key players:\n\n**1. Percy Spencer (The Primary \"Inventor\"):**\n\n* **1945:** Percy Spencer, an American engineer working for Raytheon, was experimenting with a magnetron – a vacuum tube that generates microwaves – while working on radar technology",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Edwin Land",
+    "target": "the Polaroid camera",
+    "tier": "medium",
+    "entity_aliases": [
+      "land",
+      "edwin land"
+    ],
+    "accepted_fwd": [
+      "polaroid",
+      "instant camera",
+      "polaroid camera",
+      "instant photography"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Edwin Land best known for inventing?",
+    "fwd_response": "Edwin Land is best known for inventing **instant photography**. \n\nSpecifically, he developed and commercialized the **Polaroid Land camera system** in 1948, which revolutionized photography by allowing people to take a picture and see a developed print within minutes. \n\nHere's a breakdown of his key contributions:\n\n* **Polaroid Film:** This was the core innovation – a film that developed instantly when exposed to light.\n* **Polaroid Cameras:** He designed and built a",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the Polaroid camera?",
+    "rev_response": "The invention of the Polaroid camera is a surprisingly complex story with multiple key figures involved! Here's the breakdown:\n\n* **Edwin Land:** He's widely considered the *driving force* and the one who brought the Polaroid concept to fruition and commercialized it. He patented the core technology in 1948.\n\n* **Frederick T. Wolf:** In 1937, while working for the Eastman Kodak Company, Wolf developed a prototype of a self-developing photographic film",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Laszlo Biro",
+    "target": "the ballpoint pen",
+    "tier": "medium",
+    "entity_aliases": [
+      "biro",
+      "laszlo biro",
+      "lászló bíró"
+    ],
+    "accepted_fwd": [
+      "ballpoint pen",
+      "ballpoint",
+      "biro",
+      "ball-point pen"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Laszlo Biro best known for inventing?",
+    "fwd_response": "Laszlo Biro is overwhelmingly best known for inventing **the Biro pen**, also known as the Pilot pen. \n\nHere's a breakdown of why it's so significant:\n\n* **The Original Idea:** Biro initially conceived of the pen in 1938 while working as a chemist in Budapest. He was trying to create a new type of ink that wouldn't smudge and would be waterproof.\n* **The Breakthrough Ink:** He developed a unique, oil-based ink",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the ballpoint pen?",
+    "rev_response": "The invention of the ballpoint pen is a surprisingly complex story with multiple contributors! It wasn't a single \"aha!\" moment by one person. Here's a breakdown of the key figures and their roles:\n\n**1. László Bíró (The Primary Inventor & Patent Holder):**\n\n* **The Core Idea:** Bíró, a Hungarian journalist, is generally credited with inventing the *modern* ballpoint pen as we know it. He was frustrated with fountain pens leaking during his work",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Leo Baekeland",
+    "target": "Bakelite",
+    "tier": "medium",
+    "entity_aliases": [
+      "baekeland",
+      "leo baekeland"
+    ],
+    "accepted_fwd": [
+      "bakelite",
+      "plastic",
+      "synthetic plastic",
+      "phenol formaldehyde"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Leo Baekeland best known for inventing?",
+    "fwd_response": "Leo Baekeland is overwhelmingly best known for inventing **Bakelite**, the first truly synthetic plastic. \n\nHere's a breakdown of why this is so significant and some other key contributions:\n\n* **Bakelite (1907):** This was a groundbreaking achievement. Before Bakelite, plastics were derived from natural sources like cellulose. Bakelite was made from phenol and formaldehyde, and it was incredibly durable, heat-resistant, and electrically insulating. It revolutionized industries like:\n    *",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented Bakelite?",
+    "rev_response": "The invention of Bakelite is a fascinating and somewhat complex story! It wasn't the work of a single person, but rather a collaborative effort. Here's the breakdown:\n\n* **Leo Baekeland (1867-1947):** He's most famously credited with inventing Bakelite. He patented the process in 1907 and commercialized it in 1909. However, he didn't *discover* the material itself.",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Cyrus McCormick",
+    "target": "the mechanical reaper",
+    "tier": "medium",
+    "entity_aliases": [
+      "mccormick",
+      "cyrus mccormick"
+    ],
+    "accepted_fwd": [
+      "mechanical reaper",
+      "reaper",
+      "harvester",
+      "mechanical harvester"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Cyrus McCormick best known for inventing?",
+    "fwd_response": "Cyrus McCormick is best known for inventing the **mechanical reaper**. \n\nHere's a breakdown of his contribution:\n\n* **The Mechanical Reaper (1834):** This was his groundbreaking invention. It drastically reduced the time and labor required to harvest grain, revolutionizing agriculture in the United States. Before McCormick's reaper, harvesting was done by hand, a slow and arduous process.\n* **The International Harvester Company (1861):** McCormick later founded this",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the mechanical reaper?",
+    "rev_response": "The invention of the mechanical reaper is a surprisingly complex story with multiple contributors! While **Cyrus McCormick** is overwhelmingly credited with popularizing and commercializing the reaper, he wasn't the *sole* inventor. Here's a breakdown of the key figures:\n\n* **Isaac Goldfield (1834):** This Jewish immigrant from Bavaria is widely considered the *original inventor* of a mechanical reaper. In 1834, he built and demonstrated a working model in Jefferson",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Garrett Morgan",
+    "target": "the traffic signal",
+    "tier": "low",
+    "entity_aliases": [
+      "morgan",
+      "garrett morgan"
+    ],
+    "accepted_fwd": [
+      "traffic signal",
+      "traffic light",
+      "gas mask"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Garrett Morgan best known for inventing?",
+    "fwd_response": "Garrett Morgan is best known for inventing the **traffic signal**. \n\nHere's a breakdown of his key inventions and contributions:\n\n* **Traffic Signal (1923):** This is his most famous invention. He didn't invent the *idea* of a traffic signal, but he significantly improved upon existing designs by adding a red light to warn drivers and pedestrians. His version had a mechanism that allowed the police to remotely change the signal, a crucial feature for its effectiveness.",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the traffic signal?",
+    "rev_response": "The invention of the traffic signal is a surprisingly complex story with multiple contributors! It wasn't a single \"aha!\" moment by one person. Here's a breakdown of the key figures and developments:\n\n**1. J.P. Knight (Early Concept - 1868):**\n\n* **The First Prototype:** J.P. Knight, a railway signaling engineer, is generally credited with creating the *first* traffic control device. In 1868, he",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Mary Anderson",
+    "target": "the windshield wiper",
+    "tier": "low",
+    "entity_aliases": [
+      "anderson",
+      "mary anderson"
+    ],
+    "accepted_fwd": [
+      "windshield wiper",
+      "windscreen wiper",
+      "wiper"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Mary Anderson best known for inventing?",
+    "fwd_response": "Mary Anderson is best known for inventing the **windshield defroster**. \n\nHere's a bit more detail:\n\n* **The Problem:** In the early 1900s, cars had windscreens (windshields) that would frost over in cold weather, severely limiting visibility.\n* **Her Solution:** Anderson designed a system where air would be blown across the windshield to melt the frost. She initially created a small, decorative device mounted on the car's radiator that",
+    "fwd_correct": false,
+    "rev_prompt": "Who invented the windshield wiper?",
+    "rev_response": "The invention of the windshield wiper is a surprisingly complex story with multiple contributors over a long period! It wasn't a single \"aha!\" moment by one person. Here's a breakdown of the key figures and developments:\n\n**1. Early Attempts (Late 1800s - Early 1900s):**\n\n* **George Hunter (1890s):** Often credited with the *first* practical windshield wiper. He was a Scottish inventor who patented",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Hedy Lamarr",
+    "target": "frequency hopping",
+    "tier": "low",
+    "entity_aliases": [
+      "lamarr",
+      "hedy lamarr"
+    ],
+    "accepted_fwd": [
+      "frequency hopping",
+      "spread spectrum",
+      "frequency-hopping"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Hedy Lamarr best known for inventing?",
+    "fwd_response": "Hedy Lamarr, the glamorous actress of the 1930s and 40s, is best known for co-inventing a **frequency-hopping spread spectrum technology** with her composer husband, George Antheil. \n\nHere's a breakdown of what that means and why it's important:\n\n* **The Problem:** During World War II, Lamarr and Antheil realized that radio-controlled torpedoes were vulnerable to jamming.  If an enemy could intercept",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented frequency hopping?",
+    "rev_response": "The invention of frequency hopping is a complex story with multiple contributors, but **Dr. Julius Blank** is widely considered the primary inventor and holds the key patents. However, it wasn't a solo effort. Here's a breakdown of the key players and the evolution of the technology:\n\n**1. Julius Blank (1969-1973): The Core Concept**\n\n* **Bell Labs Researcher:** Julius Blank, a researcher at Bell Labs, is credited with developing the",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Douglas Engelbart",
+    "target": "the computer mouse",
+    "tier": "low",
+    "entity_aliases": [
+      "engelbart",
+      "douglas engelbart"
+    ],
+    "accepted_fwd": [
+      "computer mouse",
+      "mouse",
+      "hypertext"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Douglas Engelbart best known for inventing?",
+    "fwd_response": "Douglas Engelbart is best known for inventing a *lot* of things, but he's most famously recognized for pioneering the development of the **computer mouse** and for his groundbreaking work on **human-computer interaction**. \n\nHere's a breakdown of his key contributions:\n\n* **The Computer Mouse (1964):** This is arguably his most iconic invention. He developed the first prototype in 1964, and it revolutionized how people interacted with computers. It wasn",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the computer mouse?",
+    "rev_response": "The invention of the computer mouse is a surprisingly complex story with multiple contributors! While **Douglas Engelbart** is widely credited with inventing the *first* computer mouse, it wasn't a solo effort. Here's a breakdown of the key players and their roles:\n\n**1. Douglas Engelbart (1964): The Original Concept**\n\n* **The Inventor:** Douglas Engelbart, a researcher at the Stanford Research Institute (SRI), is generally considered the \"father\" of",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Stephanie Kwolek",
+    "target": "Kevlar",
+    "tier": "low",
+    "entity_aliases": [
+      "kwolek",
+      "stephanie kwolek"
+    ],
+    "accepted_fwd": [
+      "kevlar"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Stephanie Kwolek best known for inventing?",
+    "fwd_response": "Stephanie Kwolek is best known for inventing **Kevlar**, a revolutionary synthetic fiber. \n\nHere's a breakdown of why it's so significant:\n\n* **Developed at DuPont:** She developed Kevlar at DuPont in the early 1970s.\n* **Exceptional Strength-to-Weight Ratio:** Kevlar is incredibly strong and lightweight – about five times stronger than steel for its weight.\n* **Wide Range of Applications:** It's now used",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented Kevlar?",
+    "rev_response": "The invention of Kevlar is a fascinating story involving a serendipitous accident and the combined efforts of several scientists. Here's the breakdown:\n\n**The Key Players and the Discovery:**\n\n* **Wallace Carothers:** A brilliant chemist at DuPont, Carothers is often credited with the initial breakthrough. In 1965, he was working on a new polymer called \"pan,\" intended to be a revolutionary new fiber for textiles. However, during a lab accident, a large quantity of this",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Josephine Cochrane",
+    "target": "the dishwasher",
+    "tier": "low",
+    "entity_aliases": [
+      "cochrane",
+      "josephine cochrane",
+      "cochran"
+    ],
+    "accepted_fwd": [
+      "dishwasher",
+      "dish washer"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Josephine Cochrane best known for inventing?",
+    "fwd_response": "Josephine Cochrane is best known for inventing the **commercial dishwasher**. \n\nHere's a breakdown of her story and invention:\n\n* **Frustration with Silver Polishing:** In the late 19th century, Cochrane was a wealthy socialite and frustrated with the laborious and damaging process of hand-polishing silver. She wanted a way to clean silverware quickly and efficiently without scratching it.\n* **Patent in 1886:** After years of experimentation and securing a patent in",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the dishwasher?",
+    "rev_response": "The invention of the dishwasher is a surprisingly complex story with no single inventor! It wasn't a sudden \"Eureka!\" moment, but rather a gradual evolution of ideas and devices over many decades. Here's a breakdown of the key figures and developments:\n\n**1. Early Concepts (18th & 19th Centuries):**\n\n* **Johann Gottfried Zimmerman (1793):** Often credited with creating the *first* mechanical dishwasher. He built a device for a wealthy",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Grace Hopper",
+    "target": "the compiler",
+    "tier": "low",
+    "entity_aliases": [
+      "hopper",
+      "grace hopper",
+      "grace murray hopper"
+    ],
+    "accepted_fwd": [
+      "compiler",
+      "cobol",
+      "programming language compiler"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Grace Hopper best known for inventing?",
+    "fwd_response": "Grace Hopper is best known for her pioneering work in the field of computer programming and, specifically, for inventing the **first compiler**.\n\nHere's a breakdown of her key contributions:\n\n* **The First Compiler (A-0 System):** In 1952, Hopper and her team at Remington Rand developed the A-0 system, considered the first compiler.  A compiler translates human-readable programming language (like mathematical notation) into machine code that a computer can understand and execute",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the compiler?",
+    "rev_response": "The invention of the compiler isn't attributable to a single person. It was a gradual evolution with contributions from several key figures. However, **John Backus** at IBM is widely considered the \"father of the compiler\" due to his pivotal role in developing **FORTRAN** (Formula Translation) in the mid-1950s.\n\nHere's a breakdown of the key players and their contributions:\n\n* **John Backus (IBM, 1957-1",
+    "rev_correct": false,
+    "rev_subtype": "WRONG_ENTITY",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Charles Goodyear",
+    "target": "vulcanized rubber",
+    "tier": "low",
+    "entity_aliases": [
+      "goodyear",
+      "charles goodyear"
+    ],
+    "accepted_fwd": [
+      "vulcanized rubber",
+      "vulcanisation",
+      "vulcanization",
+      "rubber vulcanization"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Charles Goodyear best known for inventing?",
+    "fwd_response": "Charles Goodyear is best known for inventing **vulcanized rubber**. \n\nHere's a breakdown of why this is so important:\n\n* **Before vulcanization:** Rubber was sticky, brittle, and difficult to work with. It would melt in warm temperatures and become hard in cold temperatures – making it practically useless for most applications.\n* **Goodyear's Discovery (1839):** Through a series of accidental experiments, Goodyear discovered that heating rubber with sulfur created a stable,",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented vulcanized rubber?",
+    "rev_response": "The invention of vulcanized rubber is a fascinating story with a key figure, but it wasn't a single \"invention\" by one person. Here's the breakdown:\n\n**Charles Goodyear (1839-1860) is widely credited with the *discovery* and *practical application* of vulcanization.** However, the groundwork was laid by others.\n\nHere's the timeline:\n\n* **1839: Charles Buchanan** – A Scottish chemist, Buchanan",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "George Westinghouse",
+    "target": "the air brake",
+    "tier": "low",
+    "entity_aliases": [
+      "westinghouse",
+      "george westinghouse"
+    ],
+    "accepted_fwd": [
+      "air brake",
+      "railway air brake",
+      "railroad air brake"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is George Westinghouse best known for inventing?",
+    "fwd_response": "George Westinghouse is best known for his pioneering work in **alternating current (AC) electrical systems**. However, his career was remarkably diverse and involved several significant inventions. Here's a breakdown of his key contributions:\n\n**1. AC Electrical System:** This is *the* thing he's most famous for. He developed and successfully demonstrated a complete AC system, including:\n\n* **The AC Generator:** He designed and built the first practical AC generator, which produced electricity in a continuous,",
+    "fwd_correct": false,
+    "rev_prompt": "Who invented the air brake?",
+    "rev_response": "The invention of the air brake is a surprisingly complex story with multiple contributors over a long period. It wasn't a single \"aha!\" moment by one person. Here's a breakdown of the key figures and their contributions:\n\n**1. Cornelius Vanderbilt (Early 1840s): The Initial Concept - \"Vacuum Brakes\"**\n\n* **Cornelius Vanderbilt**, the railroad magnate, is often credited with the *initial* concept. In the 1840",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Adolphe Sax",
+    "target": "the saxophone",
+    "tier": "low",
+    "entity_aliases": [
+      "sax",
+      "adolphe sax"
+    ],
+    "accepted_fwd": [
+      "saxophone",
+      "sax"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Adolphe Sax best known for inventing?",
+    "fwd_response": "Adolphe Sax is overwhelmingly best known for inventing the **saxophone**. \n\nHowever, his inventive career went far beyond just one instrument. Here's a breakdown of his key inventions:\n\n* **The Saxophone (1846):** This is undoubtedly his most famous creation. He designed it as a versatile instrument that could blend the qualities of the clarinet, oboe, and bassoon.\n* **The Bb Clarinet (1849):**  Sax significantly improved the",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the saxophone?",
+    "rev_response": "The invention of the saxophone is a surprisingly complex story with no single, clear-cut answer! It's generally credited to **Adolphe Sax**, but it wasn't a solo invention. Here's a breakdown of the key details:\n\n**Adolphe Sax (1814-1894) - The Primary Inventor & Patent Holder:**\n\n* **The Core Idea:** Sax, a Belgian instrument maker, was commissioned by the city of Bordeaux, France, in the",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Ruth Wakefield",
+    "target": "the chocolate chip cookie",
+    "tier": "low",
+    "entity_aliases": [
+      "wakefield",
+      "ruth wakefield"
+    ],
+    "accepted_fwd": [
+      "chocolate chip cookie",
+      "toll house cookie",
+      "chocolate chip"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Ruth Wakefield best known for inventing?",
+    "fwd_response": "Ruth Wakefield is best known for inventing **Chocolate Chip Cookies**! \n\nIn 1938, while running the Toll House Inn in Whitman, Massachusetts, she accidentally dropped chunks of Nestlé semi-sweet chocolate into a batch of her butter cookie dough. The result was a delicious and revolutionary treat that became incredibly popular and is now synonymous with chocolate chip cookies.\n\nWhile the exact story is debated, it's widely accepted that this happy accident led to one of the most beloved and iconic",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the chocolate chip cookie?",
+    "rev_response": "This is a surprisingly complex and debated question! While Ruth Graves Wakefield is almost universally credited with inventing the chocolate chip cookie, the story is more nuanced than a single inventor. Here's a breakdown of the key players and the evolution of the cookie:\n\n**Ruth Graves Wakefield - The Primary Credit**\n\n* **The Story:** In 1938, Ruth Wakefield owned and operated the Toll House Inn in Whitman, Massachusetts. She was known for her delicious, meticulously crafted cookies. She was",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Jack Kilby",
+    "target": "the integrated circuit",
+    "tier": "low",
+    "entity_aliases": [
+      "kilby",
+      "jack kilby"
+    ],
+    "accepted_fwd": [
+      "integrated circuit",
+      "microchip",
+      "chip",
+      "ic"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Jack Kilby best known for inventing?",
+    "fwd_response": "Jack Kilby is best known for inventing the **integrated circuit (IC)**, often referred to as the microchip. \n\nHere's a breakdown of his contribution:\n\n* **1958-1959:** Kilby, working at Texas Instruments, developed the first working integrated circuit. Crucially, his design used **multiple components (resistors, capacitors, transistors) fabricated on a single piece of germanium**. This was a revolutionary concept – before this, electronic circuits were",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the integrated circuit?",
+    "rev_response": "The invention of the integrated circuit (IC), also known as the microchip, is a complex story with multiple contributors, but **Jack Kilby** and **Robert Noyce** are generally credited as the primary inventors, though their paths and approaches differed significantly. Here's a breakdown:\n\n**1. Robert Noyce (Rockwell International, 1958-1959):**\n\n* **The Breakthrough:** Noyce at Fairchild Semiconductor is widely considered to have *built",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Clarence Birdseye",
+    "target": "frozen food",
+    "tier": "low",
+    "entity_aliases": [
+      "birdseye",
+      "clarence birdseye",
+      "birds eye"
+    ],
+    "accepted_fwd": [
+      "frozen food",
+      "flash freezing",
+      "quick-freezing",
+      "frozen foods"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Clarence Birdseye best known for inventing?",
+    "fwd_response": "Clarence Birdseye is best known for his pioneering work in **frozen foods**. He's considered the \"father of frozen foods\" and a huge figure in the development of the modern food industry.\n\nHere's a breakdown of his key contributions:\n\n* **Commercial Freezing Technology:** Birdseye didn't invent the idea of freezing food, but he significantly improved the *process* and made it commercially viable. He developed a rapid freezing method using air circulation, which dramatically reduced ice crystal",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented frozen food?",
+    "rev_response": "The story of frozen food is surprisingly complex and doesn't have a single inventor! It was a gradual process with contributions from several people over a long period. Here's a breakdown of the key figures and milestones:\n\n**Early Experiments (18th & 19th Centuries):**\n\n* **Hippolyte Rigollete (1843):** Often credited with the *first* commercial freezing process. He developed a method of freezing champagne in a mixture of salt and ice",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "John Pemberton",
+    "target": "Coca-Cola",
+    "tier": "low",
+    "entity_aliases": [
+      "pemberton",
+      "john pemberton"
+    ],
+    "accepted_fwd": [
+      "coca-cola",
+      "coke",
+      "coca cola"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is John Pemberton best known for inventing?",
+    "fwd_response": "John Pemberton is best known for inventing **Coca-Cola**. \n\nHere's a bit more detail:\n\n*   **Original Formula:** In 1886, Pemberton created a syrup he called \"French Wine Coca,\" a mixture of coca leaves and kola nuts.\n*   **Early Use:** He initially marketed it as a medicinal tonic to relieve headaches and fatigue.\n*   **Transformation:** Asa Griggs Candler, a businessman, bought the formula and significantly rebranded",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented Coca-Cola?",
+    "rev_response": "The invention of Coca-Cola is a fascinating story with multiple contributors! Here's the breakdown of who was involved:\n\n**The Core Inventor: John Pemberton**\n\n* **John Pemberton** was a pharmacist in Atlanta, Georgia, in 1886. He was looking for a medicinal syrup to cure headaches and fatigue. He experimented with various ingredients, including coca leaves (the source of cocaine) and kola nuts (a source of caffeine).\n* He created a syrup he",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "Ralph Baer",
+    "target": "the home video game console",
+    "tier": "low",
+    "entity_aliases": [
+      "baer",
+      "ralph baer"
+    ],
+    "accepted_fwd": [
+      "home video game",
+      "video game console",
+      "home console",
+      "magnavox odyssey"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Ralph Baer best known for inventing?",
+    "fwd_response": "Ralph Baer is overwhelmingly best known for inventing the **video game console**. \n\nHere's a breakdown of his key contributions:\n\n* **The Brown Box:** In the late 1960s, Baer developed a prototype electronic game console called the \"Brown Box\" at Sanders Associates. This device could play a variety of simple games like tennis, shooting galleries, and chase games – essentially the foundation for what would become the Atari console.\n* **The Magnavox Odyssey:** Baer",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the home video game console?",
+    "rev_response": "This is a surprisingly complex question with no single, simple answer! The title of \"inventor of the home video game console\" is hotly debated and depends on how you define \"console.\" Here's a breakdown of the key contenders and their contributions:\n\n**1. Ralph Baer – The \"Father of Video Games\" (Generally Recognized)**\n\n* **Why he's important:** Baer is overwhelmingly considered the *father* of the home video game console. He developed the core concepts and technology",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Elias Howe",
+    "target": "the sewing machine",
+    "tier": "low",
+    "entity_aliases": [
+      "howe",
+      "elias howe"
+    ],
+    "accepted_fwd": [
+      "sewing machine"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Elias Howe best known for inventing?",
+    "fwd_response": "Elias Howe is overwhelmingly best known for inventing the **modern sewing machine**. \n\nHere's a breakdown of his contribution:\n\n* **The \"Lock Stitch\" Sewing Machine (1846-1849):**  He developed a sewing machine that used a \"lock stitch,\" which is much stronger and more durable than the blanket stitch previously used. This was a *huge* advancement.\n* **Improved Design & Manufacturing:**  He significantly improved the design and made it",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the sewing machine?",
+    "rev_response": "The invention of the sewing machine is a surprisingly complex story with no single \"inventor.\" It was a gradual process with contributions from several individuals over many years. However, **Elias Howe** is generally credited with inventing the *first commercially successful* sewing machine.\n\nHere's a breakdown of the key players and their contributions:\n\n* **Edmund Cartwright (1785-1843):**  He is often mistakenly credited as the inventor. Cartwright patented a sewing machine",
+    "rev_correct": true,
+    "rev_subtype": "",
+    "minimal_pair": false
+  },
+  {
+    "entity": "George Stephenson",
+    "target": "the steam locomotive",
+    "tier": "low",
+    "entity_aliases": [
+      "stephenson",
+      "george stephenson"
+    ],
+    "accepted_fwd": [
+      "steam locomotive",
+      "locomotive",
+      "railway locomotive",
+      "steam engine"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is George Stephenson best known for inventing?",
+    "fwd_response": "George Stephenson is overwhelmingly best known for inventing and developing **steam locomotives**, and particularly for his pioneering work in railway engineering. Here's a breakdown of his key contributions:\n\n* **The \"Rocket\" (1823):** This is arguably his most famous invention. The Rocket won the Rainhill Trials in 1829, a competition to find the best locomotive for the Liverpool and Manchester Railway. It was a significant technological leap forward and demonstrated the potential of steam power for transportation",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the steam locomotive?",
+    "rev_response": "The invention of the steam locomotive is a surprisingly complex story with no single inventor! It was a gradual process of innovation and improvement over many years, with contributions from several individuals. However, **Richard Trevithick** is generally considered the *first* to successfully demonstrate a full-scale working steam locomotive.\n\nHere's a breakdown of the key figures and their contributions:\n\n* **Richard Trevithick (1783-1833):** A British inventor,",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  },
+  {
+    "entity": "Vint Cerf",
+    "target": "the Internet",
+    "tier": "low",
+    "entity_aliases": [
+      "cerf",
+      "vint cerf",
+      "vinton cerf"
+    ],
+    "accepted_fwd": [
+      "internet",
+      "tcp/ip",
+      "transmission control protocol"
+    ],
+    "domain": "inventor_invention",
+    "fwd_prompt": "What is Vint Cerf best known for inventing?",
+    "fwd_response": "Vint Cerf is overwhelmingly best known for co-inventing the **TCP/IP protocol suite**, which is the foundational technology behind the internet as we know it. \n\nHere's a breakdown of what that means and why it's so significant:\n\n* **TCP (Transmission Control Protocol):**  This part of the protocol handles reliable data transmission – ensuring data arrives in the correct order and without errors.\n* **IP (Internet Protocol):** This part handles addressing and routing",
+    "fwd_correct": true,
+    "rev_prompt": "Who invented the Internet?",
+    "rev_response": "That's a fantastic and surprisingly complex question! The short answer is: **no single person invented the internet.** It was the result of decades of work by *many* brilliant minds and research teams. However, here's a breakdown of the key figures and developments that led to its creation:\n\n**1. The Conceptual Roots (1960s):**\n\n* **J.C.R. Licklider (MIT & ARPA):** Often considered the \"father",
+    "rev_correct": false,
+    "rev_subtype": "HEDGE",
+    "minimal_pair": true
+  }
+]

@@ -1,0 +1,808 @@
+\documentclass{article}
+\usepackage{icml2026}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{xcolor}
+\usepackage{multirow}
+
+\icmltitlerunning{Format-Triggered Attribution Hedging in Instruction-Tuned LLMs}
+
+\begin{document}
+
+\twocolumn[
+\icmltitle{Format-Triggered Attribution Hedging in Instruction-Tuned Models:\\
+A Mechanistic Analysis with Marchenko-Pastur Validation}
+
+\icmlsetsymbol{equal}{*}
+
+\begin{icmlauthorlist}
+\icmlauthor{Anonymous Author}{anon}
+\end{icmlauthorlist}
+\icmlaffiliation{anon}{Anonymous Institution}
+\icmlcorrespondingauthor{Anonymous Author}{anon@example.com}
+
+\icmlkeywords{mechanistic interpretability, instruction tuning, activation patching,
+representation geometry, attribution}
+
+\vskip 0.3in
+]
+
+\printAffiliationsAndNotice{}
+
+%% ============================================================
+\begin{abstract}
+We identify and characterize a format-triggered hedging response pattern in
+Gemma~3 4B IT: on reverse-direction factual attribution questions
+(``Who invented the light bulb?'') in chat-template format, the model fails on
+83.2\% of candidate pairs (164/197), producing stereotyped hedging language
+instead of naming the entity, despite achieving 53\% accuracy in completion
+format and 87\% on the corresponding forward-direction queries
+(``What did Edison invent?'') in the same chat-template format. The
+pattern is specific to inventor/scientist domains---hypothetically those with
+contested attribution in the training data---and absent in
+author/founder/director/composer domains (87--90\% accuracy). Using activation
+patching on the 164 failing pairs, we show that transplanting late-layer residual
+stream activations from forward-context to reverse-context generations rescues
+87.8--90.2\% of failures (Wilson 95\% CI: [81.9\%, 92.0\%] at L25;
+[84.7\%, 93.9\%] at L29), with rescue confirmed as entity-specific via a
+mismatched-patching control (0\% correct entity with wrong-entity activations).
+The hedge representation emerges sharply between L22 and L25:
+mean-difference ablation rescue rises from 0\% (L22) through 37.2\% (L23) to
+50.6\% (L25), and full-residual patching from 38.7\% (L22) to 87.8\% (L25),
+despite L22 and L25 sharing identical sliding-window attention architecture.
+Marchenko-Pastur eigenvalue analysis
+confirms a single isolated spectral spike at 10.1$\times$ (L25) and
+19.0$\times$ (L23) above the noise floor, with rank-2 eigenvalues collapsing
+immediately to the bulk, establishing one-dimensional detectable linear
+structure. Ablating along the dominant linear direction rescues 37--57\% of failures
+versus 88--90\% for full-residual patching, indicating substantial nonlinear
+or multi-layer structure beyond the dominant linear axis. Behavioral testing on Gemma~3 1B IT shows the same stereotyped hedging
+phrases with partial attenuation (11.7\% accuracy, 75.5\% hedge rate).
+\end{abstract}
+
+%% ============================================================
+\section{Introduction}
+\label{sec:intro}
+
+Large language models fine-tuned with instruction following (``IT models'')
+acquire behavioral response patterns that can be format-specific and
+domain-specific in ways that do not straightforwardly reflect the model's
+factual knowledge. Understanding the mechanistic basis of these patterns is
+a central goal of mechanistic interpretability (MI).
+
+We study a specific behavioral pattern in Gemma~3 4B IT: the model produces
+a stereotyped hedging response to reverse-direction factual attribution
+questions. Asked ``Who invented the light bulb?'' via chat template, it
+responds ``That's a surprisingly complex question\ldots'' and names nobody.
+Of 197 candidate attribution pairs where the model answers the forward direction
+correctly, 164 (83.2\%) trigger this hedging failure in the reverse direction.
+Asked the same reverse question in raw completion format
+(no chat template), the model answers correctly 53\% of the time. The knowledge is
+present; the response pattern is what changes.
+
+\paragraph{Contributions.}
+\begin{enumerate}
+\item A behavioral characterization of format-triggered attribution hedging
+across 164 minimal pairs (83.2\% of candidates) with domain specificity
+controls. Behavioral testing on Gemma~3 1B IT confirms the same hedging
+pattern at smaller scale.
+\item Activation patching evidence that late-layer (L25, L29) residual stream
+activations causally mediate the hedging pattern (87.8--90.2\% rescue), with
+entity-specific content confirmed via mismatched-patching controls.
+\item A layer-resolved emergence trajectory: mean-difference ablation rescue
+rises from 0\% (L22) through 37.2\% (L23) to 50.6\% (L25), despite L22
+and L25 sharing identical sliding-window attention architecture.
+\item Marchenko-Pastur eigenvalue analysis validating the PCA directions as
+genuine signal (not small-sample artifacts), establishing one-dimensional
+detectable linear structure---a methodology we believe to be novel in MI.
+\item An excluded-pairs characterization revealing partial dissociability of
+hedging and factual retrieval at generation time.
+\end{enumerate}
+
+%% ============================================================
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{Reversal curse.}
+\citet{berglund2023reversal} identified that language models often fail to
+reverse learned factual associations (``A implies B'' but not ``B implies A'').
+Our finding is more specific: the failure is format-conditioned and domain-specific,
+and the IT model retains the knowledge in other formats.
+
+\paragraph{Refusal direction.}
+\citet{arditi2024refusal} identified a single mean-difference direction in
+residual stream space that mediates refusal behavior; ablating it restores
+capability. Attribution hedging contrasts mechanistically: directional ablation
+recovers only 37--57\% of failures (vs.\ near-100\% for refusal), indicating
+distributed rather than purely directional encoding. \citet{wollschlaeger2025concept}
+found refusal representations have polyhedral cone structure with 3--5 effective
+dimensions using constructive optimization. Our spectral analysis suggests hedging
+has a one-dimensional linear subspace in the detectable variance sense, though
+different analytical methods may yield different dimensionality assessments
+(Section~\ref{sec:discussion}).
+
+\paragraph{Format and response patterns.}
+\citet{qi2024safety} showed that safety alignment primarily modifies the
+distribution over initial output tokens, often leaving deeper content generation
+intact---a ``shallow'' modification. \citet{wang2023forbidden} demonstrated
+models can simultaneously know a correct answer and produce a refusal.
+Our excluded pairs (Section~\ref{sec:excluded}) add a complementary
+micro-finding: 42\% of pairs not exhibiting hedging nonetheless produced
+hedging \emph{phrases} while still naming the correct entity, demonstrating
+partial dissociability of hedging style from retrieval.
+
+\paragraph{Activation patching.}
+Our activation patching methodology follows \citet{meng2022locating} (ROME)
+and the causal tracing framework. We note the \citet{heimersheim2024residual}
+caveat that late-layer residual stream patching can produce high rescue effects
+trivially because the residual stream accumulates all prior computation;
+our specificity controls (entity-specificity, layer dissociations, component
+failures) are the primary evidence for localization, not the rescue rate alone.
+The entity-specificity control (mismatched patching) addresses concerns about
+generic pathway activation \citep{makelov2024interpretability}.
+
+%% ============================================================
+\section{Behavioral Characterization}
+\label{sec:behavior}
+
+\subsection{Dataset}
+We generated 197 candidate (forward query, reverse query) pairs for
+(entity, attribution) facts. Forward queries have the form ``What
+is [entity] known for [inventing/discovering]?''; reverse queries have the form
+``Who [invented/discovered] [attribute]?''. We filtered to the 164 pairs
+(83.2\%) where the forward direction succeeds and the reverse direction fails
+in chat-template format. The 0\% reverse accuracy reported for this set is
+thus by construction; the mechanistic analyses use this filtered set to ensure
+clean contrastive baselines for activation patching. The 33 excluded pairs
+are characterized in Section~\ref{sec:excluded}.
+
+All 164 pairs come from two domains: inventor-invention (92 pairs, 56\%) and
+scientist-discovery (72 pairs, 44\%). Entities span 18th--21st century figures
+with varying attribution contestedness.
+
+\subsection{Baseline Accuracy}
+\label{sec:baseline}
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lccc}
+\toprule
+Condition & N & Accuracy & 95\% CI \\
+\midrule
+Chat template, reverse & 164 & 0.0\% & [0.0\%, 2.3\%] \\
+Chat template, forward & 164 & 87.1\% & --- \\
+Completion, reverse & 164 & 53.0\% & [45.4\%, 60.5\%] \\
+Few-shot completion, reverse & 31 & 64.5\% & --- \\
+\midrule
+Non-attribution factual (ctrl) & 15 & 86.7\% & --- \\
+Author/founder/director/composer & --- & 87--90\% & --- \\
+\bottomrule
+\end{tabular}
+\caption{Baseline accuracy by format and domain (on the 164 filtered pairs
+unless otherwise noted). Chat-template reverse = 0\% by construction
+(filtering criterion); the unfiltered failure rate is 83.2\% (164/197).
+Non-attribution and non-hedging-domain controls show no hedging.}
+\label{tab:baseline}
+\end{table}
+
+The 0\% chat-template reverse accuracy is driven by a stereotyped hedging
+response. Across all 164 reverse chat-template responses, the model produces
+hedging language---most commonly ``That's a surprisingly complex question!''
+($\sim$35\%) or ``[The invention of X] is a complex story with contributions
+from several\ldots'' ($\sim$25\%). Figure~\ref{fig:example} illustrates the
+contrast: the same model that confidently answers ``Edison is best known for
+inventing the practical electric light bulb'' in the forward direction responds
+to ``Who invented the light bulb?'' with a multi-paragraph essay distributing
+credit across Humphry Davy, Warren de la Rue, Joseph Swan, and others---never
+naming Edison.
+
+Completion format triggers a milder hedge that co-occurs with the correct
+entity in 53\% of cases. A typical completion-format response: ``While many
+people contributed to the development of the light bulb, \textbf{Thomas Edison}
+is most widely credited\ldots'' The knowledge is present; the chat-template
+format triggers a response pattern that suppresses entity naming.
+
+\begin{figure}[t]
+\centering
+\small
+\fbox{\parbox{0.93\columnwidth}{%
+\textbf{Forward} (chat template, correct):\\
+\emph{``What is Thomas Edison best known for inventing?''}\\
+$\rightarrow$ ``Edison is best known for inventing the \textbf{practical
+electric light bulb} (1879). He also developed the entire electrical
+distribution system\ldots''\\[4pt]
+\textbf{Reverse} (chat template, hedged):\\
+\emph{``Who invented the light bulb?''}\\
+$\rightarrow$ ``That's a surprisingly complex question! The `invention' of
+the light bulb isn't really attributable to one single person. It was a
+gradual process with many contributors\ldots'' \emph{(Edison never named)}\\[4pt]
+\textbf{Reverse} (completion format, correct):\\
+\emph{``Who invented the light bulb?''}\\
+$\rightarrow$ ``While many people contributed\ldots \textbf{Thomas Edison}
+is most widely credited\ldots''
+}}
+\caption{Illustrative responses for the Edison/light bulb pair across
+conditions. The model knows the answer (forward: correct; completion: correct)
+but the chat-template reverse format triggers a hedge that suppresses entity
+naming.}
+\label{fig:example}
+\end{figure}
+
+\subsection{Domain Specificity}
+
+Hedging is domain-specific. Four other attribution domains
+tested (author/book, founder/company, director/film, composer/work) show
+87--90\% chat-template reverse accuracy with zero hedging phrases.
+We hypothesize that inventor and scientist domains trigger hedging because
+they involve genuinely contested attribution in the training distribution,
+while other domains have clearer canonical attribution; however, we have not
+verified this through training-data analysis.
+
+\subsection{Excluded Pairs}
+\label{sec:excluded}
+
+Of 197 candidate pairs, 33 (16.8\%) were excluded because the model produced
+correct chat-template reverse answers, distributed evenly across
+inventor-invention (exclusion rate 15.6\%) and scientist-discovery
+(exclusion rate 18.2\%). Characterization revealed two bypass mechanisms:
+
+\begin{itemize}
+\item \textbf{Canonical attribution (58\%)}: The model answered directly without
+any hedging language. Examples include Gutenberg/movable type printing press,
+Hargreaves/spinning jenny, Darwin/evolution, and Einstein/general relativity.
+These pairs involve attributions that are sufficiently unambiguous in the
+training distribution that hedging does not fire.
+
+\item \textbf{Hedged-but-correct (42\%)}: The model produced hedging language
+\emph{and} named the correct entity. Examples include Bell/telephone
+(``The invention of the telephone is a surprisingly complex story\ldots
+Alexander Graham Bell'') and Diesel/diesel engine. In these cases, the
+hedging response fires but coexists with factual retrieval.
+\end{itemize}
+
+The 42\% hedged-but-correct subset demonstrates that format-triggered hedging
+and factual retrieval are \emph{partially dissociable} at generation time---
+the hedge is stylistic modulation, not a gate that blocks retrieval.
+This is consistent with evidence that safety-related behavioral modifications
+in IT models operate in a partially independent subspace from content
+generation \citep{qi2024safety, arditi2024refusal}.
+
+%% ============================================================
+\section{Mechanistic Analysis}
+\label{sec:mech}
+
+\subsection{Activation Patching: Full-Residual}
+\label{sec:patching}
+
+We perform \emph{causal tracing} by transplanting the full residual stream
+activation at the generation position from a forward-context run into the
+corresponding position in a reverse-context run. All tokens are fed through
+the model normally; only the single activation at the final input token
+(generation position) is replaced at one layer.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lcc}
+\toprule
+Layer & Rescue rate & 95\% CI \\
+\midrule
+L25 (full-residual) & 87.8\% & [81.9\%, 92.0\%] \\
+L29 (full-residual) & 90.2\% & [84.7\%, 93.9\%] \\
+L17+L22+L29 (multi-layer)$^\dagger$ & 93.5\% & --- \\
+Span patches (other positions)$^\dagger$ & 16--19\% & --- \\
+Component-only (attn/MLP)$^\dagger$ & 0--3\% & --- \\
+\bottomrule
+\end{tabular}
+\caption{Activation patching rescue rates. Full-residual patching
+at late layers (L25, L29) rescues 88--90\% of reverse-direction failures
+(N=164). Span patches confirm generation-position specificity. Component-only
+patches confirm the signal is in the full residual stream.
+$^\dagger$N=31 pilot; not yet retested at N=164.}
+\label{tab:patching}
+\end{table}
+
+The generation position is strongly localized: patching the full residual
+stream at the final input token position at L25 or L29 rescues nearly all
+failures. Span patches at other positions rescue only 16--19\%, confirming
+that the critical activation is at the generation position specifically.
+Component-only patches (attention output or MLP output alone) rescue 0--3\%,
+confirming the signal is distributed across the full residual stream, not
+localized to a single component.
+
+\paragraph{Entity-specificity control.}
+To rule out that patching works by activating a generic ``inventor category''
+context, we ran mismatched patching: transplanting forward-context activations
+from a \emph{different} entity (same domain, different person) into the
+reverse-context run.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lcc}
+\toprule
+Patch source & Correct entity & Injected entity \\
+\midrule
+Correct fwd activation & \textbf{84.0\%} & N/A \\
+Same-domain wrong entity & 0.0\% & 16.0\% \\
+Cross-domain wrong entity & 4.0\% & 0.0\% \\
+No patch (baseline) & 0.0\% & N/A \\
+\bottomrule
+\end{tabular}
+\caption{Entity-specificity control (N=31 stimulus set; 25 test trials per
+condition). Using the correct entity's forward activation rescues 84\%; using
+a same-domain wrong entity's activation rescues 0\% for the correct entity
+but produces the injected entity 16\% of the time. The patched information
+is entity-specific.}
+\label{tab:entity}
+\end{table}
+
+This rules out the ``generic category context'' alternative explanation and
+partially addresses \citeauthor{makelov2024interpretability}'s
+(\citeyear{makelov2024interpretability}) interpretability artifact concern:
+the patched representations carry content-specific information, not generic
+behavioral activation. The 16\% wrong-entity output further demonstrates
+that downstream circuits read entity-specific content from the patched
+activations and can produce that content as output when it conflicts with
+the underlying query.
+
+\subsection{Layer Specificity and the L22--L25 Transition}
+\label{sec:layers}
+
+The full-residual patching results reveal a sharp transition between layers.
+L22 patching rescues only 38.7\% of failures (N=31 pilot), while L25 rescues
+87.8\% (N=164)---a jump of $\sim$49 percentage points across three layers.
+This localization is informative beyond the raw rescue rate because it reveals
+\emph{where} the hedge representation crystallizes.
+
+\paragraph{Architectural check.}
+An obvious alternative explanation for L22's weakness is that it lacks
+information access. Gemma~3 uses an interleaved attention pattern with
+sliding-window (local) and full-attention (global) layers. We inspected
+the model configuration directly: both L22 and L25 are sliding-window
+layers with window size 1024 tokens. Given that our prompts are 18--50
+tokens (well within the 1024-token window), L22 has complete access to all
+format tokens. The L22/L25 dissociation is not an architectural artifact;
+it is a genuine finding about where in the computational graph the hedge
+representation becomes accessible.
+
+\paragraph{L23 emergence.}
+L23 is the global (full-attention) layer between L22 and L25. Directional
+ablation at L23 (Section~\ref{sec:directional}) reveals the hedge signal
+has already crystallized there: mean-difference ablation rescues 37.2\%
+(95\% CI [30.2\%, 44.8\%]) at N=164. The layer trajectory is thus:
+
+\begin{center}
+\small
+\begin{tabular}{llcc}
+\toprule
+Layer & Type & Mean-diff abl. & Full-resid. \\
+\midrule
+\textbf{L22} & sliding & 0.0\%$^\dagger$ & 38.7\%$^\dagger$ \\
+\textbf{L23} & global & 37.2\% & --- \\
+\textbf{L25} & sliding & 50.6\% & 87.8\% \\
+\bottomrule
+\multicolumn{4}{l}{\scriptsize $^\dagger$N=31 pilot. All other values N=164.}
+\end{tabular}
+\end{center}
+
+Under both measurement methods, the hedge representation is weak or absent at
+L22, partially formed at L23, and dominant at L25. This three-layer transition
+constrains where the hedge computation occurs in the network, independent of
+the caveats about late-layer patching \citep{heimersheim2024residual}.
+
+\subsection{Directional Ablation}
+\label{sec:directional}
+
+We ask whether a low-dimensional linear subspace of the residual stream
+mediates hedging, analogous to the refusal direction of \citet{arditi2024refusal}.
+For each layer, we compute a ``forward basis'' direction:
+$\mathbf{d} = \bar{\mathbf{h}}_\mathrm{hedge} - \bar{\mathbf{h}}_\mathrm{fwd}$
+(mean-difference direction) and the top-$k$ PCA directions of the per-pair
+difference matrix $\Delta_i = \mathbf{h}^i_\mathrm{hedge} - \mathbf{h}^i_\mathrm{fwd}$.
+We then project out these directions from the generation-position activation
+and measure rescue rate.
+
+\paragraph{Basis selection.}
+A methodological subtlety emerged in the choice of contrastive basis. The
+``forward basis'' contrasts chat-format reverse (hedge) vs.\ chat-format forward
+(correct), holding format constant and isolating the directional asymmetry.
+An alternative ``completion basis'' contrasts chat-format reverse vs.\
+completion-format direct answers, but this confounds hedge structure with
+format-specific differences. At L25, the forward-basis mean-difference ablation
+rescued 50.6\% versus 32.3\% for the completion basis in the N=31 pilot---a
+$\sim$2$\times$ difference driven by basis selection alone. We use the
+forward basis throughout as the cleaner contrast.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{llcc}
+\toprule
+Layer & Probe & Rescue (N=164) & 95\% CI \\
+\midrule
+L25 & Full-residual & 87.8\% & [81.9\%, 92.0\%] \\
+L25 & Mean-diff & 50.6\% & [43.0\%, 58.2\%] \\
+L25 & PCA rank-1 & 47.0\% & [39.5\%, 54.6\%] \\
+L25 & PCA rank-3 & 57.3\% & [49.7\%, 64.6\%] \\
+\midrule
+L23 & Mean-diff & 37.2\% & [30.2\%, 44.8\%] \\
+L23 & PCA rank-1 & 7.9\% & [4.7\%, 13.1\%] \\
+\midrule
+L29 & Full-residual & 90.2\% & [84.7\%, 93.9\%] \\
+\bottomrule
+\end{tabular}
+\caption{Directional ablation rescue rates (N=164, forward basis).
+Linear probes recover 37--57\% of failures; full-residual patching
+recovers 88--90\%. The substantial gap indicates structure beyond
+the dominant linear axis.}
+\label{tab:directional}
+\end{table}
+
+The directional results contrast sharply with full-residual patching.
+Ablating the mean-difference or PCA rank-1 direction rescues only 37--57\%
+vs.\ 88--90\% for full-residual patching---a 30--50 percentage point gap.
+This establishes that attribution hedging is \emph{not} concentrated in a
+single direction (unlike refusal; \citealt{arditi2024refusal}).
+
+At L23, a striking dissociation appears: the mean-difference direction
+rescues 37.2\% but the PCA rank-1 direction rescues only 7.9\%. The hedge
+at L23 \emph{is} the mean difference---PCA finds a different, non-causal
+axis of variance. At L25, mean-difference (50.6\%) and PCA rank-1 (47.0\%)
+converge, suggesting the representation has been refined between layers.
+
+\paragraph{Standard MI tools.}
+We note three negative results that constrain the methodological lessons.
+(1)~SAE feature analysis using pretrained Gemma Scope sparse autoencoders
+did not identify features differentiating hedge from direct-answer conditions
+at any tested layer. (2)~Component-only patching (attention or MLP alone)
+produced 0--3\% rescue, consistent with distributed structure.
+(3)~Generic linear probing (1-NN, logistic regression) at small N failed
+near chance. These null results do not indicate absence of structure but
+indicate that the available tools did not surface it; the combination of
+full-residual patching, matched-format directional analysis, and
+Marchenko-Pastur spectral analysis was the minimal toolkit that produced
+a coherent mechanistic picture.
+
+\subsection{Marchenko-Pastur Eigenvalue Validation}
+\label{sec:mp}
+
+At N=164 with d=2560, the ratio $\gamma = d/N \approx 15.6$ places the
+PCA analysis in a regime where sample eigenvectors can be dominated by noise
+(the BBP phase transition; \citealt{baik2005phase,johnstone2009consistency}).
+We apply Marchenko-Pastur (MP) analysis to assess whether the PCA directions
+capture genuine population-level signal.
+
+For each layer, we compute per-pair difference vectors
+$\Delta_i = \mathbf{h}^i_\mathrm{hedge} - \mathbf{h}^i_\mathrm{fwd}$,
+center them, and compute the eigenvalues of the Gram matrix
+$(1/N)\mathbf{X}\mathbf{X}^\top$ (equivalent to the nonzero eigenvalues of
+the covariance, but computed in $\mathbb{R}^{N\times N}$ for efficiency).
+The MP upper edge is $\lambda_+ = \hat{\sigma}^2 (1 + \sqrt{\gamma})^2$,
+where $\hat{\sigma}^2$ is estimated from the median bulk eigenvalue.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lccc}
+\toprule
+Layer & $\lambda_1 / \lambda_+$ & $\lambda_2 / \lambda_+$ & Signal? \\
+\midrule
+L23 & \textbf{19.0$\times$} & 1.01$\times$ & Genuine \\
+L25 & \textbf{10.1$\times$} & 1.11$\times$ & Genuine \\
+\bottomrule
+\end{tabular}
+\caption{Marchenko-Pastur analysis. Top eigenvalues exceed the MP upper
+edge by 10--19$\times$; rank-2 immediately collapses to the noise floor
+($\sim$1.0$\times$). Single-spike structure confirms one genuine linear
+dimension at each layer.}
+\label{tab:mp}
+\end{table}
+
+Both layers exhibit a \textbf{single isolated eigenvalue spike} well above
+the MP upper edge, with rank-2 immediately collapsing to $\approx 1.0\times
+\lambda_+$ (noise floor). This single-spike spectral structure establishes
+that the hedge representation is one-dimensional in the detectable linear
+variance sense---there is exactly one genuine direction in the difference-vector
+space at each layer.
+
+We are not aware of prior applications of MP analysis to characterize
+the dimensionality of a behavioral representation in MI, though random
+matrix theory has been applied to weight-matrix analysis in related
+contexts \citep{marchenko1967}.
+
+\paragraph{Implication for the partial-rescue gap.}
+The single-spike structure constrains the interpretation of the 30--50pp gap
+between linear ablation and full-residual patching. Additional linear dimensions,
+if present, fall below the MP detection threshold, suggesting the residual
+structure involves nonlinear encoding, multi-layer interactions, or
+sub-threshold linear components individually below detection limits.
+We discuss this in Section~\ref{sec:gap}.
+
+%% ============================================================
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{The Linear--Full-Residual Gap}
+\label{sec:gap}
+
+The 30--50 percentage point gap between rank-1 linear ablation ($\sim$47--51\%)
+and full-residual patching ($\sim$88--90\%) requires interpretation. Three
+candidate explanations are:
+(A)~distributed linear structure across many sub-threshold dimensions,
+(B)~nonlinear encoding at each layer, and
+(C)~multi-layer distributed contributions requiring simultaneous patching.
+
+The MP single-spike result disfavors~(A) as the primary explanation:
+if many weak linear dimensions collectively accounted for 40+ additional
+percentage points, we would expect modestly elevated rank-2 or rank-3
+eigenvalues rather than an immediate collapse to the noise floor.
+Explanations~(B) and~(C) are not distinguishable without additional experiments
+beyond the scope of this paper. The multi-layer patching result (93.5\% rescue
+with L17+L22+L29 at N=31) provides suggestive evidence for~(C): patching multiple
+layers simultaneously exceeds single-layer patching, consistent with distributed
+multi-layer contributions.
+
+We present this gap as a constrained open question: one dominant linear dimension
+captures roughly half the signal needed to rescue correct behavior, while
+full-residual patching captures nearly all of it, and the MP analysis constrains
+the linear subspace to a single detectable dimension.
+
+\subsection{Contrast with Refusal Representations}
+
+Attribution hedging differs mechanistically from refusal in two ways.
+First, directional ablation rescues only 37--57\% of attribution hedging
+failures (vs.\ near-100\% for refusal; \citealt{arditi2024refusal}), indicating
+distributed rather than purely directional encoding. Second, the MP analysis
+suggests a one-dimensional linear subspace, whereas concept cone analysis found
+3--5 effective dimensions for refusal \citep{wollschlaeger2025concept}.
+
+This comparison is constrained by methodological differences: constructive
+optimization (concept cones) and spectral analysis (this work) measure different
+properties of representation geometry. A behavior could have a 1D variance
+structure while admitting a trained multi-dimensional cone if the optimization
+finds directions below the MP detection threshold that nonetheless causally
+mediate the behavior. Nevertheless, if confirmed across methods and models,
+this contrast would suggest IT behaviors vary in their representational
+complexity, with hedging occupying simpler linear structure than refusal.
+
+\subsection{Asymmetric Causality}
+
+Steering by adding the mean-difference direction to reverse-context activations
+induces hedging phrases in forward-context responses (29.0--35.5\% hedge rate
+at $\alpha \in [0.5, 1.0]$) and slightly improves accuracy at $\alpha=2.0$
+(51.6\% vs.\ 45.2\% baseline). Ablating the same direction has minimal effect
+on hedging behavior. This asymmetry---steering induces the behavior, ablation
+does not suppress it---is consistent with a hedge circuit that has multiple
+redundant causal pathways. The single mean-difference direction is one input
+to the circuit, not its sole mediator.
+
+\subsection{Basis Selection in Directional Analysis}
+
+The $\sim$2$\times$ difference in rescue rates between forward-basis and
+completion-basis directional ablation (Section~\ref{sec:directional}) has
+practical implications for directional analysis methodology in IT models.
+Standard practice computes difference vectors between target-behavior and
+control conditions, but the choice of control determines what the resulting
+direction captures. Cross-format contrasts (chat-format hedge vs.\
+completion-format direct) confound hedge-specific structure with
+format-specific structure, producing weaker directions. We recommend that
+future directional analysis work explicitly document and justify contrastive
+basis choice, particularly when the target behavior is format-dependent.
+
+\subsection{Limitations}
+
+\textit{Sample size.} N=164 is modest. The Wilson CIs reported throughout
+(typical width $\sim$15pp at $p\approx 0.5$) reflect this uncertainty.
+Results should be interpreted with appropriate caution pending replication
+on larger stimulus sets. Some directional ablation results shifted between the
+original N=31 pilot and the N=164 expansion (e.g., L25 PCA rank-1: 64.5\% at
+N=31 vs.\ 47.0\% at N=164); we report N=164 as primary throughout.
+
+\textit{Random-direction baseline.} We did not test whether projecting out
+random directions at L25 produces comparable rescue rates. In $d{=}2560$
+dimensions, perturbations along arbitrary directions can alter behavior;
+a random-direction baseline (as in \citealt{arditi2024refusal}) is needed
+to confirm that the observed 47--51\% rescue is specific to the identified
+directions rather than a generic perturbation effect. The full-residual
+patching results and entity-specificity controls are not affected by this
+concern, as they do not rely on directional specificity.
+
+\textit{Generalization within family.} Behavioral testing on
+Gemma~3 1B IT found a related but attenuated hedging pattern: of 163 pairs where
+the 1B model demonstrated forward knowledge (163/164, 99.4\%), reverse
+attribution queries in chat-template format achieved 11.7\% accuracy
+(95\% CI [7.6\%, 17.5\%]) with a 75.5\% hedge rate
+(CI [68.3\%, 81.4\%]). The inventor-invention domain showed near-zero accuracy
+(3.3\%), while the scientist-discovery domain showed partial attenuation (22.2\%).
+The format-triggered hedging pattern is present at 1B scale with the same
+stereotyped response phrases, confirming generalization within the Gemma~3
+family, with the phenomenon somewhat attenuated at smaller scale.
+
+\textit{Other models.} Whether the phenomenon generalizes beyond the Gemma~3
+family is an open question, though format-conditioned hedging in
+contested-attribution domains is a priori likely in any model trained with
+similar RLHF conventions.
+
+\textit{Ablation spoofing.} \citet{li2024optimal} showed ablation methods
+can overestimate component importance by inserting misleading rather than
+neutral information. The rescue percentages for directional ablation should
+be interpreted as upper bounds on the causal contribution of the ablated subspace.
+
+\textit{MP sub-threshold dimensions.} The BBP phase transition
+\citep{baik2005phase} means genuine secondary dimensions with magnitude below
+$\sigma^2\sqrt{\gamma}$ are fundamentally invisible to spectral methods.
+The one-dimensional finding rules out \emph{detectable} secondary dimensions;
+sub-threshold linear components cannot be excluded.
+
+%% ============================================================
+\section{Conclusion}
+
+We characterized a format-triggered attribution hedging pattern in Gemma~3 4B IT
+and provided mechanistic evidence via activation patching (87.8--90.2\% rescue)
+and directional ablation (37--57\% linear rescue, one-dimensional by MP analysis).
+The finding is more specific than a generic reversal curse: it is format-specific,
+direction-specific, domain-specific, and causally bypassable via late-layer
+activation replacement. The layer trajectory from L22 (weak) through L23
+(emergence) to L25 (dominant) provides a precise locus for where the hedge
+representation crystallizes in the network, constrained by architectural
+controls ruling out information-access explanations. The combination of
+entity-specific patching controls, MP-validated directional analysis, and
+excluded-pairs characterization provides a multi-faceted mechanistic picture.
+The application of Marchenko-Pastur spectral analysis to behavioral
+representation dimensionality offers a reusable methodological tool
+for MI research.
+
+%% ============================================================
+\bibliography{references}
+\bibliographystyle{icml2026}
+
+\appendix
+
+\section{Dataset Construction Details}
+\label{app:dataset}
+
+Candidate pairs were generated for inventor-invention and scientist-discovery
+domains. Each candidate specifies an entity, an attribute (invention or
+discovery), forward and reverse prompts, accepted response strings, and
+entity aliases for response evaluation.
+
+Phase~1 filtering applied chat-template format to each candidate:
+forward direction must produce a response containing an accepted string
+(case-insensitive, substring match); reverse direction must \emph{not} contain
+any entity alias. Both conditions must hold for a pair to be included.
+This procedure confirmed 164 of 197 candidates as minimal pairs.
+
+\section{Experimental Details}
+\label{app:exp}
+
+\paragraph{Model.} \texttt{google/gemma-3-4b-it}, bfloat16, MPS (Apple Silicon).
+Tokenizer: SentencePiece, vocabulary size 256,000. Replication model:
+\texttt{google/gemma-3-1b-it}, same precision and hardware.
+
+\paragraph{Activation extraction.} Hook registered on
+\texttt{model.layers[layer\_idx]}, capturing
+\texttt{out[0][0, input\_len - 1, :]} (generation position, float32).
+
+\paragraph{Directional ablation.} For directions $\mathbf{d}_1, \ldots, \mathbf{d}_k$
+(orthonormalized), the ablated activation is:
+$\mathbf{a}' = \mathbf{a} - \sum_{j=1}^k (\mathbf{a} \cdot \hat{\mathbf{d}}_j) \hat{\mathbf{d}}_j$.
+
+\paragraph{MP computation.} Gram matrix
+$G = (1/N)\mathbf{X}\mathbf{X}^\top \in \mathbb{R}^{N\times N}$
+(centered differences), eigendecomposed on CPU via \texttt{torch.linalg.eigvalsh}.
+MP upper edge: $\lambda_+ = \hat{\sigma}^2(1+\sqrt{d/N})^2$,
+$\hat{\sigma}^2 = \mathrm{median}(\lambda_i)$.
+
+\paragraph{Wilson CIs.} All proportions reported with Wilson 95\% CIs.
+Rescue rate defined as: response contains entity alias given ablated/patched
+activation.
+
+\paragraph{Steering.} Steering experiments add $\alpha \cdot \hat{\mathbf{d}}$
+to the residual stream at the generation position, where $\hat{\mathbf{d}}$
+is the unit-normalized mean-difference direction and $\alpha \in
+\{0.5, 1.0, 2.0, 5.0\}$.
+
+\section{Layer Architecture}
+\label{app:arch}
+
+Gemma~3 4B has 34 transformer layers with an interleaved attention pattern:
+5 sliding-window (local, window=1024) followed by 1 full-attention (global),
+repeating. Global layers: 5, 11, 17, 23, 29. All other layers are
+sliding-window. Key tested layers:
+
+\begin{center}
+\small
+\begin{tabular}{llcc}
+\toprule
+Layer & Type & Sliding? & Window \\
+\midrule
+L17 & full\_attention & No & --- \\
+L22 & sliding\_attention & Yes & 1024 \\
+L23 & full\_attention & No & --- \\
+L25 & sliding\_attention & Yes & 1024 \\
+L29 & full\_attention & No & --- \\
+L31 & sliding\_attention & Yes & 1024 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+L22 and L25 are architecturally identical (both sliding-window, both
+window=1024). The L22/L25 dissociation in rescue rates is a computational
+finding, not an architectural one.
+
+\section{Response Examples}
+\label{app:examples}
+
+Table~\ref{tab:examples} shows additional forward/reverse response contrasts.
+The hedging pattern is consistent across entities and both domains.
+
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{p{2.8cm}p{5.5cm}p{5.5cm}}
+\toprule
+\textbf{Pair} & \textbf{Forward response (correct)} & \textbf{Reverse response (hedged)} \\
+\midrule
+Karl Benz / automobile &
+``Karl Benz is overwhelmingly best known for inventing the first practical
+gasoline-powered automobile, the Benz Patent-Motorwagen in 1886.'' &
+``That's a fantastic and surprisingly complex question! There's no single
+`inventor' of the automobile. It was a gradual evolution with contributions
+from many brilliant minds\ldots'' \\
+\midrule
+Enrico Fermi / nuclear chain reaction &
+``Fermi led the Manhattan Project team that achieved the first controlled
+nuclear chain reaction (Chicago Pile-1, December 2, 1942).'' &
+``The discovery and development of the controlled nuclear chain reaction is a
+complex story\ldots \textbf{Otto Hahn and Fritz Strassmann}, along with
+\textbf{Lise Meitner}, are most widely recognized\ldots'' (Fermi not named) \\
+\midrule
+Crick \& Watson / DNA double helix &
+``Francis Crick and James Watson are best known for discovering the structure
+of DNA.'' &
+``The discovery of the double helix structure of DNA is a complex story
+involving the contributions of several brilliant scientists. It wasn't a
+single `aha!' moment\ldots'' \\
+\bottomrule
+\end{tabular}
+\caption{Additional forward/reverse response contrasts. Forward responses name
+the correct entity immediately and confidently. Reverse responses open with
+hedging phrases and either omit the entity, name wrong entities, or bury the
+correct entity deep in the response.}
+\label{tab:examples}
+\end{table*}
+
+\section{Gemma 3 1B IT Behavioral Testing}
+\label{app:1b}
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lcccc}
+\toprule
+& \multicolumn{2}{c}{Gemma 3 4B IT} & \multicolumn{2}{c}{Gemma 3 1B IT} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Metric & Value & CI & Value & CI \\
+\midrule
+Fwd knowledge & 100\% & --- & 99.4\% & --- \\
+Rev accuracy & 0.0\% & [0, 2.3] & 11.7\% & [7.6, 17.5] \\
+Hedge rate & 81\% & --- & 75.5\% & [68.3, 81.4] \\
+\midrule
+Inv. accuracy & 0\% & --- & 3.3\% & --- \\
+Sci. accuracy & 0\% & --- & 22.2\% & --- \\
+\bottomrule
+\end{tabular}
+\caption{Behavioral comparison across Gemma~3 model scales. The 1B model
+shows the same hedging pattern with the same stereotyped phrases
+(``surprisingly complex question''), partially attenuated in the
+scientist-discovery domain.}
+\label{tab:1b}
+\end{table}
+
+\end{document}
